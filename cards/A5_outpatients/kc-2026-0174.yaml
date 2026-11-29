@@ -1,0 +1,37 @@
+id: kc-2026-0174
+version: 1
+status: candidate
+title: Disease-specific community clinics linked to better patient-reported care experience
+summary: In a survey of 581 patients with diabetes or COPD at Shanghai community health centres, those attending a specialised clinic for their condition reported better primary care experience in every domain than those attending general clinics, after adjustment. The design cannot show cause.
+intervention: Specialised outpatient clinic for one chronic disease within a community health centre
+comparator: General outpatient clinic at the same type of centre
+source:
+  doi: 10.1186/s12875-026-03650-6
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1186/s12875-026-03650-6
+domains:
+- A5_outpatients
+- E4_patient_experience
+- E2_primary_community
+design: other
+evidence_level: OE5
+setting:
+  country: CN
+  income: UMIC
+  facility: community_health_service_centres
+kpis:
+- name: primary_care_experience_score
+  definition: Total Primary Care Assessment Tool, Adult Short version, regression coefficient for specialised vs general clinic
+  effect:
+    value: 0.195
+    unit: regression coefficient (beta)
+  evidence:
+    quote: In multivariable linear regression analysis, attending a specialized outpatient clinic was positively associated with the total primary care experience score after adjustment for patient characteristics and health-related factors ( β = 0.195 , P < 0.001 ).
+implementation_needs:
+- clinic sessions grouped by condition
+- a short validated patient experience questionnaire
+- results reported by clinic type
+lmic_applicability: partial
+notes: 'Multi-site cross-sectional survey (treated as OE4), no CI reported: downgraded to OE5. Whether beta is standardised is not stated. Authors note residual confounding and the need to improve referral coordination. For A1/A5 and E4 (Dec): supports reporting feedback by clinic type in a polyclinic. LMIC partial: China UMIC, urban.'
+review_by: '2031-11-29'

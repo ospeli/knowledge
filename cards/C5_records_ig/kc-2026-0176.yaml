@@ -1,0 +1,47 @@
+id: kc-2026-0176
+version: 1
+status: candidate
+title: Electronic prehospital reports were complete far more often than paper ones
+summary: In 2,781 prehospital emergency physician reports from a German region, a predefined set of handover items was complete in 90.9% of electronic records against 48.2% of paper records. The gap held after adjustment, but the format was tied to the treatment site, so the technology effect cannot be separated.
+intervention: Electronic prehospital documentation
+comparator: Paper-based documentation
+source:
+  doi: 10.1186/s12245-026-01442-4
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1186/s12245-026-01442-4
+domains:
+- C5_records_ig
+- B5_transport
+- D3_it_digital
+design: other
+evidence_level: OE4
+setting:
+  country: DE
+  income: HIC
+  facility: physician_staffed_prehospital_ems
+kpis:
+- name: complete_handover_record_share
+  definition: 'Share of reports with all predefined items: destination, prehospital time, initial and handover blood pressure and oxygen saturation, ECG documented, pain score'
+  effect:
+    value: 90.9 vs 48.2
+    unit: '%'
+  evidence:
+    quote: Overall record completeness was higher in the EBD group than in the PBD group (90.9% vs. 48.2%; p < 0.001), an absolute difference of 42.7% points.
+- name: complete_record_odds
+  definition: Adjusted odds of a complete record, electronic vs paper (adjusted for age, sex, year, subtype)
+  effect:
+    value: 10.48
+    unit: adjusted odds ratio
+    ci:
+    - 7.58
+    - 14.48
+  evidence:
+    quote: In the adjusted model, EBD remained associated with higher odds of a complete record (adjusted odds ratio [aOR] 10.48, 95% confidence interval [CI] 7.58–14.48; p < 0.001).
+implementation_needs:
+- a fixed list of required handover fields
+- structured fields rather than free text
+- prompts for missing fields before closing a record
+lmic_applicability: partial
+notes: 'Retrospective cohort with adjusted ORs and CIs, but format was structurally confounded with treatment site: OE3 downgraded to OE4. Measures documentation completeness only, not clinical outcomes; the record items are listed only to define completeness. For B5 (transfers) and C5: required handover fields help completeness; the walk sheet can use the same "required step" idea. LMIC partial: needs devices at the point of care.'
+review_by: '2031-11-29'

@@ -1,0 +1,43 @@
+id: kc-2026-0177
+version: 1
+status: candidate
+title: 'Digital pathway with home visits: 27% of people who ordered a test reached the end'
+summary: A South African hybrid pathway let adults order a self-test online, get a home nurse visit, a virtual consultation and courier delivery. Of 567 who ordered a test, 155 (27.3%) completed the pathway; the biggest fall was between receiving the test and reporting a non-reactive result, a step that also leaves out anyone whose test was reactive.
+intervention: Online ordering, self-test, home nurse visit, virtual consultation, pharmacy dispensing and courier delivery
+comparator: None
+source:
+  doi: 10.2196/88059
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.2196/88059
+domains:
+- A1_access_scheduling
+- E2_primary_community
+design: mixed_methods
+evidence_level: OE5
+setting:
+  country: ZA
+  income: UMIC
+  facility: online_platform_and_community_pharmacies
+kpis:
+- name: pathway_step_counts
+  definition: 'People reaching each step: ordered test, received it, reported a non-reactive result, asked for a nurse visit, completed the visit, started'
+  effect:
+    value: 567, 457, 253, 192, 157, 155
+    unit: people
+  evidence:
+    quote: During implementation, 567 users ordered an HIV self-test, 457 (80.6%) received it, 253 reported a nonreactive result, 192 requested a nurse visit, 157 completed the visit, and 155 initiated PrEP.
+- name: end_to_end_completion
+  definition: Share of all who ordered a test who completed the pathway
+  effect:
+    value: 27.3
+    unit: '%'
+  evidence:
+    quote: Initiation represented 61.3% (155/253) of users reporting a nonreactive result and 27.3% (155/567) of all users who ordered a test.
+implementation_needs:
+- a time-stamped event for each pathway step
+- follow-up of people who stop between steps
+- home visit and courier capacity
+lmic_applicability: 'yes'
+notes: 'Feasibility study with no comparison group or CI: OE5. Not everyone who did not report a result had a reactive test; reasons for drop-off are not given in this abstract. Prescribing and clinical content are out of scope; the card covers only the step counts. For X1: a worked example of a step funnel showing where people leave a pathway. LMIC yes: South Africa.'
+review_by: '2031-11-29'
