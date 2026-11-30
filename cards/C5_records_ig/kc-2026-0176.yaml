@@ -1,6 +1,6 @@
 id: kc-2026-0176
 version: 1
-status: candidate
+status: approved
 title: Electronic prehospital reports were complete far more often than paper ones
 summary: In 2,781 prehospital emergency physician reports from a German region, a predefined set of handover items was complete in 90.9% of electronic records against 48.2% of paper records. The gap held after adjustment, but the format was tied to the treatment site, so the technology effect cannot be separated.
 intervention: Electronic prehospital documentation
@@ -43,5 +43,10 @@ implementation_needs:
 - structured fields rather than free text
 - prompts for missing fields before closing a record
 lmic_applicability: partial
-notes: 'Retrospective cohort with adjusted ORs and CIs, but format was structurally confounded with treatment site: OE3 downgraded to OE4. Measures documentation completeness only, not clinical outcomes; the record items are listed only to define completeness. For B5 (transfers) and C5: required handover fields help completeness; the walk sheet can use the same "required step" idea. LMIC partial: needs devices at the point of care.'
+notes: 'Retrospective cohort with adjusted ORs and CIs, but format was structurally confounded with treatment site: OE4. Much of the gap comes from the pain score; without it, completeness was 94.9% vs 75.6% (aOR 4.40). Measures documentation completeness only, not clinical outcomes; the record items are listed only to define completeness. For B5 (transfers) and C5: required handover fields help completeness; the walk sheet can use the same "required step" idea. LMIC partial: needs devices at the point of care.'
 review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Percentages, aOR and CI checked against stored abstract; evidence-level reasoning corrected; pain-score sensitivity result added to notes.'

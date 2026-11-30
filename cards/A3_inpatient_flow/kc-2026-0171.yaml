@@ -1,6 +1,6 @@
 id: kc-2026-0171
 version: 1
-status: candidate
+status: approved
 title: Disputed ED admission referrals are common but rarely measured; record teams and time
 summary: A systematic review of 24 studies found disputes over which inpatient team accepts an emergency department admission are widely described but rarely measured. In the one audit with patient data, 89.0% of rejected admission requests were admitted in the end, and ED length of stay rose with the number of teams involved.
 intervention: None (review of admission referral disputes)
@@ -14,10 +14,10 @@ domains:
 - A3_inpatient_flow
 - A2_emergency_flow
 design: systematic_review
-evidence_level: OE3
+evidence_level: OE4
 setting:
   country: multi
-  income: mixed
+  income: unknown
   facility: emergency_departments
 kpis:
 - name: rejected_requests_eventually_admitted
@@ -39,5 +39,10 @@ implementation_needs:
 - record the time from first referral to acceptance
 - a clear local rule on which team accepts
 lmic_applicability: uncertain
-notes: 'Systematic review (OE1) downgraded twice: no pooled estimate or CI, and patient-level figures come from a single audit; most evidence is clinician-reported. Two hospital-wide rule changes were followed by shorter waits but had no controls, so no effect is claimed. For A3 and X1 (wait reasons): "waiting for a team to accept" is a measurable wait reason; the two measures the authors suggest fit the event log. Countries not listed in the abstract (10 countries); LMIC applicability uncertain.'
+notes: 'Systematic review, but the KPI figures come from a single audit with no comparison or CI and most evidence is clinician-reported: graded OE4 (reviewer downgrade from the proposed OE3). Two hospital-wide rule changes were followed by shorter waits but had no controls, so no effect is claimed. For A3 and X1 (wait reasons): "waiting for a team to accept" is a measurable wait reason; the two measures the authors suggest fit the event log. Ten countries, not listed in the abstract, so income is unknown; LMIC applicability uncertain.'
 review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Numbers checked against stored abstract; downgraded OE3 to OE4 (KPI figures from a single audit, no CI); income mixed to unknown (countries not listed).'

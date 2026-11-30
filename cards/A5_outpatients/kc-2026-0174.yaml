@@ -1,8 +1,8 @@
 id: kc-2026-0174
 version: 1
-status: candidate
+status: approved
 title: Disease-specific community clinics linked to better patient-reported care experience
-summary: In a survey of 581 patients with diabetes or COPD at Shanghai community health centres, those attending a specialised clinic for their condition reported better primary care experience in every domain than those attending general clinics, after adjustment. The design cannot show cause.
+summary: In a survey of 581 patients with diabetes or COPD at Shanghai community health centres, those attending a specialised clinic for their condition scored higher in every primary care experience domain than those attending general clinics, and the total score stayed higher after adjustment. The design cannot show cause.
 intervention: Specialised outpatient clinic for one chronic disease within a community health centre
 comparator: General outpatient clinic at the same type of centre
 source:
@@ -35,3 +35,8 @@ implementation_needs:
 lmic_applicability: partial
 notes: 'Multi-site cross-sectional survey (treated as OE4), no CI reported: downgraded to OE5. Whether beta is standardised is not stated. Authors note residual confounding and the need to improve referral coordination. For A1/A5 and E4 (Dec): supports reporting feedback by clinic type in a polyclinic. LMIC partial: China UMIC, urban.'
 review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Beta and n checked against stored abstract; summary corrected (domain differences were unadjusted, only the total score was adjusted).'

@@ -1,7 +1,7 @@
 id: kc-2026-0173
 version: 1
-status: candidate
-title: Half of high-acuity ED patients waited too long for a doctor; full ED linked to delay
+status: approved
+title: Nearly half of high-acuity ED patients saw a doctor late; full ED linked to delay
 summary: At a Ugandan regional referral hospital emergency department, 49.1% of red and yellow triage patients waited longer than the national window to see a doctor. Delay was more likely when the department was at or above 100% bed occupancy at triage, when there was no formal triage nurse handover, and on the medical side of the department.
 intervention: None (cross-sectional study of door-to-doctor time)
 comparator: Patients seen within the national window
@@ -57,3 +57,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Single-site prospective cross-sectional study over 3 months with adjusted odds ratios and CIs: OE4. Associations only, not effects of an intervention. Triage categories are the local national algorithm; the card uses only the time windows. For A2 (Jan) and A3: occupancy at triage and a handover step are both events the board can log. LMIC yes: Uganda. The source names the hospital; the card does not.'
 review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Proportion, ORs, CIs and windows checked against stored abstract; title corrected to nearly half (49.1%); hospital not named.'

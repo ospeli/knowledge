@@ -1,7 +1,7 @@
 id: kc-2026-0178
 version: 1
-status: candidate
-title: 'Paper to digital radiation safety management: training records up, approvals faster'
+status: approved
+title: 'Paper to digital radiation safety management: training completion up, approvals faster'
 summary: A tertiary cancer hospital in China replaced paper radiation safety management with one digital system. Afterwards training completion rose from 70% to 99%, personal dose monitoring from 95% to 99%, and approval time for new projects fell from 30-60 days to about 15 days.
 intervention: Full-process digital radiation safety management system (monitoring, training, health checks, project approvals)
 comparator: Paper-based management before implementation, same hospital
@@ -11,7 +11,6 @@ source:
   licence: cc-by-nc
   url: https://doi.org/10.2147/rmhp.s636927
 domains:
-- B1_biomedical_engineering
 - C4_governance
 - D3_it_digital
 design: before_after
@@ -40,5 +39,10 @@ implementation_needs:
 - due dates for training and dose monitoring
 - an approval workflow with named steps
 lmic_applicability: partial
-notes: 'Single-site before-after, no CI, measurement period not stated in the abstract: OE4 downgraded to OE5. Rates are compliance figures for the programme, not for individuals. For B1 (Dec): an equipment safety programme with due dates and approvals is a fit for planned maintenance and the action list. LMIC partial: needs a digital system and staff time to keep it current.'
+notes: 'Single-site before-after, no CI, measurement period not stated in the abstract: OE4 downgraded to OE5. Rates are compliance figures for the programme, not for individuals. Domain moved from B1 to C4 by reviewer: the system manages radiation worker safety, training and approvals, not equipment maintenance. For B1 (Dec): a safety programme with due dates and approvals is a fit for planned maintenance and the action list. LMIC partial: needs a digital system and staff time to keep it current.'
 review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Rates and approval times checked against stored abstract; domain moved B1 to C4 (worker radiation safety, not equipment maintenance); title wording fixed.'

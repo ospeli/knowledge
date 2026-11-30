@@ -1,6 +1,6 @@
 id: kc-2026-0177
 version: 1
-status: candidate
+status: approved
 title: 'Digital pathway with home visits: 27% of people who ordered a test reached the end'
 summary: A South African hybrid pathway let adults order a self-test online, get a home nurse visit, a virtual consultation and courier delivery. Of 567 who ordered a test, 155 (27.3%) completed the pathway; the biggest fall was between receiving the test and reporting a non-reactive result, a step that also leaves out anyone whose test was reactive.
 intervention: Online ordering, self-test, home nurse visit, virtual consultation, pharmacy dispensing and courier delivery
@@ -21,7 +21,7 @@ setting:
   facility: online_platform_and_community_pharmacies
 kpis:
 - name: pathway_step_counts
-  definition: 'People reaching each step: ordered test, received it, reported a non-reactive result, asked for a nurse visit, completed the visit, started'
+  definition: 'People reaching each step: ordered test, received it, reported a non-reactive result, asked for a nurse visit, completed the visit, started the medicine (PrEP)'
   effect:
     value: 567, 457, 253, 192, 157, 155
     unit: people
@@ -41,3 +41,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Feasibility study with no comparison group or CI: OE5. Not everyone who did not report a result had a reactive test; reasons for drop-off are not given in this abstract. Prescribing and clinical content are out of scope; the card covers only the step counts. For X1: a worked example of a step funnel showing where people leave a pathway. LMIC yes: South Africa.'
 review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Step counts and percentages checked against stored abstract; funnel only, prescribing out of scope; final step definition clarified.'
