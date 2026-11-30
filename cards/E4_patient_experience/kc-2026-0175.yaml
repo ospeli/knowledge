@@ -1,0 +1,46 @@
+id: kc-2026-0175
+version: 1
+status: approved
+title: Ward compassion scores sat near the top of the scale; free text showed what to fix
+summary: Sixty inpatients on general medical and surgical wards rated compassion from doctors, nurses and allied health high on a five-point questionnaire, and 17.9% of scores were below 4. The authors suggest a ceiling effect; the written answers and interviews were where actionable improvement ideas came from.
+intervention: None (patient survey plus open questions and interviews)
+comparator: None
+source:
+  doi: 10.1111/hex.70844
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1111/hex.70844
+domains:
+- E4_patient_experience
+- A3_inpatient_flow
+design: mixed_methods
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: general_medical_and_surgical_wards
+kpis:
+- name: compassion_scores_below_4
+  definition: Share of Sinclair Compassion Questionnaire scores below 4 out of 5 (60 patients, rated per staff group)
+  effect:
+    value: 17.9
+    unit: '%'
+  evidence:
+    quote: Fewer than 20 per cent (17.9%) of the SCQ scores were less than 4 out of 5 and more than half (51.2%) were 4.5 or higher.
+- name: score_difference_by_ward_or_stay
+  definition: Difference in compassion score by ward type, length of stay, cultural diversity or disability
+  effect:
+    value: no significant difference
+  evidence:
+    quote: There were no significant differences in scores (p > 0.01) by ward type, length of stay, cultural diversity, or disability.
+implementation_needs:
+- a short rating question plus at least one open text question
+- results shown by service, never by named staff
+lmic_applicability: uncertain
+notes: 'Descriptive mixed-methods study, no comparison or CI: OE5. The no-difference finding uses p > 0.01 as written in the source, an unusual threshold. Country and number of sites not stated in the abstract. The ceiling effect is the authors'' suggestion and needs further research. For E4 (Dec): a feedback form that is only a score may look good and say little; keep a free-text question. Results by profession are for service learning only; Ospeli never ranks staff.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Percentages checked against stored abstract; summary states 17.9% rather than few; unusual p > 0.01 threshold noted.'

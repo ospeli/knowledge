@@ -1,0 +1,64 @@
+id: kc-2026-0173
+version: 1
+status: approved
+title: Nearly half of high-acuity ED patients saw a doctor late; full ED linked to delay
+summary: At a Ugandan regional referral hospital emergency department, 49.1% of red and yellow triage patients waited longer than the national window to see a doctor. Delay was more likely when the department was at or above 100% bed occupancy at triage, when there was no formal triage nurse handover, and on the medical side of the department.
+intervention: None (cross-sectional study of door-to-doctor time)
+comparator: Patients seen within the national window
+source:
+  doi: 10.1016/j.afjem.2026.101346
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1016/j.afjem.2026.101346
+domains:
+- A2_emergency_flow
+- A3_inpatient_flow
+design: other
+evidence_level: OE4
+setting:
+  country: UG
+  income: LIC
+  facility: regional_referral_hospital_ed
+kpis:
+- name: delayed_door_to_doctor_share
+  definition: Share of red (>10 min) and yellow (>60 min) triage patients exceeding the door-to-doctor window (n=432)
+  effect:
+    value: 49.1
+    unit: '%'
+    ci:
+    - 44.4
+    - 53.8
+  evidence:
+    quote: 'Out of 432 participants (median age 43 years, 62.3% male), 49.1% (95% CI: 44.4–53.8; n = 212) experienced delayed DDT.'
+- name: delay_odds_occupancy_100_plus
+  definition: Adjusted odds of delayed door-to-doctor time when ED bed occupancy was at or above 100% at triage
+  effect:
+    value: 1.76
+    unit: adjusted odds ratio
+    ci:
+    - 1.15
+    - 2.69
+  evidence:
+    quote: 'Prolonged DDT was significantly associated with clinical assessment on the medical side of the ED (AOR = 2.22, 95% CI: 1.25–3.95), lack of formal triage nurse handover (AOR = 1.71, 95% CI: 1.07–2.73), and departmental bed occupancy ≥ 100% at triage (AOR = 1.76, 95% CI: 1.15–2.69).'
+- name: delay_odds_no_triage_handover
+  definition: Adjusted odds of delayed door-to-doctor time without a formal triage nurse to doctor handover
+  effect:
+    value: 1.71
+    unit: adjusted odds ratio
+    ci:
+    - 1.07
+    - 2.73
+  evidence:
+    quote: 'Prolonged DDT was significantly associated with clinical assessment on the medical side of the ED (AOR = 2.22, 95% CI: 1.25–3.95), lack of formal triage nurse handover (AOR = 1.71, 95% CI: 1.07–2.73), and departmental bed occupancy ≥ 100% at triage (AOR = 1.76, 95% CI: 1.15–2.69).'
+implementation_needs:
+- triage time and first doctor time recorded per visit
+- ED bed occupancy at triage time
+- a recorded handover step from triage nurse to doctor
+lmic_applicability: 'yes'
+notes: 'Single-site prospective cross-sectional study over 3 months with adjusted odds ratios and CIs: OE4. Associations only, not effects of an intervention. Triage categories are the local national algorithm; the card uses only the time windows. For A2 (Jan) and A3: occupancy at triage and a handover step are both events the board can log. LMIC yes: Uganda. The source names the hospital; the card does not.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Proportion, ORs, CIs and windows checked against stored abstract; title corrected to nearly half (49.1%); hospital not named.'

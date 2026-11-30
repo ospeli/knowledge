@@ -1,0 +1,48 @@
+id: kc-2026-0178
+version: 1
+status: approved
+title: 'Paper to digital radiation safety management: training completion up, approvals faster'
+summary: A tertiary cancer hospital in China replaced paper radiation safety management with one digital system. Afterwards training completion rose from 70% to 99%, personal dose monitoring from 95% to 99%, and approval time for new projects fell from 30-60 days to about 15 days.
+intervention: Full-process digital radiation safety management system (monitoring, training, health checks, project approvals)
+comparator: Paper-based management before implementation, same hospital
+source:
+  doi: 10.2147/rmhp.s636927
+  tier: B
+  licence: cc-by-nc
+  url: https://doi.org/10.2147/rmhp.s636927
+domains:
+- C4_governance
+- D3_it_digital
+design: before_after
+evidence_level: OE5
+setting:
+  country: CN
+  income: UMIC
+  facility: tertiary_oncology_hospital
+kpis:
+- name: radiation_safety_training_completion
+  definition: Share of radiation workers with required training completed
+  effect:
+    value: 70 to 99
+    unit: '%'
+  evidence:
+    quote: After system implementation, the personal dose monitoring rate increased from 95% to 99%, training completion rate rose from 70% to 99%, occupational health examination implementation rate improved from 80% to 90%, and new project approval time was shortened from a typical range of 30-60 days to approximately 15 days.
+- name: new_project_approval_time
+  definition: Time to approve a new radiation project
+  effect:
+    value: 30-60 to approximately 15
+    unit: days
+  evidence:
+    quote: After system implementation, the personal dose monitoring rate increased from 95% to 99%, training completion rate rose from 70% to 99%, occupational health examination implementation rate improved from 80% to 90%, and new project approval time was shortened from a typical range of 30-60 days to approximately 15 days.
+implementation_needs:
+- register of radiation equipment and areas
+- due dates for training and dose monitoring
+- an approval workflow with named steps
+lmic_applicability: partial
+notes: 'Single-site before-after, no CI, measurement period not stated in the abstract: OE4 downgraded to OE5. Rates are compliance figures for the programme, not for individuals. Domain moved from B1 to C4 by reviewer: the system manages radiation worker safety, training and approvals, not equipment maintenance. For B1 (Dec): a safety programme with due dates and approvals is a fit for planned maintenance and the action list. LMIC partial: needs a digital system and staff time to keep it current.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Rates and approval times checked against stored abstract; domain moved B1 to C4 (worker radiation safety, not equipment maintenance); title wording fixed.'

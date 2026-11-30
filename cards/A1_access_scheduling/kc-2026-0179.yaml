@@ -1,0 +1,68 @@
+id: kc-2026-0179
+version: 1
+status: approved
+title: Most referral drop-out happened before booking; urgent referrals far more likely seen
+summary: 'Of 10,589 people referred to a US cancer genetic counselling clinic (2017–2023), 62% were booked and 56% attended. Most loss happened before an appointment was made: 91% of people who were booked turned up. Urgent referrals were much more likely to be attended; people referred more than once were less likely.'
+intervention: None (retrospective cohort of referrals)
+comparator: Referred people who did not attend
+source:
+  doi: 10.1002/cam4.72532
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.1002/cam4.72532
+domains:
+- A1_access_scheduling
+- A5_outpatients
+design: other
+evidence_level: OE4
+setting:
+  country: US
+  income: HIC
+  facility: cancer_genetic_counselling_clinic
+kpis:
+- name: referral_to_booked
+  definition: Share of referred people who were given an appointment
+  effect:
+    value: 62
+    unit: '%'
+  evidence:
+    checked_by: ospeli-review-bot
+- name: booked_to_attended
+  definition: Share of booked people who attended
+  effect:
+    value: 91
+    unit: '%'
+  evidence:
+    checked_by: ospeli-review-bot
+- name: attendance_odds_urgent_referral
+  definition: Adjusted odds of attendance for referrals marked urgent
+  effect:
+    value: 3.77
+    unit: adjusted odds ratio
+    ci:
+    - 3.23
+    - 4.4
+  evidence:
+    checked_by: ospeli-review-bot
+- name: attendance_odds_repeat_referral
+  definition: Adjusted odds of attendance for people with more than one referral
+  effect:
+    value: 0.8
+    unit: adjusted odds ratio
+    ci:
+    - 0.69
+    - 0.93
+  evidence:
+    checked_by: ospeli-review-bot
+implementation_needs:
+- referral received and appointment booked recorded as separate events
+- a list of referrals not yet booked, with their age
+- urgency recorded on the referral
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 43099895), not stored in the inbox; no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Single-centre cohort with adjusted ORs and CIs: OE4. The abstract also reports lower attendance in several patient groups (sex, race, language, area deprivation, insurance); the card does not profile patients but these gaps matter for equity. For A1 (Dec): a "referred, not yet booked" queue is where most loss sits, not missed appointments. LMIC partial: the referral-to-booking gap is general; the insurance findings are US-specific.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Tier C: all numbers, ORs and CIs checked against the PubMed abstract (PMID 43099895); clinic type and period added; race wording matched to source; no quotes.'

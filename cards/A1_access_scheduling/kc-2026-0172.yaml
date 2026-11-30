@@ -1,0 +1,55 @@
+id: kc-2026-0172
+version: 1
+status: approved
+title: Text reminders tied to booked GP visits linked to higher pneumococcal vaccine uptake
+summary: In a controlled, non-randomised study of 24 Australian general practices, software that spotted eligible patients and sent a text on booking and one hour before the visit, plus a printout on arrival, was followed by higher vaccine coverage than in control practices (4.1% vs 0.9%). The one-hour-before text had the strongest association.
+intervention: Automatic eligibility check with text on booking, text 1 hour before the appointment and a printed prompt on arrival
+comparator: Usual care in control practices
+source:
+  doi: 10.1016/j.vaccine.2026.129380
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1016/j.vaccine.2026.129380
+domains:
+- A1_access_scheduling
+- E3_public_health_ops
+design: controlled_before_after
+evidence_level: OE3
+setting:
+  country: AU
+  income: HIC
+  facility: general_practices
+  sites: 24
+kpis:
+- name: vaccination_coverage_odds
+  definition: Adjusted odds of being vaccinated, intervention vs control practices (clustered, adjusted for practice sociodemographics)
+  effect:
+    value: 4.84
+    unit: adjusted odds ratio
+    ci:
+    - 2.77
+    - 8.46
+  evidence:
+    quote: After the intervention, intervention group coverage was higher than control practices (4.1% vs 0.9%; OR adj 4.84 [95% CI 2.77;8.46]; number necessary to treat = 31).
+- name: uptake_odds_text_1h_before
+  definition: Adjusted odds of vaccination for patients who received a text 1 hour before the appointment (comparison group not stated in the abstract)
+  effect:
+    value: 7.22
+    unit: adjusted odds ratio
+    ci:
+    - 4.2
+    - 12.4
+  evidence:
+    quote: Receiving an SMS 1 h prior to an appointment was associated with the highest uptake (OR adj 7.22 (95% CI 4.20, 12.40, number necessary to treat = 20).
+implementation_needs:
+- booking system that can trigger messages on booking and before the visit
+- patient phone numbers with consent
+- a rule that decides who is eligible, owned by the clinic
+lmic_applicability: partial
+notes: 'Controlled non-randomised feasibility study, multi-site, with CIs: OE3. No baseline period is described in the abstract, so this is a post-intervention controlled comparison. The 1-hour-text OR compares patients who did and did not receive that text, which is observational and open to selection (for example, how far ahead people booked). Absolute coverage stayed low (4.1%). The eligibility rule is clinical and set by the clinic, not by Ospeli; the card covers only the timing of booking-linked reminders. For A1: a reminder sent 1 hour before the booked visit is a simple rule job that works with AI off. LMIC partial: needs SMS and linked booking software.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'ORs, CIs and coverage checked against stored abstract; 24 practices confirmed (16+8); flagged no baseline and observational 1-hour-text OR; kept as immunisation-programme operations (E3), eligibility rule out of scope.'

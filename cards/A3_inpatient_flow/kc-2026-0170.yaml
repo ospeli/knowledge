@@ -1,0 +1,48 @@
+id: kc-2026-0170
+version: 1
+status: approved
+title: 'Named owner and shared tracker: more discharge documents done, more sent late'
+summary: In a forensic psychiatry in-patient service, giving each extended discharge document a named owner and tracking them where the team could see them was followed by completion rising from 19.5% to 81.5%. Over the same period the share of completed documents sent later than 14 days rose from 12.5% to 72.7%, so timeliness got worse.
+intervention: Named documentation owner per discharge plus a shared visibility tracker (no new technology)
+comparator: Baseline audit cycle at the same service
+source:
+  doi: 10.1192/bjb.2026.10339
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1192/bjb.2026.10339
+domains:
+- A3_inpatient_flow
+- C4_governance
+design: before_after
+evidence_level: OE5
+setting:
+  country: GB
+  income: HIC
+  facility: forensic_psychiatry_inpatient_service
+kpis:
+- name: extended_discharge_document_completion
+  definition: Share of discharges with the extended discharge document completed (audit cycle 1 n=41, cycle 2 n=27)
+  effect:
+    value: 19.5 to 81.5
+    unit: '%'
+  evidence:
+    quote: EDD completion rose from 19.5 to 81.5%, with CDD completion remaining a 100% throughout.
+- name: discharge_documents_sent_after_14_days
+  definition: Share of completed extended discharge documents dispatched more than 14 days after discharge
+  effect:
+    value: 12.5 to 72.7
+    unit: '%'
+  evidence:
+    quote: Completed EDDs dispatched beyond 14 days increased from 12.5 to 72.7%, indicating deterioration in timeliness alongside improved completion.
+implementation_needs:
+- a named owner for each discharge document
+- a list of open discharge documents the whole team can see
+- a due date counted from the discharge date
+lmic_applicability: 'yes'
+notes: 'Two-cycle audit at one site, small samples, no CI: before_after OE4 downgraded to OE5. Late-dispatch shares are of completed documents only, so cycle 1''s 12.5% rests on very few documents. Completion and timeliness moved in opposite directions, so a tracker should show both (done, and done on time). The authors suggest drafting the document before discharge as the next step; that is untested here. For A3: a discharge task with an owner and a due date is a fit for the shared task object. LMIC yes: no technology needed. The source names the unit; the card does not.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Numbers, n per cycle and direction checked against stored abstract; title clarified (more sent late); OE5 and site anonymity confirmed.'

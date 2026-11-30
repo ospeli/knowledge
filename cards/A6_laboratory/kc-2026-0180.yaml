@@ -1,0 +1,47 @@
+id: kc-2026-0180
+version: 1
+status: approved
+title: 'Batch-run test median 13 h 29 min vs 1 h 10 min on demand; mostly from batch timing'
+summary: A Singapore hospital laboratory compared a batch-run respiratory test with an on-demand one on 218 samples. Median turnaround was 1 h 10 min on demand and 13 h 29 min in batch; the authors put most of the gap down to batch scheduling, not run time. The batch system needed less hands-on time above about four to ten samples a day.
+intervention: On-demand single-sample testing
+comparator: Batch-scheduled testing
+source:
+  doi: 10.1016/j.mimet.2026.107792
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.1016/j.mimet.2026.107792
+domains:
+- A6_laboratory
+design: other
+evidence_level: OE5
+setting:
+  country: SG
+  income: HIC
+  facility: general_hospital_laboratory
+kpis:
+- name: median_turnaround_time
+  definition: Median turnaround time, on-demand vs batch platform (218 specimens)
+  effect:
+    value: 1 h 10 min vs 13 h 29 min
+    unit: hours and minutes
+  evidence:
+    checked_by: ospeli-review-bot
+- name: hands_on_time_crossover
+  definition: Daily sample volume above which the batch platform needed less hands-on time
+  effect:
+    value: 4 to 10
+    unit: samples per day
+  evidence:
+    checked_by: ospeli-review-bot
+implementation_needs:
+- sample received and result released times recorded
+- the batch run schedule
+- daily sample volumes
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 43098486); no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Turnaround was measured in a method evaluation, not routine service. Single-site method comparison with no CI on turnaround: OE5. Test accuracy findings are clinical and out of scope. For A5 diagnostics (Jan): when turnaround is long, check batch timing before buying faster kit; the trade-off is staff time against waiting time. LMIC partial: the batch-timing lesson is general; the platforms are costly.'
+review_by: '2031-11-29'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-11-30'
+  notes: 'Tier C: turnaround medians and hands-on crossover checked against the PubMed abstract (PMID 43098486); accuracy findings excluded as clinical; no quotes.'
