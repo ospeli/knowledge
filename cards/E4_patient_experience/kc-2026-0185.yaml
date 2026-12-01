@@ -1,0 +1,37 @@
+id: kc-2026-0185
+version: 1
+status: candidate
+title: ED stays over three hours linked to lower patient experience scores in Oman
+summary: A survey of 822 patients and relatives in four Omani public emergency departments found experience was generally good. After adjustment, a stay of more than three hours was linked to a 0.31-point lower score (on a five-point scale) than a stay of one to two hours; hospital and shift were not.
+intervention: None (cross-sectional survey)
+comparator: ED stay of 1–2 hours
+source:
+  doi: 10.1177/23743735261502020
+  tier: B
+  licence: cc-by-nc
+  url: https://doi.org/10.1177/23743735261502020
+domains:
+- E4_patient_experience
+- A2_emergency_flow
+design: other
+evidence_level: OE5
+setting:
+  country: OM
+  income: HIC
+  facility: tertiary_hospital_ed
+  sites: 4
+kpis:
+- name: experience_score_by_length_of_stay
+  definition: Adjusted difference in mean experience item score (1-5), self-reported ED stay over 3 hours vs 1-2 hours
+  effect:
+    value: '-0.31'
+    unit: points
+  evidence:
+    quote: Stays longer than three hours were associated with a 0.31-point lower score than stays of one to two hours.
+implementation_needs:
+- short experience survey after the ED visit
+- arrival and departure times to replace self-reported stay
+- communication during delays
+lmic_applicability: partial
+notes: 'Cross-sectional, self-reported length of stay, no CI in the abstract: OE5. Association only. For E4 patient experience (Dec) and A2 ED (Jan): link the experience score to measured stay, and the authors suggest better communication during delays. LMIC partial: survey method transfers; the score scale is local.'
+review_by: '2031-12-01'

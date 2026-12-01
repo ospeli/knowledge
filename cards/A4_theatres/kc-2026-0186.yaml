@@ -1,0 +1,43 @@
+id: kc-2026-0186
+version: 1
+status: candidate
+title: Half of theatre staff reported inadequate instruments; no clear link to efficiency
+summary: A small staff survey in four Pakistani hospitals found 48.8% of theatre nurses and technicians rated surgical instrument availability as inadequate. In this sample there was no statistically significant link between instrument availability and perceived theatre efficiency.
+intervention: None (staff survey)
+comparator: None
+source:
+  doi: 10.6084/m9.figshare.35112616
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.6084/m9.figshare.35112616
+domains:
+- A4_theatres
+- B4_supply_chain
+design: other
+evidence_level: OE5
+setting:
+  country: PK
+  income: LMIC
+  facility: hospital_operating_theatres
+  sites: 4
+kpis:
+- name: staff_rating_instruments_inadequate
+  definition: Share of theatre staff rating surgical instrument availability inadequate (n=43)
+  effect:
+    value: 48.8 (21/43)
+    unit: '%'
+  evidence:
+    quote: Availability was adequate in 51.2% (22/43) and inadequate in 48.8% (21/43).
+- name: availability_efficiency_association
+  definition: Association between instrument availability and perceived theatre efficiency (chi-square)
+  effect:
+    value: not significant, p = 0.093
+    unit: p value
+  evidence:
+    quote: The association was not statistically significant (χ² = 4.751, df = 2, p = 0.093); 66.7% of cells had expected counts below 5.
+implementation_needs:
+- instrument set completeness checked before each list
+- delays and cancellations coded with "instrument not available" as a reason
+lmic_applicability: 'yes'
+notes: 'Undergraduate thesis, convenience sample of 43, perceived (not measured) efficiency, no comparison: OE5. Kept because it is a rare LMIC theatre data point and the null result is reported honestly; the authors call for time-motion measures. For A4 theatres (Jan): record set completeness and instrument-related delays as events rather than relying on perception. Reviewer may judge too weak.'
+review_by: '2031-12-01'

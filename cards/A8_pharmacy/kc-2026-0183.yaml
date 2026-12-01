@@ -1,0 +1,44 @@
+id: kc-2026-0183
+version: 1
+status: candidate
+title: 'ABC/VEN review: 15–19% of medicines took about 80% of a hospital drug budget'
+summary: A Kazakh tertiary hospital ran ABC and vital/essential/non-essential (VEN) analysis on four years of pharmacy dispensing ledgers. Each year 15.1–19.1% of medicine names made up 80.0–80.8% of spending, and spending per bed-day rose 35.1% as the formulary shrank and costly biologics grew.
+intervention: None (annual ABC/VEN analysis of dispensing ledgers)
+comparator: None (2022 to 2025 trend)
+source:
+  doi: 10.23950/jcmk/19621
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.23950/jcmk/19621
+domains:
+- A8_pharmacy
+- D1_finance_costing
+design: other
+evidence_level: OE5
+setting:
+  country: KZ
+  income: UMIC
+  facility: tertiary_hospital
+kpis:
+- name: abc_group_a_share
+  definition: Share of medicine names in ABC group A and their share of drug expenditure, per year 2022-2025
+  effect:
+    value: 15.1–19.1 of names; 80.0–80.8 of spend
+    unit: '%'
+  evidence:
+    quote: Group A comprised 15.1–19.1% of names and 80.0–80.8% of expenditure; no non-essential medicine entered group A, but non-essential expenditure increased to 1.9% in 2025.
+- name: drug_expenditure_per_bed_day
+  definition: Change in drug expenditure per bed-day, 2022 to 2025 (nominal prices)
+  effect:
+    value: '35.1'
+    unit: '% increase'
+  evidence:
+    quote: The number of nonproprietary names dispensed decreased from 194 to 172, whereas expenditure increased by 40.6% to 523.8 million Kazakhstani tenge and expenditure per bed-day by 35.1%.
+implementation_needs:
+- dispensing ledger with generic (INN) names and costs
+- VEN class per item agreed locally
+- bed-days for the same period
+- yearly review routine
+lmic_applicability: 'yes'
+notes: 'Single-site descriptive trend with nominal prices and no comparison: OE5. Useful as a method card: ABC/VEN on dispensing data is cheap and runs on a spreadsheet. The abstract also tracks antibiotic spending by WHO AWaRe group; that is a monitoring signal only and the card gives no prescribing advice. For A6 pharmacy operations (Jan) and B4 stores (Dec): an ABC/VEN view of stock items and spend per bed-day.'
+review_by: '2031-12-01'

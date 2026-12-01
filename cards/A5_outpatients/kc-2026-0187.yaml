@@ -1,0 +1,47 @@
+id: kc-2026-0187
+version: 1
+status: candidate
+title: Two minor procedure rooms nearly doubled patients treated per clinic day
+summary: In a Canadian outpatient plastic surgery clinic, running two minor procedure rooms in parallel instead of one raised the median number of patients treated per clinic day from 9 to 17 and cut the surgeon's idle time between patients from about a third to under 5% of clinic time.
+intervention: Two minor procedure rooms used in parallel (prepare one while the other is in use)
+comparator: One minor procedure room
+source:
+  doi: 10.1177/22925503261500089
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.1177/22925503261500089
+domains:
+- A5_outpatients
+- A1_access_scheduling
+design: other
+evidence_level: OE4
+setting:
+  country: CA
+  income: HIC
+  facility: outpatient_procedure_clinic
+kpis:
+- name: patients_treated_per_clinic_day
+  definition: Median patients treated per clinic day, two rooms vs one
+  effect:
+    value: 17.0 vs 9.0
+    unit: patients per day
+- name: clinic_time_in_direct_care
+  definition: Share of clinic time spent in direct patient care, two rooms vs one
+  effect:
+    value: 95.15 vs 67.43
+    unit: '%'
+- name: adjusted_direct_care_time_difference
+  definition: Case-mix adjusted difference in direct care time, two rooms vs one
+  effect:
+    value: '20.64'
+    unit: percentage points
+    ci:
+    - '10.70'
+    - '30.58'
+implementation_needs:
+- a second room and equipment set
+- staff to turn over and prepare the second room
+- booking template that alternates rooms
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 42964493); finding in own words, no quotes; numbers need a reviewer check. Prospective pilot over 8 clinic days with one surgeon at one site: OE4. The measure is room use and patients per session, not individual performance. For A1 outpatients and clinics (Dec): room-in-use vs room-idle time per session is easy to log. LMIC partial: needs a spare room and turnover staff.'
+review_by: '2031-12-01'

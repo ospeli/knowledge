@@ -1,0 +1,45 @@
+id: kc-2026-0189
+version: 1
+status: candidate
+title: Pharmacist-led review clinics had shorter waits than doctor clinics (1.8 vs 7.6 months)
+summary: An Australian child development service moved routine medication review appointments to supervised pharmacist-led clinics. The share of patients in shared care rose from 4.1% to 25.3%; pharmacist clinics had a mean wait of 1.84 months against 7.64 months for doctor clinics, and a higher revenue-to-cost ratio.
+intervention: Pharmacist-led shared-care review clinics
+comparator: Doctor-only review clinics
+source:
+  doi: 10.1111/jpc.70589
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.1111/jpc.70589
+domains:
+- A5_outpatients
+- A1_access_scheduling
+- C1_workforce
+design: other
+evidence_level: OE5
+setting:
+  country: AU
+  income: HIC
+  facility: paediatric_outpatient_service
+kpis:
+- name: wait_time_by_clinic_type
+  definition: Wait time, pharmacist-led clinics vs doctor clinics
+  effect:
+    value: 1.84 vs 7.64
+    unit: months
+- name: share_in_shared_care
+  definition: Share of patients receiving pharmacist-led shared care, 2019 vs 2024
+  effect:
+    value: 4.1 to 25.3
+    unit: '%'
+- name: revenue_to_cost_ratio
+  definition: Revenue-to-cost ratio, pharmacist clinics vs doctor clinics
+  effect:
+    value: 2.97 vs 1.73
+    unit: ratio
+implementation_needs:
+- separate clinic template and waiting list per clinic type
+- supervision framework agreed by the service
+- wait measured from referral to appointment per clinic type
+lmic_applicability: uncertain
+notes: 'Tier C: abstract read via PubMed (PMID 42836657); own words, no quotes; numbers need a reviewer check. Retrospective single-service observational study, groups not randomised, no CI: OE5. Card covers the clinic model and waits only; the content of medication reviews is clinical and out of scope. Revenue ratio depends on the Australian funding model. For A1 outpatients (Dec): track waits per clinic type to see where a task-shifted clinic would help. LMIC uncertain: depends on pharmacist supply and scope of practice.'
+review_by: '2031-12-01'

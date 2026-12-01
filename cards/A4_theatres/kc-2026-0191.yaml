@@ -1,0 +1,37 @@
+id: kc-2026-0191
+version: 1
+status: candidate
+title: About 1 in 7 elective operations is cancelled on the day, more in low-income settings
+summary: A systematic review of 37 studies with a strict definition found a pooled day-of-surgery cancellation rate of 14% (95% CI 13–16%), higher in low- and lower-middle-income settings. Common reasons included patients declining, not fasted, medical instability, scheduling errors or overbooking, missing instruments and staff shortages.
+intervention: None (systematic review and meta-analysis of incidence)
+comparator: None
+source:
+  doi: 10.1111/anae.70407
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.1111/anae.70407
+domains:
+- A4_theatres
+- A1_access_scheduling
+design: systematic_review
+evidence_level: OE2
+setting:
+  country: multi
+  income: mixed
+  facility: hospital_operating_theatres
+kpis:
+- name: day_of_surgery_cancellation_rate
+  definition: Pooled share of scheduled elective operations cancelled on the day of surgery (37 studies)
+  effect:
+    value: '14'
+    unit: '%'
+    ci:
+    - '13'
+    - '16'
+implementation_needs:
+- cancellation recorded on the day with a coded reason
+- 'reason codes in four groups: patient, medical/anaesthesia, administrative/system, surgery/staff'
+- pre-operative assessment and fasting checks before the list
+lmic_applicability: 'yes'
+notes: 'Tier C: abstract read via PubMed (PMID 42865103); own words, no quotes; numbers need a reviewer check. Systematic review of observational studies with very high heterogeneity and low certainty (as rated by the authors): OE1 downgraded to OE2. Reasons are a narrative synthesis, not ranked figures. For A4 theatres (Jan): day-of-surgery cancellation rate with the four reason groups is a ready KPI definition; scheduling, instruments and staffing reasons are the operational ones.'
+review_by: '2031-12-01'

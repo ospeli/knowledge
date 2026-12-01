@@ -1,0 +1,46 @@
+id: kc-2026-0182
+version: 1
+status: candidate
+title: Rule-based autoverification cut post-analytical lab turnaround from 57.6 to 37.5 minutes
+summary: A Chinese hospital laboratory added autoverification rules (with an image check for sample quality) to coagulation testing. About 70% of results passed automatically, matching manual review, and mean time from analysis to released result fell from 57.6 to 37.5 minutes.
+intervention: Autoverification rules with automated sample-quality image check; staff review results that fail the rules
+comparator: Manual review of every result (22 weeks before)
+source:
+  doi: 10.1055/a-2969-4493
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1055/a-2969-4493
+domains:
+- A6_laboratory
+design: its_uncontrolled
+evidence_level: OE4
+setting:
+  country: CN
+  income: UMIC
+  facility: tertiary_hospital_laboratory
+kpis:
+- name: post_analytical_turnaround_time
+  definition: Mean time from analysis to result release, coagulation tests, 22 weeks before vs after
+  effect:
+    value: 57.6 to 37.5
+    unit: minutes
+  evidence:
+    quote: After implementation, mean post-analytical TAT decreased from 57.6 to 37.5 min.
+- name: autoverification_pass_rate
+  definition: Share of coagulation results released by the rules without manual review
+  effect:
+    value: '69.80'
+    unit: '%'
+    ci:
+    - '69.20'
+    - '70.40'
+  evidence:
+    quote: 'The autoverification pass rate (69.80%, 95%CI: 69.20-70.40%) closely matched that of manual review (69.82%), with a positive predictive value (PPV) of 99.3% (95%CI: 99.20-99.40%) and negative predictive value (NPV) of 100% (95%CI: 99.98-100.00%), indicating strong agreement.'
+implementation_needs:
+- laboratory information system that can hold verification rules
+- rules agreed by the laboratory, with department-specific ones where needed
+- staff review queue for results that fail the rules
+- an off switch back to full manual review
+lmic_applicability: partial
+notes: 'Single-site interrupted time series; the turnaround change has no CI and no control: OE3 downgraded to OE4. The AI part (image recognition of haemolysed, icteric and lipaemic samples) only sorts samples; people still review flagged results, which fits "people decide". Accuracy figures are reported here only as agreement with manual review, not as clinical advice. For A5 diagnostics (Jan): a "released automatically vs reviewed" split and post-analytical turnaround are measurable from timestamps. LMIC partial: needs a LIS and analyser integration.'
+review_by: '2031-12-01'

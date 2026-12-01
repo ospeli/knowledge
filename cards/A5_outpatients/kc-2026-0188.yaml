@@ -1,0 +1,45 @@
+id: kc-2026-0188
+version: 1
+status: candidate
+title: Clinic registration took a median 159 minutes; 42.5% dissatisfied (Nigeria)
+summary: At a Nigerian public teaching hospital's general outpatient clinic, patients took a median 159 minutes from arrival to finishing registration, including 20 minutes at the payment window and 27 at the records window. Over two in five (42.5%) were dissatisfied with the records window time, mainly because of long queues and few staff.
+intervention: None (cross-sectional study)
+comparator: None
+source:
+  doi: 10.1111/jep.70759
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1111/jep.70759
+domains:
+- A5_outpatients
+- E4_patient_experience
+- A1_access_scheduling
+design: other
+evidence_level: OE5
+setting:
+  country: NG
+  income: LMIC
+  facility: tertiary_hospital_general_outpatient_clinic
+kpis:
+- name: arrival_to_registration_complete
+  definition: Median minutes from clinic arrival to completed registration (362 patients)
+  effect:
+    value: '159'
+    unit: minutes
+- name: registration_step_times
+  definition: 'Median minutes: arrival to start of payment; at payment window; at records window'
+  effect:
+    value: 60; 20; 27
+    unit: minutes
+- name: dissatisfied_with_records_window_time
+  definition: Share of patients dissatisfied with time at the records window
+  effect:
+    value: '42.5'
+    unit: '%'
+implementation_needs:
+- timestamps at arrival, payment and records windows
+- queue length at each window
+- patient feedback question on registration wait
+lmic_applicability: 'yes'
+notes: 'Tier C: abstract read via PubMed (PMID 43094156); own words, no quotes; numbers need a reviewer check. Single-site cross-sectional, no comparison: OE5. Demographic determinants in the abstract are left out as not operational. For A1 outpatients (Dec), E4 (Dec) and X1 walk mode: a ready example of step-by-step registration timing (pay, records) before the patient is seen; the authors suggest other payment methods and electronic records.'
+review_by: '2031-12-01'
