@@ -1,6 +1,6 @@
 id: kc-2026-0181
 version: 1
-status: candidate
+status: approved
 title: Sharing costly non-formulary vials across same-day patients cut calculated vial use by 151
 summary: A Saudi tertiary hospital pharmacy calculated what it would buy if patients on the same high-cost medicine had doses prepared in the same session, so one vial serves more than one patient. Calculated acquisition cost fell 12.04% and whole-vial needs fell from 1,458 to 1,307. These are calculated cost avoidance figures, not measured net savings.
 intervention: Same-session paired dose preparation (shared vial strategy)
@@ -42,3 +42,8 @@ implementation_needs:
 lmic_applicability: partial
 notes: 'Calculated (modelled) figures from 14 patients at one site, based on regular schedules; the authors say these are gross cost avoidance, not verified net savings, and that safety and microbiological validation are still needed. No CI: OE5. Operational point only (scheduling and preparation), no dosing content. For A6 pharmacy operations (Jan) and B4 stores (Dec): track vials opened vs doses given and wasted part-vials for high-cost items. LMIC partial: the scheduling idea transfers; it depends on safe aseptic preparation capacity.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier A: both quotes verbatim in stored abstract; 12.04% and 1,458 to 1,307 vials match; calculated gross cost avoidance (not measured savings) stated; scheduling/preparation logistics only, no dosing.'

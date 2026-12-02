@@ -1,8 +1,8 @@
 id: kc-2026-0187
 version: 1
-status: candidate
+status: approved
 title: Two minor procedure rooms nearly doubled patients treated per clinic day
-summary: In a Canadian outpatient plastic surgery clinic, running two minor procedure rooms in parallel instead of one raised the median number of patients treated per clinic day from 9 to 17 and cut the surgeon's idle time between patients from about a third to under 5% of clinic time.
+summary: In a Canadian outpatient plastic surgery clinic, running two minor procedure rooms in parallel instead of one raised the median number of patients treated per clinic day from 9 to 17 and cut the surgeon's clinic time outside direct patient care from 32.57% to 4.85%.
 intervention: Two minor procedure rooms used in parallel (prepare one while the other is in use)
 comparator: One minor procedure room
 source:
@@ -25,11 +25,15 @@ kpis:
   effect:
     value: 17.0 vs 9.0
     unit: patients per day
+  evidence:
+    checked_by: ospeli-review-bot
 - name: clinic_time_in_direct_care
   definition: Share of clinic time spent in direct patient care, two rooms vs one
   effect:
     value: 95.15 vs 67.43
     unit: '%'
+  evidence:
+    checked_by: ospeli-review-bot
 - name: adjusted_direct_care_time_difference
   definition: Case-mix adjusted difference in direct care time, two rooms vs one
   effect:
@@ -38,10 +42,17 @@ kpis:
     ci:
     - '10.70'
     - '30.58'
+  evidence:
+    checked_by: ospeli-review-bot
 implementation_needs:
 - a second room and equipment set
 - staff to turn over and prepare the second room
 - booking template that alternates rooms
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 42964493); finding in own words, no quotes; numbers need a reviewer check. Prospective pilot over 8 clinic days with one surgeon at one site: OE4. The measure is room use and patients per session, not individual performance. For A1 outpatients and clinics (Dec): room-in-use vs room-idle time per session is easy to log. LMIC partial: needs a spare room and turnover staff.'
+notes: 'Tier C: abstract read via PubMed (PMID 42964493); finding in own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Prospective quasi-experimental pilot over 8 clinic days with one surgeon at one site (adults, elective procedures under local anaesthesia): OE4. The 20.64 adjusted difference is reported as B; percentage points assumed from the outcome scale. The measure is room use and patients per session, not individual performance. For A1 outpatients and clinics (Dec): room-in-use vs room-idle time per session is easy to log. LMIC partial: needs a spare room and turnover staff.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier C: 17.0 vs 9.0, 95.15 vs 67.43, B 20.64 (CI 10.70-30.58) checked against PubMed abstract (PMID 42964493); summary reworded to the source (time outside direct care, not "idle time between patients"); no quotes.'

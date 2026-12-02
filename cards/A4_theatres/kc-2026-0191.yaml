@@ -1,8 +1,8 @@
 id: kc-2026-0191
 version: 1
-status: candidate
-title: About 1 in 7 elective operations is cancelled on the day, more in low-income settings
-summary: A systematic review of 37 studies with a strict definition found a pooled day-of-surgery cancellation rate of 14% (95% CI 13–16%), higher in low- and lower-middle-income settings. Common reasons included patients declining, not fasted, medical instability, scheduling errors or overbooking, missing instruments and staff shortages.
+status: approved
+title: About 1 in 7 elective operations is cancelled on the day, more in lower-income settings
+summary: A systematic review of 37 studies with a strict definition found a pooled day-of-surgery cancellation rate of 14% (95% CI 13–16%), higher estimates in low- and lower-middle-income settings. Common reasons included patients declining, not fasted, medical instability, improper scheduling or overbooking, missing instruments and staff shortages.
 intervention: None (systematic review and meta-analysis of incidence)
 comparator: None
 source:
@@ -28,10 +28,17 @@ kpis:
     ci:
     - '13'
     - '16'
+  evidence:
+    checked_by: ospeli-review-bot
 implementation_needs:
 - cancellation recorded on the day with a coded reason
 - 'reason codes in four groups: patient, medical/anaesthesia, administrative/system, surgery/staff'
 - pre-operative assessment and fasting checks before the list
 lmic_applicability: 'yes'
-notes: 'Tier C: abstract read via PubMed (PMID 42865103); own words, no quotes; numbers need a reviewer check. Systematic review of observational studies with very high heterogeneity and low certainty (as rated by the authors): OE1 downgraded to OE2. Reasons are a narrative synthesis, not ranked figures. For A4 theatres (Jan): day-of-surgery cancellation rate with the four reason groups is a ready KPI definition; scheduling, instruments and staffing reasons are the operational ones.'
+notes: 'Tier C: abstract read via PubMed (PMID 42865103); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Systematic review of observational studies with very high heterogeneity (I² 99.91%) and low certainty (as rated by the authors): OE1 downgraded to OE2. Reasons are a narrative synthesis, not ranked figures. For A4 theatres (Jan): day-of-surgery cancellation rate with the four reason groups is a ready KPI definition; scheduling, instruments and staffing reasons are the operational ones.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier C: 37 studies, 14% (CI 13-16) and reasons checked against PubMed abstract (PMID 42865103); OE2 kept (SR of observational studies, low certainty, extreme heterogeneity); title "low-income" to "lower-income" to match source; no quotes.'

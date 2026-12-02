@@ -1,6 +1,6 @@
 id: kc-2026-0193
 version: 1
-status: candidate
+status: approved
 title: Severe ED crowding linked to far higher odds of patients leaving before treatment
 summary: In an Australian emergency department, 2.9% of 37,137 presentations left before treatment. Compared with "busy" periods on a crowding score, severe overcrowding was linked to 2.5 times the odds of leaving and "dangerously overcrowded" periods to about 15 times, which the authors read as a system signal rather than a patient trait.
 intervention: None (observational comparison)
@@ -25,6 +25,8 @@ kpis:
   effect:
     value: 2.9 (1064 of 37137)
     unit: '%'
+  evidence:
+    checked_by: ospeli-review-bot
 - name: did_not_wait_odds_severe_overcrowding
   definition: Adjusted odds of leaving before treatment, severe overcrowding vs busy
   effect:
@@ -33,6 +35,8 @@ kpis:
     ci:
     - '1.99'
     - '3.24'
+  evidence:
+    checked_by: ospeli-review-bot
 - name: did_not_wait_odds_dangerous_overcrowding
   definition: Adjusted odds of leaving before treatment, dangerously overcrowded vs busy
   effect:
@@ -41,10 +45,17 @@ kpis:
     ci:
     - '10.15'
     - '22.05'
+  evidence:
+    checked_by: ospeli-review-bot
 implementation_needs:
 - a crowding score recorded at set times (the study used NEDOCS)
 - left-before-treatment recorded as a departure type
 - time of arrival linked to the crowding level
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 43036935); own words, no quotes; numbers need a reviewer check. Single-site observational study with adjusted odds ratios and CIs: OE4. Association, not cause. For A2 ED (Jan): left-before-treatment rate shown against the crowding level as a system indicator. LMIC partial: the crowding score needs regular counts of patients and beds.'
+notes: 'Tier C: abstract read via PubMed (PMID 43036935); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Single-site observational study with adjusted odds ratios and CIs: OE4. Association, not cause. For A2 ED (Jan): left-before-treatment rate shown against the crowding level as a system indicator. LMIC partial: the crowding score needs regular counts of patients and beds.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier C: 2.9% (1064/37,137), AOR 2.53 (1.99-3.24) and 14.99 (10.15-22.05) checked against PubMed abstract (PMID 43036935); single quaternary ED, association only: OE4; no quotes.'

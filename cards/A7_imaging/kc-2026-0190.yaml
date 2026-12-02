@@ -1,10 +1,10 @@
 id: kc-2026-0190
 version: 1
-status: candidate
+status: approved
 title: Emergency CT reports took about a third longer with no radiologist on site after hours
-summary: A Polish hospital compared after-hours emergency CT report times by whether the duty roster had a radiologist on site. Median scan-to-report time was 58 minutes with and 81 minutes without; after adjustment, reports took 33.9% longer without an on-site radiologist, more so for abdominal and pelvic CT.
+summary: A Polish hospital (country from author affiliations) compared after-hours emergency CT report times by whether the duty roster had a radiologist on site. Median scan-to-report time was 58 minutes with and 81 minutes without; after adjustment, reports took 33.9% longer without an on-site radiologist, more so for abdominal and pelvic CT.
 intervention: On-site CT radiologist rostered after hours
-comparator: No on-site radiologist (remote or deferred reporting)
+comparator: Periods with no on-site CT radiologist on the as-worked duty roster
 source:
   doi: 10.1016/j.ejrad.2026.113332
   tier: C
@@ -26,6 +26,8 @@ kpis:
   effect:
     value: 58 vs 81
     unit: minutes
+  evidence:
+    checked_by: ospeli-review-bot
 - name: adjusted_turnaround_increase_without_onsite
   definition: Adjusted increase in report turnaround without an on-site radiologist
   effect:
@@ -34,10 +36,17 @@ kpis:
     ci:
     - '25.4'
     - '43.0'
+  evidence:
+    checked_by: ospeli-review-bot
 implementation_needs:
 - scan completed and report finalised timestamps
 - duty roster by hour linked to the scans
 - reporting route recorded (on site, remote)
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 42966148); own words, no quotes; numbers need a reviewer check. Single-site retrospective cohort with adjustment and a staffing-boundary check: OE4. Measures roster cover against report time, not individual radiologists. For A5 diagnostics (Jan) and A2 ED (Jan): imaging turnaround by hour against roster cover shows where cover gaps sit. LMIC partial: the measure transfers; many sites have no after-hours radiologist at all.'
+notes: 'Tier C: abstract read via PubMed (PMID 42966148); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Retrospective roster-based cohort (one duty roster, so single department; site not named in the abstract) over July 2025 to June 2026, with adjustment and a staffing-boundary check: OE4. Measures roster cover against report time, not individual radiologists. For A5 diagnostics (Jan) and A2 ED (Jan): imaging turnaround by hour against roster cover shows where cover gaps sit. LMIC partial: the measure transfers; many sites have no after-hours radiologist at all.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier C: 58 vs 81 min, 13,270 packages and +33.9% (CI 25.4-43.0) checked against PubMed abstract (PMID 42966148); comparator corrected (exposure is roster absence; actual reporting route was secondary, not "remote or deferred"); no quotes.'

@@ -1,9 +1,9 @@
 id: kc-2026-0192
 version: 1
-status: candidate
-title: Automated outpatient dispensing cut medicine collection time from 17.2 to 11.6 minutes
-summary: A Chinese women's and children's hospital linked its automatic dispenser, smart storage and hospital information system, using past demand to pre-stock common medicines. Outpatient medicine collection time fell from 17.2 to 11.6 minutes and the dispensing error rate from 0.19% to 0.04%.
-intervention: Integrated automatic dispensing with demand-based pre-stocking
+status: approved
+title: Outpatient medicine collection time fell from 17.2 to 11.6 min with automated dispensing
+summary: A Chinese women's and children's hospital linked its automatic dispenser, smart storage and hospital information system, and used data mining to predict demand for commonly prescribed medicines. Outpatient medicine collection time fell from 17.2 to 11.6 minutes and the dispensing error rate from 0.19% to 0.04%.
+intervention: Integrated automatic dispensing with data-mining demand prediction
 comparator: Previous manual collection process
 source:
   doi: 10.1097/qmh.0000000000000586
@@ -25,15 +25,24 @@ kpis:
   effect:
     value: 17.2 to 11.6
     unit: minutes
+  evidence:
+    checked_by: ospeli-review-bot
 - name: dispensing_error_rate
   definition: Dispensing error rate, before vs after
   effect:
     value: 0.19 to 0.04
     unit: '%'
+  evidence:
+    checked_by: ospeli-review-bot
 implementation_needs:
 - prescription-received and medicine-handed-over timestamps
 - dispensing errors logged with a fixed definition
 - dispensing equipment linked to the information system
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 43043993); own words, no quotes; numbers need a reviewer check. Single-site before-after, no CI, measurement periods not given in the abstract: OE4 downgraded to OE5. For A6 pharmacy operations (Jan): collection time and dispensing error rate are the two KPIs; the demand-based pre-stocking idea works without the machines. LMIC partial: automation is costly.'
+notes: 'Tier C: abstract read via PubMed (PMID 43043993); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Single-site before-after, no CI, measurement periods and sample sizes not given in the abstract: OE4 downgraded to OE5. For A6 pharmacy operations (Jan): collection time and dispensing error rate are the two KPIs. LMIC partial: automation is costly.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier C: 17.2 to 11.6 min and 0.19% to 0.04% checked against PubMed abstract (PMID 43043993); "pre-stock" and unsupported "works without the machines" claim removed; OE5 confirmed; no quotes. Title de-causalised (before-after).'

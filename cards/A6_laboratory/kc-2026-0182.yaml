@@ -1,7 +1,7 @@
 id: kc-2026-0182
 version: 1
-status: candidate
-title: Rule-based autoverification cut post-analytical lab turnaround from 57.6 to 37.5 minutes
+status: approved
+title: Post-analytical lab turnaround fell from 57.6 to 37.5 minutes after autoverification
 summary: A Chinese hospital laboratory added autoverification rules (with an image check for sample quality) to coagulation testing. About 70% of results passed automatically, matching manual review, and mean time from analysis to released result fell from 57.6 to 37.5 minutes.
 intervention: Autoverification rules with automated sample-quality image check; staff review results that fail the rules
 comparator: Manual review of every result (22 weeks before)
@@ -42,5 +42,10 @@ implementation_needs:
 - staff review queue for results that fail the rules
 - an off switch back to full manual review
 lmic_applicability: partial
-notes: 'Single-site interrupted time series; the turnaround change has no CI and no control: OE3 downgraded to OE4. The AI part (image recognition of haemolysed, icteric and lipaemic samples) only sorts samples; people still review flagged results, which fits "people decide". Accuracy figures are reported here only as agreement with manual review, not as clinical advice. For A5 diagnostics (Jan): a "released automatically vs reviewed" split and post-analytical turnaround are measurable from timestamps. LMIC partial: needs a LIS and analyser integration.'
+notes: 'Single-site interrupted time series; the turnaround change has no CI and no control: OE3 downgraded to OE4. The AI part (image recognition of haemolysed, icteric and lipaemic samples) only sorts samples; results that fail the rules go to manual review (how autoverification works; the abstract does not detail the review queue). Accuracy figures are reported here only as agreement with manual review, not as clinical advice. For A5 diagnostics (Jan): a "released automatically vs reviewed" split and post-analytical turnaround are measurable from timestamps. LMIC partial: needs a LIS and analyser integration.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier A: quotes verbatim; 57.6 to 37.5 min and 69.80% (CI 69.20-70.40) match; uncontrolled ITS, single site, no CI on TAT: OE4 confirmed; diagnostic-accuracy figures excluded; notes no longer assert review-queue detail absent from the abstract. Title de-causalised (uncontrolled ITS).'

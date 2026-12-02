@@ -1,6 +1,6 @@
 id: kc-2026-0184
 version: 1
-status: candidate
+status: approved
 title: 'Six-year blood component QC audit: 80–95% of sampled units met standards'
 summary: Three tertiary hospital blood banks in Dhaka tested four units of each blood component every month for six years against international (AABB) quality standards. Compliance was 91–95% for whole blood, red cells and platelets, and 80% for fresh frozen plasma, which could only be checked with a surrogate test for cost reasons.
 intervention: None (monthly sampled quality control of blood components)
@@ -32,5 +32,10 @@ implementation_needs:
 - pass/fail recorded against the chosen standard
 - analyser access (cell counter, coagulation analyser)
 lmic_applicability: 'yes'
-notes: 'Retrospective multicentre audit, no comparison or CI: OE5. The FFP figure is from a surrogate test, so it is not like for like. Blood bank quality control is laboratory operations; no transfusion decisions are implied. For A5 diagnostics (Jan): "share of QC samples passing, per component, per month" is a simple KPI that fits the event log.'
+notes: 'Retrospective multicentre audit, no comparison and no CI reported (the methods mention a 95% CI but none is given): OE5. The FFP figure is from a surrogate test, so it is not like for like. Blood bank quality control is laboratory operations; no transfusion decisions are implied. For A5 diagnostics (Jan): "share of QC samples passing, per component, per month" is a simple KPI that fits the event log.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier A: quote verbatim; five compliance figures match; FFP surrogate caveat present; lab QC operations, no transfusion advice; hospital names in source not carried into card.'

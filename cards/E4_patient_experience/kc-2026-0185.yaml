@@ -1,8 +1,8 @@
 id: kc-2026-0185
 version: 1
-status: candidate
+status: approved
 title: ED stays over three hours linked to lower patient experience scores in Oman
-summary: A survey of 822 patients and relatives in four Omani public emergency departments found experience was generally good. After adjustment, a stay of more than three hours was linked to a 0.31-point lower score (on a five-point scale) than a stay of one to two hours; hospital and shift were not.
+summary: A survey of 822 patients and relatives in four Omani public emergency departments found experience was generally good. After adjustment, a stay of more than three hours was linked to a 0.31-point lower experience score (five-category scale) than a stay of one to two hours; hospital and shift were not.
 intervention: None (cross-sectional survey)
 comparator: ED stay of 1–2 hours
 source:
@@ -22,7 +22,7 @@ setting:
   sites: 4
 kpis:
 - name: experience_score_by_length_of_stay
-  definition: Adjusted difference in mean experience item score (1-5), self-reported ED stay over 3 hours vs 1-2 hours
+  definition: Adjusted difference in experience score (adapted 20-item BEPSS, five response categories), self-reported ED stay over 3 hours vs 1-2 hours
   effect:
     value: '-0.31'
     unit: points
@@ -35,3 +35,8 @@ implementation_needs:
 lmic_applicability: partial
 notes: 'Cross-sectional, self-reported length of stay, no CI in the abstract: OE5. Association only. For E4 patient experience (Dec) and A2 ED (Jan): link the experience score to measured stay, and the authors suggest better communication during delays. LMIC partial: survey method transfers; the score scale is local.'
 review_by: '2031-12-01'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-02'
+  notes: 'Tier B: quote verbatim; -0.31 and 822 respondents match; adjusted association only, self-reported stay, no CI: OE5; KPI definition reworded to the scale the abstract names.'
