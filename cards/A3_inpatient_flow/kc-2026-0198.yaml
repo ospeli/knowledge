@@ -1,0 +1,44 @@
+id: kc-2026-0198
+version: 1
+status: candidate
+title: Stepwise family-centred care changes in a NICU came with shorter stays
+summary: A Korean level III NICU opened parental access, widened skin-to-skin contact, made the unit family-friendly and trained staff in small steps. Parental visits more than doubled and median stay for very preterm infants fell from 74 to 45 days, with no change in readmissions.
+intervention: Stepwise four-domain family-centred care QI (parental access, skin-to-skin, environment, staff education)
+comparator: Pre-QI period (2023)
+source:
+  doi: 10.5385/nm.26022
+  tier: B
+  licence: cc-by-nc
+  url: https://doi.org/10.5385/nm.26022
+domains:
+- A3_inpatient_flow
+- E4_patient_experience
+design: before_after
+evidence_level: OE4
+setting:
+  country: KR
+  income: HIC
+  facility: level3_nicu
+kpis:
+- name: parental_visits_per_week
+  definition: Median parental visits per infant per week, pre-QI vs late QI
+  effect:
+    value: 2.9 to 6.4
+    unit: visits per week
+  evidence:
+    quote: From PreQI to PostQI-2, median parental visits increased from 2.9 to 6.4/week (p<0.001), paternal visits from 28.2% to 53.8% (p=0.023), SSC from 24.0% to 100% (p<0.001), and direct breastfeeding from 24.0% to 58.1% (p=0.016).
+- name: nicu_length_of_stay_days
+  definition: Median NICU length of stay, preterm infants, pre-QI vs late QI
+  effect:
+    value: 74 to 45
+    unit: days
+  evidence:
+    quote: Sepsis decreased from 12.0% to 0% (p=0.046), and median length of stay from 74 to 45 days (p<0.001).
+implementation_needs:
+- a written parental access policy
+- space and seating for parents at the cot side
+- staff education
+- visit and skin-to-skin logs
+lmic_applicability: partial
+notes: 'Tier B (CC BY-NC): quotes from the stored abstract. Single-unit retrospective before-after, 98 infants in three periods, no CI: OE4. Clinical outcomes (sepsis, feeding) are not carded; only the organisational change, visits and length of stay. For module A7 Maternity and children (Jan). LMIC partial: low-cost changes, but space for parents may be short.'
+review_by: '2031-12-03'

@@ -1,0 +1,35 @@
+id: kc-2026-0196
+version: 1
+status: candidate
+title: ED radiology time did not differ between shorter and longer ED stays
+summary: In an Indonesian public hospital ED, 102 patients were observed. Median radiology examination time was similar in patients staying 2–6 hours and those staying 6–24 hours, so the authors point to other causes of long stays such as specialist review and bed availability.
+intervention: None (observational comparison)
+comparator: Patients with ED length of stay over 2 to under 6 hours vs over 6 to under 24 hours
+source:
+  doi: 10.47539/gk.v18i2.550
+  tier: B
+  licence: cc-by-sa
+  url: https://doi.org/10.47539/gk.v18i2.550
+domains:
+- A2_emergency_flow
+- A7_imaging
+design: other
+evidence_level: OE5
+setting:
+  country: ID
+  income: UMIC
+  facility: public_hospital_ed
+kpis:
+- name: radiology_duration_by_los_group
+  definition: Median radiology examination time, by ED length-of-stay group
+  effect:
+    value: 11,00 vs 7,00 (IQR 10 each)
+    unit: minutes
+  evidence:
+    quote: 'The median radiology turnaround time for the >2 to <6 hours LOS group was 11,00 minutes (IQR: 10) and 7,00 minutes (IQR: 10) for the >6 to <24 hours LOS group.'
+implementation_needs:
+- observation sheet or timestamps for imaging request, examination and return
+- ED arrival and departure times
+lmic_applicability: 'yes'
+notes: 'Tier B (CC BY-SA): stored abstract, quote kept verbatim including decimal commas. Single-site prospective observational study, n=102, non-probability sample, no significant difference (p=0.127): OE5. A null finding useful for walk mode: when stays are long, look past imaging to specialist review and bed waits. For module A2 ED and A5 Diagnostics (Jan).'
+review_by: '2031-12-03'

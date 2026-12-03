@@ -1,0 +1,50 @@
+id: kc-2026-0199
+version: 1
+status: candidate
+title: Medical respite for homeless patients linked to fewer ED visits and inpatient days
+summary: An Edmonton medical respite programme gives short-term residential care to people experiencing homelessness who are medically stable but cannot recover in a shelter. Compared with matched controls, participants had larger falls in ED/urgent care visits, admissions and inpatient days, though rate-adjusted differences were not significant.
+intervention: Medical respite care programme (short-term residential recovery care)
+comparator: Matched people experiencing homelessness without respite care
+source:
+  doi: 10.1111/jep.70647
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1111/jep.70647
+domains:
+- A3_inpatient_flow
+- A2_emergency_flow
+- E2_primary_community
+design: controlled_before_after
+evidence_level: OE4
+setting:
+  country: CA
+  income: HIC
+  facility: community_respite_programme
+kpis:
+- name: ed_ucc_visits_did
+  definition: Difference-in-differences in ED/urgent care visits per person
+  effect:
+    value: '-1.22'
+    unit: visits
+    ci:
+    - '-2.03'
+    - '-0.42'
+  evidence:
+    quote: DiD analyses showed larger reductions in the MRCP group for ED/UCC visits (DiD -1.22; 95% CI -2.03 to -0.42), inpatient admissions (-0.39; 95% CI -0.64 to -0.15), and inpatient days (-4.83; 95% CI -9.27 to -0.39).
+- name: inpatient_days_did
+  definition: Difference-in-differences in inpatient days per person
+  effect:
+    value: '-4.83'
+    unit: days
+    ci:
+    - '-9.27'
+    - '-0.39'
+  evidence:
+    quote: DiD analyses showed larger reductions in the MRCP group for ED/UCC visits (DiD -1.22; 95% CI -2.03 to -0.42), inpatient admissions (-0.39; 95% CI -0.64 to -0.15), and inpatient days (-4.83; 95% CI -9.27 to -0.39).
+implementation_needs:
+- a respite facility with on-site care staff
+- referral route from hospital discharge teams
+- linked ED and admission data
+lmic_applicability: uncertain
+notes: 'Matched cohort with difference-in-differences, 143 vs 546; authors call it exploratory because pre-index use and trends differed, and person-time-adjusted rates were not significant: controlled before-after downgraded to OE4. For module A9 Mental health and long-stay (discharge/placement) and A2 ED (Jan): a placement option for patients who cannot be discharged to the street.'
+review_by: '2031-12-03'

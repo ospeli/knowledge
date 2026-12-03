@@ -1,0 +1,35 @@
+id: kc-2026-0194
+version: 1
+status: candidate
+title: Decentralised viral load testing on existing GeneXpert machines cut turnaround to 1 day
+summary: An Indian TB diagnostic site added HIV viral load tests to its existing GeneXpert machines. Median result turnaround was 1 day against 10 days for the central laboratory platform, and TB testing backlog did not rise because the machines had spare capacity.
+intervention: HIV-1 viral load testing on GeneXpert machines already used for TB testing
+comparator: Centralised testing on the reference (Abbott) platform
+source:
+  doi: 10.1038/s41598-026-79387-0
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1038/s41598-026-79387-0
+domains:
+- A6_laboratory
+design: mixed_methods
+evidence_level: OE4
+setting:
+  country: IN
+  income: LMIC
+  facility: tb_diagnostic_laboratory
+kpis:
+- name: turnaround_time_days
+  definition: Median days from sample to result, viral load test
+  effect:
+    value: 1 (IQR 0–2) vs 10 (IQR 9–13)
+    unit: days
+  evidence:
+    quote: Median TAT for VL testing was 1 day (IQR 0–2) using GeneXpert compared with 10 days (IQR 9–13) using the Abbott platform (p < 0.01).
+implementation_needs:
+- spare capacity on existing GeneXpert modules checked from operational data
+- sample-received and result-released timestamps
+- agreement between ART and TB programmes on shared equipment use
+lmic_applicability: 'yes'
+notes: 'Mixed-methods programme evaluation at one site; no randomisation or CI on the turnaround difference: OE4. Backlog finding reported as a weak correlation, not a trial. For module A5 Diagnostics (Jan): turnaround time and spare instrument capacity as KPIs; supports sharing analysers across programmes.'
+review_by: '2031-12-03'

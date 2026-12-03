@@ -1,0 +1,43 @@
+id: kc-2026-0207
+version: 1
+status: candidate
+title: Theatre power-down prompts saved an estimated $21,088 a year across 37 rooms
+summary: At a US level 1 trauma centre with 37 operating rooms, anaesthesia staff were briefed and given reminders to switch off gas machines, monitors, auxiliary oxygen and lights when rooms were not in use. Compliance rose, with an estimated yearly saving of $21,088 and 41 tonnes less CO2.
+intervention: Staff-led power-down of anaesthesia equipment and lights in idle operating rooms
+comparator: Practice before the initiative
+source:
+  doi: 10.70278/aanaj/.000001061
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.70278/aanaj/.000001061
+domains:
+- A4_theatres
+- B2_estates_facilities
+design: before_after
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: level1_trauma_centre_theatres
+kpis:
+- name: energy_cost_saving
+  definition: Estimated annual energy cost saving
+  effect:
+    value: '21088'
+    unit: USD per year
+  evidence:
+    checked_by: ''
+- name: co2_reduction
+  definition: Estimated annual CO2 reduction
+  effect:
+    value: '41'
+    unit: metric tonnes per year
+  evidence:
+    checked_by: ''
+implementation_needs:
+- an end-of-list power-down checklist
+- visual reminders on equipment
+- audits of rooms left powered on
+lmic_applicability: 'yes'
+notes: 'Tier C: abstract read via PubMed (PMID 43076882); own words, no quotes; checked_by left for a human reviewer. QI pre-post with estimated, not metered, savings; compliance rise not quantified in the abstract: OE5. For module A4 Theatres (Jan) and B2 Facilities (Mar): a power-down check at list end. LMIC yes: no cost beyond reminders, and saves power where supply is short.'
+review_by: '2031-12-03'

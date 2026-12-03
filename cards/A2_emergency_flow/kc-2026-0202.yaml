@@ -1,0 +1,44 @@
+id: kc-2026-0202
+version: 1
+status: candidate
+title: Sending urgent outpatients straight to CT instead of the ED halved time to report
+summary: A US system let primary care send lower-acuity patients needing same-day CT straight to radiology instead of the ED. Median time from arrival to final imaging report was 156 minutes, against 305 for similar ED patients; a minority were later referred to the ED.
+intervention: Direct-to-radiology pathway for urgent outpatient CT (DREAM)
+comparator: ED patients with similar urgent CT who were discharged
+source:
+  doi: 10.1016/j.jcjq.2026.08.002
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1016/j.jcjq.2026.08.002
+domains:
+- A2_emergency_flow
+- A7_imaging
+- A1_access_scheduling
+design: other
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: health_system_radiology
+kpis:
+- name: arrival_to_report_min
+  definition: Median minutes from arrival to final imaging report
+  effect:
+    value: 156 vs 305
+    unit: minutes
+  evidence:
+    checked_by: ''
+- name: referred_to_ed_48h
+  definition: Patients with positive findings referred to the ED within 48 hours
+  effect:
+    value: 9 of 62
+    unit: patients
+  evidence:
+    checked_by: ''
+implementation_needs:
+- same-day CT slots held for primary care
+- agreed criteria for which urgent complaints qualify
+- a route to the ED if the scan needs it
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 42731965); own words, no quotes; checked_by left for a human reviewer. Retrospective pilot, 155 vs 4,182 non-randomised comparison, no CI: OE5. For module A2 ED and A5 Diagnostics (Jan): a diversion pathway and arrival-to-report time. LMIC partial: needs spare same-day CT capacity.'
+review_by: '2031-12-03'

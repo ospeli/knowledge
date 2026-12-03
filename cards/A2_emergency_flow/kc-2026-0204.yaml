@@ -1,0 +1,36 @@
+id: kc-2026-0204
+version: 1
+status: candidate
+title: Opening a primary care centre reversed the rising trend in non-urgent ED visits
+summary: An interrupted time series in Wiener Neustadt, Austria, found that after a new primary health care centre opened, the rising trend in ED admissions reversed. Urgent cases were unaffected; the decline was in non-urgent cases and did not happen immediately.
+intervention: Opening of a primary health care centre
+comparator: ED admission trend before the opening
+source:
+  doi: 10.1016/j.healthpol.2026.105751
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1016/j.healthpol.2026.105751
+domains:
+- A2_emergency_flow
+- E2_primary_community
+design: its_uncontrolled
+evidence_level: OE3
+setting:
+  country: AT
+  income: HIC
+  facility: hospital_ed_and_primary_care_centre
+kpis:
+- name: ed_admissions_trend
+  definition: ED admissions trend coefficient before vs after opening
+  effect:
+    value: 0.01 to -0.03
+    unit: model coefficient (beta)
+  evidence:
+    checked_by: ''
+implementation_needs:
+- ED arrivals by triage category over time
+- seasonal (influenza) adjustment
+- a stable primary care service nearby
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 42691773); own words, no quotes; checked_by left for a human reviewer. Uncontrolled ITS with influenza adjustment: OE3. The abstract also reports a level change at opening and gives no CIs; effect size in patients per period is not stated. For module A2 ED (Jan): track non-urgent arrivals by triage category when local primary care changes.'
+review_by: '2031-12-03'

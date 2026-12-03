@@ -1,0 +1,57 @@
+id: kc-2026-0195
+version: 1
+status: candidate
+title: Pharmacist review of ED orders added about 1 minute to verification and cut overrides
+summary: A US level I trauma centre ED serving a rural area required a pharmacist to review orders for 101 non-urgent cabinet medicines before release. Median order-to-verification time rose from 3 to 4 minutes, total order-to-administration time barely changed, cabinet overrides fell and ED length of stay did not change.
+intervention: Prospective pharmacist order review for non-urgent medicines in automated dispensing cabinets
+comparator: Period before prospective review
+source:
+  doi: 10.67122/001c.171017
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.67122/001c.171017
+domains:
+- A2_emergency_flow
+- A8_pharmacy
+design: before_after
+evidence_level: OE4
+setting:
+  country: US
+  income: HIC
+  facility: level1_trauma_centre_ed
+kpis:
+- name: order_to_verification_min
+  definition: Median minutes from medicine order entry to pharmacist verification
+  effect:
+    value: 3 to 4
+    unit: minutes
+  evidence:
+    quote: Median time from order entry to verification increased (p=0.018) from 3 to 4 minutes pre- to post-intervention; however, variance decreased from 60.2 to 37.4 minutes 2 (p=0.001).
+- name: order_to_administration_min
+  definition: Median minutes from order entry to medicine given, pre vs post
+  effect:
+    value: 24 vs 25
+    unit: minutes
+  evidence:
+    quote: No differences were identified in median time for any other step of the medication-use process with total time from order entry to medication administration of 24 and 25 minutes in the pre- and post-intervention groups, respectively.
+- name: cabinet_override_rate
+  definition: Share of cabinet removals made by override
+  effect:
+    value: 6.98 to 4.55
+    unit: '%'
+  evidence:
+    quote: Override rates declined from 6.98% to 4.55% (p<0.001) from pre- to post-intervention, and ED LOS did not change significantly (p=0.516) with median times of 4.24 and 4.13 hours, respectively.
+- name: ed_length_of_stay_h
+  definition: Median ED length of stay, pre vs post (not significant)
+  effect:
+    value: 4.24 vs 4.13
+    unit: hours
+  evidence:
+    quote: Override rates declined from 6.98% to 4.55% (p<0.001) from pre- to post-intervention, and ED LOS did not change significantly (p=0.516) with median times of 4.24 and 4.13 hours, respectively.
+implementation_needs:
+- an ED pharmacist present on shift (verification was faster when present)
+- list of non-urgent medicines that need review
+- order, verification and administration timestamps
+lmic_applicability: uncertain
+notes: 'Single-site retrospective before-after, 2,405 orders, no CI: OE4. Operational only: this card covers the timing and override workflow, not prescribing decisions. For module A2 ED and A6 Pharmacy operations (Jan): step times in the medicine-use process and override rate. LMIC uncertain: needs automated cabinets and an ED pharmacist.'
+review_by: '2031-12-03'

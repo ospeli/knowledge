@@ -1,0 +1,36 @@
+id: kc-2026-0200
+version: 1
+status: candidate
+title: Letting outpatient nurses choose old or new ID check kept phone barcode use at 80–90%
+summary: Three outpatient treatment rooms in a large Japanese hospital added smartphone barcode scanning of the patient ID card, while nurses could still use the old name-check and PC entry when needed. Use of the new flow passed 50% within five months and settled at 80–90%.
+intervention: Smartphone barcode check of patient ID card with an optional fallback workflow
+comparator: Verbal name confirmation and manual PC entry
+source:
+  doi: 10.2196/94511
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.2196/94511
+domains:
+- A5_outpatients
+- D3_it_digital
+design: mixed_methods
+evidence_level: OE5
+setting:
+  country: JP
+  income: HIC
+  facility: hospital_outpatient_treatment_rooms
+kpis:
+- name: new_workflow_uptake
+  definition: Share of authentications and registrations done with the smartphone flow
+  effect:
+    value: 50 within 5 months, then 80 to 90
+    unit: '%'
+  evidence:
+    quote: Within 5 months of introduction, the usage rate of flow B for authentication and registration exceeded 50% across all rooms, eventually stabilizing at 80% to 90%.
+implementation_needs:
+- patient ID card with a printed barcode
+- smartphones linked to the hospital information system
+- a kept fallback route for patients without cards
+lmic_applicability: partial
+notes: 'Single-site mixed-methods work-system study, no comparison group: OE5. Card is about adoption of a phone workflow, not medication decisions. For module A1 Outpatients and clinics (Dec) and the Adoption lead: keep a fallback path rather than forcing one workflow. LMIC partial: needs ID cards with barcodes and linked phones.'
+review_by: '2031-12-03'

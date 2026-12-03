@@ -1,0 +1,39 @@
+id: kc-2026-0203
+version: 1
+status: candidate
+title: Higher psychiatric unit occupancy linked to more ED boarding of psychiatric patients
+summary: 'In a US integrated health system, adult psychiatric ED boarding volume rose with inpatient psychiatry occupancy: about 32 boarders a day below 80% occupancy against 41 at 90% or more. For children the rise began from 60% occupancy; no link was seen for older adults.'
+intervention: None (observational operational analysis)
+comparator: Days with inpatient psychiatry occupancy below 80%
+source:
+  doi: 10.1016/j.jcjq.2026.07.013
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1016/j.jcjq.2026.07.013
+domains:
+- A2_emergency_flow
+- A3_inpatient_flow
+design: other
+evidence_level: OE4
+setting:
+  country: US
+  income: HIC
+  facility: integrated_health_system
+kpis:
+- name: daily_psychiatric_boarders
+  definition: Predicted daily psychiatric ED boarding volume, adults, by unit occupancy
+  effect:
+    value: 31.6 (<80%) vs 41.0 (>=90%)
+    unit: patients per day
+    ci:
+    - 27.6-35.6
+    - 37.3-44.8
+  evidence:
+    checked_by: ''
+implementation_needs:
+- daily psychiatry unit occupancy
+- count of ED patients waiting for a psychiatry bed
+- blocked-bed reasons (staffing, infection)
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 42660694); own words, no quotes; checked_by left for a human reviewer. Retrospective dashboard data with generalised additive models and CIs; association only: OE4. CI values are the two occupancy bands in order. For module A9 Mental health (Jan) and A2 ED: show boarding volume beside psychiatry occupancy, with lower thresholds for children.'
+review_by: '2031-12-03'
