@@ -1,8 +1,8 @@
 id: kc-2026-0196
 version: 1
-status: candidate
+status: approved
 title: ED radiology time did not differ between shorter and longer ED stays
-summary: In an Indonesian public hospital ED, 102 patients were observed. Median radiology examination time was similar in patients staying 2–6 hours and those staying 6–24 hours, so the authors point to other causes of long stays such as specialist review and bed availability.
+summary: In an Indonesian public hospital ED, 102 patients were observed. Median radiology examination time was similar in patients staying 2–6 hours and those staying 6–24 hours, so the authors suggest also examining other factors such as timeliness of specialist review and bed availability.
 intervention: None (observational comparison)
 comparator: Patients with ED length of stay over 2 to under 6 hours vs over 6 to under 24 hours
 source:
@@ -33,3 +33,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Tier B (CC BY-SA): stored abstract, quote kept verbatim including decimal commas. Single-site prospective observational study, n=102, non-probability sample, no significant difference (p=0.127): OE5. A null finding useful for walk mode: when stays are long, look past imaging to specialist review and bed waits. For module A2 ED and A5 Diagnostics (Jan).'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier B: 11,00 vs 7,00 min (IQR 10), p=0.127 matched to stored abstract; summary wording matched to authors'' suggestion; observational n=102: OE5.'

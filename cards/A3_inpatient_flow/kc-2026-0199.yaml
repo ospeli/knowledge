@@ -1,6 +1,6 @@
 id: kc-2026-0199
 version: 1
-status: candidate
+status: approved
 title: Medical respite for homeless patients linked to fewer ED visits and inpatient days
 summary: An Edmonton medical respite programme gives short-term residential care to people experiencing homelessness who are medically stable but cannot recover in a shelter. Compared with matched controls, participants had larger falls in ED/urgent care visits, admissions and inpatient days, though rate-adjusted differences were not significant.
 intervention: Medical respite care programme (short-term residential recovery care)
@@ -48,3 +48,8 @@ implementation_needs:
 lmic_applicability: uncertain
 notes: 'Matched cohort with difference-in-differences, 143 vs 546; authors call it exploratory because pre-index use and trends differed, and person-time-adjusted rates were not significant: controlled before-after downgraded to OE4. For module A9 Mental health and long-stay (discharge/placement) and A2 ED (Jan): a placement option for patients who cannot be discharged to the street.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier A: DiD -1.22 (-2.03 to -0.42) and -4.83 (-9.27 to -0.39) matched to stored abstract; non-significant rate-adjusted results and exploratory status stated; controlled before-after downgraded: OE4.'

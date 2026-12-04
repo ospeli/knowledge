@@ -1,6 +1,6 @@
 id: kc-2026-0198
 version: 1
-status: candidate
+status: approved
 title: Stepwise family-centred care changes in a NICU came with shorter stays
 summary: A Korean level III NICU opened parental access, widened skin-to-skin contact, made the unit family-friendly and trained staff in small steps. Parental visits more than doubled and median stay for very preterm infants fell from 74 to 45 days, with no change in readmissions.
 intervention: Stepwise four-domain family-centred care QI (parental access, skin-to-skin, environment, staff education)
@@ -14,7 +14,7 @@ domains:
 - A3_inpatient_flow
 - E4_patient_experience
 design: before_after
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: KR
   income: HIC
@@ -40,5 +40,10 @@ implementation_needs:
 - staff education
 - visit and skin-to-skin logs
 lmic_applicability: partial
-notes: 'Tier B (CC BY-NC): quotes from the stored abstract. Single-unit retrospective before-after, 98 infants in three periods, no CI: OE4. Clinical outcomes (sepsis, feeding) are not carded; only the organisational change, visits and length of stay. For module A7 Maternity and children (Jan). LMIC partial: low-cost changes, but space for parents may be short.'
+notes: 'Tier B (CC BY-NC): quotes from the stored abstract. Single-unit retrospective before-after, 98 infants in three periods, no CI: OE4 downgraded to OE5. Age at discharge also fell (40+5 to 37+1 weeks), so other practice changes may contribute. Clinical outcomes (sepsis, feeding) are not carded; only the organisational change, visits and length of stay. For module A7 Maternity and children (Jan). LMIC partial: low-cost changes, but space for parents may be short.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier B: visits 2.9->6.4/week and LOS 74->45 d matched to stored abstract; single-unit before-after, no CI: OE4->OE5 (consistent with prior cards); clinical outcomes left out; confounder (earlier discharge age) noted.'

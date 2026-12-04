@@ -1,8 +1,8 @@
 id: kc-2026-0203
 version: 1
-status: candidate
+status: approved
 title: Higher psychiatric unit occupancy linked to more ED boarding of psychiatric patients
-summary: 'In a US integrated health system, adult psychiatric ED boarding volume rose with inpatient psychiatry occupancy: about 32 boarders a day below 80% occupancy against 41 at 90% or more. For children the rise began from 60% occupancy; no link was seen for older adults.'
+summary: 'In an integrated health system (country not stated), adult psychiatric ED boarding volume rose with inpatient psychiatry occupancy: about 32 boarders a day below 80% occupancy against 41 at 90% or more. For children the rise began from 60% occupancy; no link was seen for older adults.'
 intervention: None (observational operational analysis)
 comparator: Days with inpatient psychiatry occupancy below 80%
 source:
@@ -16,8 +16,8 @@ domains:
 design: other
 evidence_level: OE4
 setting:
-  country: US
-  income: HIC
+  country: unknown
+  income: unknown
   facility: integrated_health_system
 kpis:
 - name: daily_psychiatric_boarders
@@ -29,11 +29,16 @@ kpis:
     - 27.6-35.6
     - 37.3-44.8
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 implementation_needs:
 - daily psychiatry unit occupancy
 - count of ED patients waiting for a psychiatry bed
 - blocked-bed reasons (staffing, infection)
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 42660694); own words, no quotes; checked_by left for a human reviewer. Retrospective dashboard data with generalised additive models and CIs; association only: OE4. CI values are the two occupancy bands in order. For module A9 Mental health (Jan) and A2 ED: show boarding volume beside psychiatry occupancy, with lower thresholds for children.'
+notes: 'Tier C: abstract read via PubMed (PMID 42660694); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Retrospective dashboard data with generalised additive models and CIs; association only: OE4. Country not stated in the abstract. CI values are the two occupancy bands in order. For module A9 Mental health (Jan) and A2 ED: show boarding volume beside psychiatry occupancy, with lower thresholds for children.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier C: 31.6 (27.6-35.6) vs 41.0 (37.3-44.8) and child threshold >=60% checked against PubMed abstract (PMID 42660694); country not stated so set unknown; association only: OE4; no quotes.'

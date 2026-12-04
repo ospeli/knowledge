@@ -1,8 +1,8 @@
 id: kc-2026-0202
 version: 1
-status: candidate
-title: Sending urgent outpatients straight to CT instead of the ED halved time to report
-summary: A US system let primary care send lower-acuity patients needing same-day CT straight to radiology instead of the ED. Median time from arrival to final imaging report was 156 minutes, against 305 for similar ED patients; a minority were later referred to the ED.
+status: approved
+title: Urgent outpatients sent straight to CT got reports in about half the time of ED patients
+summary: A health system (country not stated) let primary care send lower-acuity patients needing same-day CT straight to radiology instead of the ED. Median time from arrival to final imaging report was 156 minutes, against 305 for similar ED patients; a minority were later referred to the ED.
 intervention: Direct-to-radiology pathway for urgent outpatient CT (DREAM)
 comparator: ED patients with similar urgent CT who were discharged
 source:
@@ -17,8 +17,8 @@ domains:
 design: other
 evidence_level: OE5
 setting:
-  country: US
-  income: HIC
+  country: unknown
+  income: unknown
   facility: health_system_radiology
 kpis:
 - name: arrival_to_report_min
@@ -27,18 +27,23 @@ kpis:
     value: 156 vs 305
     unit: minutes
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 - name: referred_to_ed_48h
   definition: Patients with positive findings referred to the ED within 48 hours
   effect:
     value: 9 of 62
     unit: patients
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 implementation_needs:
 - same-day CT slots held for primary care
 - agreed criteria for which urgent complaints qualify
 - a route to the ED if the scan needs it
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 42731965); own words, no quotes; checked_by left for a human reviewer. Retrospective pilot, 155 vs 4,182 non-randomised comparison, no CI: OE5. For module A2 ED and A5 Diagnostics (Jan): a diversion pathway and arrival-to-report time. LMIC partial: needs spare same-day CT capacity.'
+notes: 'Tier C: abstract read via PubMed (PMID 42731965); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Retrospective pilot, 155 vs 4,182 non-randomised comparison, no CI: OE5. Groups differ in selection, so the time gap is not purely an effect of the pathway. Country not stated in the abstract. For module A2 ED and A5 Diagnostics (Jan): a diversion pathway and arrival-to-report time. LMIC partial: needs spare same-day CT capacity.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier C: median 156 vs 305 min and 9 of 62 checked against PubMed abstract (PMID 42731965); title de-causalised; country not stated so set unknown; non-randomised pilot, no CI: OE5; no quotes.'

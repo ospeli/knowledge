@@ -1,8 +1,8 @@
 id: kc-2026-0195
 version: 1
-status: candidate
+status: approved
 title: Pharmacist review of ED orders added about 1 minute to verification and cut overrides
-summary: A US level I trauma centre ED serving a rural area required a pharmacist to review orders for 101 non-urgent cabinet medicines before release. Median order-to-verification time rose from 3 to 4 minutes, total order-to-administration time barely changed, cabinet overrides fell and ED length of stay did not change.
+summary: A level I trauma centre ED serving a large rural area (country not stated) required a pharmacist to review orders for 101 non-urgent cabinet medicines before release. Median order-to-verification time rose from 3 to 4 minutes, total order-to-administration time barely changed, cabinet overrides fell and ED length of stay did not change.
 intervention: Prospective pharmacist order review for non-urgent medicines in automated dispensing cabinets
 comparator: Period before prospective review
 source:
@@ -14,10 +14,10 @@ domains:
 - A2_emergency_flow
 - A8_pharmacy
 design: before_after
-evidence_level: OE4
+evidence_level: OE5
 setting:
-  country: US
-  income: HIC
+  country: unknown
+  income: unknown
   facility: level1_trauma_centre_ed
 kpis:
 - name: order_to_verification_min
@@ -53,5 +53,10 @@ implementation_needs:
 - list of non-urgent medicines that need review
 - order, verification and administration timestamps
 lmic_applicability: uncertain
-notes: 'Single-site retrospective before-after, 2,405 orders, no CI: OE4. Operational only: this card covers the timing and override workflow, not prescribing decisions. For module A2 ED and A6 Pharmacy operations (Jan): step times in the medicine-use process and override rate. LMIC uncertain: needs automated cabinets and an ED pharmacist.'
+notes: 'Single-site retrospective before-after, 2,405 orders, no CI: OE4 downgraded to OE5. Country not stated in the abstract. Operational only: this card covers the timing and override workflow, not prescribing decisions. For module A2 ED and A6 Pharmacy operations (Jan): step times in the medicine-use process and override rate. LMIC uncertain: needs automated cabinets and an ED pharmacist.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier A: 3->4 min, 24 vs 25 min, 6.98%->4.55%, LOS 4.24 vs 4.13 h matched to stored abstract; country not stated so set unknown; single-site before-after, no CI: OE4->OE5 (consistent with prior cards); timing/override workflow only, not prescribing.'

@@ -1,6 +1,6 @@
 id: kc-2026-0206
 version: 1
-status: candidate
+status: approved
 title: Children missed more clinic visits than adults; forgetting and transport led
 summary: A rural US urology service reviewed a year of outpatient appointments. Children missed 7% and adults 4%. In follow-up calls, the most common reasons were forgetting the appointment, transport problems and family or childcare duties.
 intervention: None (observational)
@@ -14,7 +14,7 @@ domains:
 - A1_access_scheduling
 - A5_outpatients
 design: mixed_methods
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: US
   income: HIC
@@ -26,19 +26,24 @@ kpis:
     value: 7 vs 4
     unit: '%'
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 - name: dna_odds_children
   definition: Odds of a missed visit, children vs adults
   effect:
     value: '1.67'
     unit: odds ratio
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 implementation_needs:
 - did-not-attend recorded per appointment
 - reminder messages
 - reason-for-missing captured at rebooking
 - transport information sent with the appointment
 lmic_applicability: partial
-notes: 'Tier C: abstract read via PubMed (PMID 42315440); own words, no quotes; checked_by left for a human reviewer. Single-centre, 10,106 visits plus 72 interviews; association only: OE4. Demographic predictors in the paper are deliberately not carded (measure flows, not people); only the rate and the reasons that a clinic can act on. For module A1 Outpatients and clinics (Dec): DNA rate per specialty and a reason field.'
+notes: 'Tier C: abstract read via PubMed (PMID 42315440); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Single-centre, 10,106 visits plus 72 interviews; association only, no CI on the odds ratio: OE4 downgraded to OE5. Demographic predictors in the paper are deliberately not carded (measure flows, not people); only the rate and the reasons that a clinic can act on. For module A1 Outpatients and clinics (Dec): DNA rate per specialty and a reason field.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier C: 7% vs 4% and OR 1.67 checked against PubMed abstract (PMID 42315440); single-centre observational, OR without CI: OE4->OE5 (consistent with prior cards); demographic predictors excluded; no quotes.'

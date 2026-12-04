@@ -1,6 +1,6 @@
 id: kc-2026-0201
 version: 1
-status: candidate
+status: approved
 title: Digital pharmacy booking cut outpatient pharmacy waits in a South African hospital
 summary: A tertiary hospital pharmacy in Gauteng introduced a phone and web booking system for medicine collection. Average waiting time fell from 87 to 29 minutes compared with earlier hospital data; system downtime, medicines not ready and full slots were the main reported problems.
 intervention: Mobile and web appointment booking for outpatient pharmacy collection (SkipTheQ)
@@ -27,19 +27,24 @@ kpis:
     value: 87 to 29
     unit: minutes
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 - name: users_reporting_delay
   definition: Share of booking users who reported a delay
   effect:
     value: '25'
     unit: '%'
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 implementation_needs:
 - booking slots matched to dispensing capacity
 - medicines prepared before the slot
 - a plan for system downtime
 - attention to patients without data or a smartphone
 lmic_applicability: 'yes'
-notes: 'Tier C: abstract read via PubMed (PMID 42598078); own words, no quotes; checked_by left for a human reviewer. Cross-sectional survey of 297 users with before figures from hospital records, no CI: OE5. For module A6 Pharmacy operations (Jan) and A1 bookings (Dec): slot booking and wait time; downtime and unprepared medicines are the failure points to watch.'
+notes: 'Tier C: abstract read via PubMed (PMID 42598078); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Cross-sectional survey of 297 users with before figures from hospital records, no CI: OE5. For module A6 Pharmacy operations (Jan) and A1 bookings (Dec): slot booking and wait time; downtime and unprepared medicines are the failure points to watch.'
 review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier C: 87->29 min and 25% reporting delay checked against PubMed abstract (PMID 42598078); cross-sectional survey vs historical data, no CI: OE5; no quotes.'
