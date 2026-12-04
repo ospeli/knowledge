@@ -1,0 +1,43 @@
+id: kc-2026-0205
+version: 1
+status: approved
+title: Coordinated multiple-resuscitation activation not linked to more paediatric ED crowding
+summary: A US paediatric trauma centre uses a single activation to coordinate teams when several resuscitations happen at once. Crowding scores and census rose after activations, but not significantly more than in matched control periods.
+intervention: Multiple Resuscitation Activation (coordinated team response)
+comparator: Matched non-activation periods by time of day and date
+source:
+  doi: 10.1016/j.ajem.2026.08.056
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1016/j.ajem.2026.08.056
+domains:
+- A2_emergency_flow
+- E1_preparedness
+design: controlled_before_after
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: paediatric_level1_trauma_centre_ed
+kpis:
+- name: pedocs_change_1h
+  definition: Difference-in-differences in paediatric ED crowding score at 1 hour
+  effect:
+    value: '6.0'
+    unit: PEDOCS points
+    ci:
+    - '-15.4'
+    - '27.4'
+  evidence:
+    checked_by: ospeli-review-bot
+implementation_needs:
+- an agreed activation call and team roles
+- crowding score recorded at set times
+lmic_applicability: uncertain
+notes: 'Tier C: abstract read via PubMed (PMID 42697098); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Only 13 activations; wide CI crossing zero; no pre-activation comparison of the protocol itself, so it shows no measurable crowding effect, not that the protocol prevents crowding: controlled before-after downgraded twice to OE5. For module A2 ED (Jan) and E1 preparedness.'
+review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier C: DiD 6.0 (-15.4 to 27.4) PEDOCS at 1 h and 13 activations checked against PubMed abstract (PMID 42697098); null finding framed correctly: OE5; no quotes.'

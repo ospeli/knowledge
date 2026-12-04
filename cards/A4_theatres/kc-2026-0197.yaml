@@ -1,0 +1,64 @@
+id: kc-2026-0197
+version: 1
+status: approved
+title: Hip-fracture stays nearly halved over 11 years; the wait for surgery fell only 17%
+summary: At one tertiary centre (2012–2022), median length of stay for older hip-fracture patients fell from 17 to 9 days, almost all after the operation. The wait before surgery fell much less, so waiting rose from about a third to half of the stay; longer waits were linked to ICU admission.
+intervention: None (trend analysis of stay components)
+comparator: Earlier years, 2012 vs 2022
+source:
+  doi: 10.1186/s12877-026-08743-6
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1186/s12877-026-08743-6
+domains:
+- A4_theatres
+- A3_inpatient_flow
+design: its_uncontrolled
+evidence_level: OE4
+setting:
+  country: unknown
+  income: unknown
+  facility: tertiary_hospital
+kpis:
+- name: admission_to_surgery_h
+  definition: Median hours from admission to hip-fracture surgery, whole period
+  effect:
+    value: 99.5 (IQR 68.0–142.1)
+    unit: hours
+  evidence:
+    quote: Median admission-to-surgery time was 99.5 h (IQR 68.0–142.1); 43 patients (2.5%) were operated within 24 h and 1,214 (71.6%) waited beyond 72 h.
+- name: length_of_stay_days
+  definition: Median length of stay, 2012 vs 2022
+  effect:
+    value: 17.0 to 9.0
+    unit: days
+  evidence:
+    quote: 'Between 2012 and 2022 median LOS fell from 17.0 to 9.0 days (− 47%): the postoperative component fell from 11.71 to 4.19 days (− 64%) and the preoperative component from 4.74 to 3.92 days (− 17%).'
+- name: share_of_stay_waiting
+  definition: Patient-level share of the admission spent waiting for surgery, 2012 vs 2022
+  effect:
+    value: 32.1 to 49.3
+    unit: '%'
+  evidence:
+    quote: The patient-level proportion of the admission spent waiting rose from 32.1% to 49.3%, and the within-patient gap narrowed by 0.67 days per year (95% CI − 0.84 to − 0.49).
+- name: icu_admission_per_24h_delay
+  definition: Adjusted odds of ICU admission per extra 24 h of delay
+  effect:
+    value: '1.08'
+    unit: adjusted odds ratio
+    ci:
+    - '1.03'
+    - '1.14'
+  evidence:
+    quote: Each additional 24 h of delay was associated with ICU admission (aOR 1.08, 95% CI 1.03–1.14), with a linear trend across delay quartiles (OR per quartile 1.20, 95% CI 1.03–1.40).
+implementation_needs:
+- admission, surgery start and discharge timestamps
+- length of stay split into before and after the operation
+lmic_applicability: partial
+notes: 'Tier B (CC BY-NC-ND): quotes from the stored abstract. Single-centre 11-year trend, 1,695 patients; country not stated in the abstract; observational, association not cause: OE4. For module A4 Theatres (Jan): track admission-to-theatre time and the pre-operative share of stay, not only total length of stay. LMIC partial: splitting the stay needs reliable theatre times.'
+review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier B: 99.5 h (IQR 68.0-142.1), LOS 17.0->9.0 d, 32.1%->49.3%, aOR 1.08 (1.03-1.14) matched to stored abstract; title fixed (47% is ''nearly halved'', pre-op fell 17%, not ''barely''); single-centre observational: OE4; ICU KPI is an association only.'

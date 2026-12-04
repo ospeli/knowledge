@@ -1,0 +1,41 @@
+id: kc-2026-0204
+version: 1
+status: approved
+title: ED admissions trend reversed after a primary care centre opened; non-urgent cases fell
+summary: An interrupted time series in Wiener Neustadt, Austria, found that after a new primary health care centre opened, ED admissions first showed a significant step up, then the rising trend reversed. Urgent cases were unaffected; non-urgent cases showed a significant declining trend. The authors report an association that did not appear immediately.
+intervention: Opening of a primary health care centre
+comparator: ED admission trend before the opening
+source:
+  doi: 10.1016/j.healthpol.2026.105751
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1016/j.healthpol.2026.105751
+domains:
+- A2_emergency_flow
+- E2_primary_community
+design: its_uncontrolled
+evidence_level: OE4
+setting:
+  country: AT
+  income: HIC
+  facility: hospital_ed_and_primary_care_centre
+kpis:
+- name: ed_admissions_trend
+  definition: Change in ED admissions trend after opening (ITS slope-change coefficient beta3); pre-opening trend beta1 was 0.01
+  effect:
+    value: '-0.03'
+    unit: model coefficient (beta)
+  evidence:
+    checked_by: ospeli-review-bot
+implementation_needs:
+- ED arrivals by triage category over time
+- seasonal (influenza) adjustment
+- a stable primary care service nearby
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 42691773); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Uncontrolled ITS with influenza adjustment, no CIs: OE3 downgraded to OE4. The abstract also reports a significant level increase at opening (beta2 = 8.01); effect size in patients per period is not stated. For module A2 ED (Jan): track non-urgent arrivals by triage category when local primary care changes.'
+review_by: '2031-12-03'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-04'
+  notes: 'Tier C: beta1 0.01, beta2 8.01, beta3 -0.03 checked against PubMed abstract (PMID 42691773); KPI corrected to slope change beta3 (was shown as pre vs post slope); level increase at opening added; title de-causalised; uncontrolled ITS, no CI: OE3->OE4; no quotes.'
