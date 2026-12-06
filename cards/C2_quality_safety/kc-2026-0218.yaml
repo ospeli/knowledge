@@ -1,0 +1,42 @@
+id: kc-2026-0218
+version: 1
+status: candidate
+title: A 40-minute incident-reporting session came with 57% more reports per 1,000 patient-days
+summary: A Saudi specialist hospital ran a short face-to-face training on its incident reporting system. Over the next year reports rose 46.8% and the rate went from 15.90 to 24.99 per 1,000 patient-days, shifting toward lower-risk reports.
+intervention: 40-minute session on the incident reporting system (presentation, case study, system demo video), 430 attendees
+comparator: Year before training
+source:
+  doi: 10.36348/sjnhc.2026.v09i11.001
+  tier: B
+  licence: cc-by-nc
+  url: https://doi.org/10.36348/sjnhc.2026.v09i11.001
+domains:
+- C2_quality_safety
+design: before_after
+evidence_level: OE4
+setting:
+  country: SA
+  income: HIC
+  facility: specialist_hospital
+kpis:
+- name: incident_reporting_rate
+  definition: Incident reports per 1,000 patient-days, pre vs post
+  effect:
+    value: 15.90 vs 24.99
+    unit: reports per 1,000 patient-days
+  evidence:
+    quote: The reporting rate rose from 15.90 to 24.99 per 1,000 patient-days (+57.2%) despite a 6.6% fall in patient-days.
+- name: low_moderate_risk_share
+  definition: Share of reports graded low or moderate risk, pre vs post
+  effect:
+    value: 82.0 vs 95.9
+    unit: percent
+  evidence:
+    quote: Risk-level distribution changed significantly (χ²(3, N = 4,981) = 262.44, p < .001, Cramér’s V = 0.230), shifting toward low- and moderate-risk reports (82.0% to 95.9%).
+implementation_needs:
+- short session with a live demo of the reporting tool
+- leadership support
+- feedback to reporters
+lmic_applicability: 'yes'
+notes: 'Single-site pre-post, no control, 4,981 reports; only about 18.7% of staff attended, so other changes may explain part of the rise: OE4. More reports means more visibility, not more harm. For module C2 Incidents (Feb): track reports per 1,000 patient-days and the low-risk share as signs of a reporting culture.'
+review_by: '2031-12-06'

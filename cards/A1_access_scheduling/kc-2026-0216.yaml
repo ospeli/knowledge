@@ -1,0 +1,43 @@
+id: kc-2026-0216
+version: 1
+status: candidate
+title: Language models matched specialist consensus on 18 of 20 outpatient referral urgency cases
+summary: 23 language models sorted 20 written rheumatology referral scenarios into five urgency levels. The best matched four specialists' consensus on 18 of 20, about as consistent as specialists with each other; giving worked examples in the prompt narrowed gaps between models. Some under-triage remained.
+intervention: Large language model triage of outpatient referral urgency (simple vs advanced prompt with worked examples)
+comparator: Consensus of four rheumatologists
+source:
+  doi: 10.1007/s00296-026-06317-8
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1007/s00296-026-06317-8
+domains:
+- A1_access_scheduling
+- D3_it_digital
+design: other
+evidence_level: OE5
+setting:
+  country: AU
+  income: HIC
+  facility: specialist_outpatient_referral_triage_vignettes
+kpis:
+- name: best_model_agreement
+  definition: Referral scenarios where the best models matched expert consensus urgency
+  effect:
+    value: '18'
+    unit: of 20 cases
+  evidence:
+    quote: The best models matched expert consensus on 18 of 20 cases, comparable to the reproducibility observed among the rheumatologists themselves.
+- name: specialist_agreement_kappa
+  definition: Agreement among four specialists (Fleiss kappa)
+  effect:
+    value: '0.60'
+    unit: kappa
+  evidence:
+    quote: In line with published literature, agreement among the four rheumatologists was moderate (Fleiss kappa 0.60; mean pairwise linear-weighted kappa 0.79), with all four assigning categories within one level of each other in 90% of cases.
+implementation_needs:
+- written urgency categories with worked examples
+- a person confirms every urgency category
+- audit for under-triage
+lmic_applicability: uncertain
+notes: '20 invented vignettes, no real referrals, no prospective use, human triage not tested head-to-head: OE5. For module A1 Outpatients (Dec): if a referral-sorting suggestion is ever offered it must be off by default, suggest only, and a clinician confirms (people decide); urgency is a clinical judgement so Ospeli would only queue by the category a person sets. Useful mainly as evidence that human referral triage itself varies (kappa 0.60), so a written category list helps. LMIC uncertain: depends on connectivity and cost.'
+review_by: '2031-12-06'

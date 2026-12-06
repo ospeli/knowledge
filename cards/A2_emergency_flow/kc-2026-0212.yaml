@@ -1,0 +1,35 @@
+id: kc-2026-0212
+version: 1
+status: candidate
+title: Discharging simple fractures by protocol without a specialist consult cut ED stay by over half
+summary: At a US trauma centre, patients with clavicle, radial head or proximal humerus fractures that met criteria for non-acute care and went home by protocol, without waiting for an orthopaedic consult, had 55–59% shorter ED stays after imaging.
+intervention: Protocol-based ED discharge without specialist consultation for fractures meeting agreed non-acute criteria
+comparator: Same eligible patients discharged after an orthopaedic consultation
+source:
+  doi: 10.3390/jcm15208071
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.3390/jcm15208071
+domains:
+- A2_emergency_flow
+design: other
+evidence_level: OE5
+setting:
+  country: unknown
+  income: HIC
+  facility: level1_trauma_centre_ed
+kpis:
+- name: post_imaging_ed_los_reduction
+  definition: Reduction in post-imaging ED length of stay (radiograph to departure), no consult vs consult; clavicle, radial head, proximal humerus
+  effect:
+    value: 59, 56, 55
+    unit: percent
+  evidence:
+    quote: Among patients meeting criteria for nonacute management, those who were discharged per protocol without orthopaedic consultation had a 59%, 56%, and 55% reduction in length of stay for clavicle, radial head, and proximal humerus fractures, respectively (all p
+implementation_needs:
+- written criteria for discharge without specialist consult
+- follow-up clinic pathway
+- audit of protocol adherence
+lmic_applicability: 'yes'
+notes: 'Single-centre retrospective cohort, 523 patients, regression adjusted for age, sex and year; observational and the consulted group may differ in ways not captured: OE5. Country not stated in the abstract (journal is international). The clinical criteria themselves are not carded; the operational point is that an unnecessary consult wait is a large share of ED stay. For module A2 ED (Jan): measure "waiting for specialist" as a wait reason.'
+review_by: '2031-12-06'

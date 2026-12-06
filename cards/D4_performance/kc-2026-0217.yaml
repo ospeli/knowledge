@@ -1,0 +1,37 @@
+id: kc-2026-0217
+version: 1
+status: candidate
+title: Ward quality-and-safety dashboard improved care processes but not overall adverse events
+summary: Three general medicine units at a 171-bed US community teaching hospital added a dashboard inside the electronic record. Several routine safety process measures improved, but the share of stays with any adverse event stayed about the same (23.15% vs 22.97%).
+intervention: EHR-integrated quality and safety dashboard for ward teams
+comparator: Seven months before implementation
+source:
+  doi: 10.64898/2026.10.26.26366493
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.64898/2026.10.26.26366493
+domains:
+- D4_performance
+- C2_quality_safety
+- A3_inpatient_flow
+design: its_uncontrolled
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: community_teaching_hospital_171_beds
+kpis:
+- name: stays_with_adverse_event
+  definition: Share of hospitalisations with at least one adverse event, pre vs post
+  effect:
+    value: 23.15 vs 22.97
+    unit: percent
+  evidence:
+    quote: The proportion of hospitalizations with at least one adverse event was similar pre-implementation (23.15%; 95% CI, 20.96–25.29) and post-implementation (22.97%; 95% CI, 20.86–25.23).
+implementation_needs:
+- dashboard inside the daily workflow
+- agreed process measures
+- unit huddle that uses it
+lmic_applicability: uncertain
+notes: 'Preprint (medRxiv-type server), ITS over 7+7 months, 9,023 stays, three units in one hospital: uncontrolled ITS downgraded for preprint and short series to OE5. Primary outcome null; process measures (named in the abstract) improved and one infection measure fell. For X2 Playbooks (Jan) and D4 Performance (Feb): a dashboard moves the processes it shows, not outcomes by itself; pair it with actions. LMIC uncertain: needs an EHR.'
+review_by: '2031-12-06'

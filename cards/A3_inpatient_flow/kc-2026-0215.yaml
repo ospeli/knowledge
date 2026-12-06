@@ -1,0 +1,42 @@
+id: kc-2026-0215
+version: 1
+status: candidate
+title: About one in ten ICU referrals were declined for lack of beds in two South African hospitals
+summary: Of 866 ICU referrals at two public hospitals in KwaZulu-Natal, 45.8% were declined. Among declined referrals with a triage score, 23.5% were turned down for bed capacity, not prognosis; these high-acuity capacity-declined patients had 26.0% 30-day mortality.
+intervention: 'Exposure: ICU referral outcome and reason (admitted, declined for capacity, declined for prognosis)'
+comparator: Admitted ICU referrals
+source:
+  doi: 10.1097/cce.0000000000001498
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1097/cce.0000000000001498
+domains:
+- A3_inpatient_flow
+- C6_strategy_planning
+design: other
+evidence_level: OE5
+setting:
+  country: ZA
+  income: UMIC
+  facility: two_public_hospitals_icu
+kpis:
+- name: icu_referrals_declined
+  definition: Share of ICU referrals declined
+  effect:
+    value: '45.8'
+    unit: percent
+  evidence:
+    quote: Among 866 ICU referrals, 469 patients (54.2%) were admitted, and 397 patients (45.8%) were declined for ICU admission.
+- name: declined_for_capacity
+  definition: Share of declined referrals (with triage score) declined for bed capacity
+  effect:
+    value: '23.5'
+    unit: percent
+  evidence:
+    quote: Among declined ICU referrals with nonmissing triage priority scores ( n = 327), 250 patients (76.5%) were declined ICU admission for prognosis reasons, and 77 patients (23.5%) were declined for capacity reasons.
+implementation_needs:
+- an ICU referral log with outcome and reason codes
+- triage priority score recorded at referral
+lmic_applicability: 'yes'
+notes: 'Descriptive retrospective cohort, 6 months, two hospitals: OE5. Mortality by group is reported but not carded as a KPI (clinical, confounded). Operational point for module A8 Critical care (Jan): log every referral, its outcome and a reason code (capacity vs other), so unmet bed demand is visible. Reason codes are a clinical judgement; Ospeli records them, never suggests them.'
+review_by: '2031-12-06'

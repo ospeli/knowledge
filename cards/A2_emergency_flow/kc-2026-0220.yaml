@@ -1,0 +1,50 @@
+id: kc-2026-0220
+version: 1
+status: candidate
+title: Front-end care initiation in a children's ED cut door-to-provider time from 85 to 42 minutes
+summary: A US paediatric ED starts care at the front door (a clinician sees patients soon after arrival). Matched patients seen this way had shorter stays and waits to see a clinician, and a higher recommend score; longer stay predicted lower satisfaction.
+intervention: Front-end care initiation area with early provider contact
+comparator: Controls matched on arrival date/time and triage level, seen through the usual pathway
+source:
+  doi: 10.1097/pec.0000000000003752
+  tier: C
+  licence: unknown
+  url: https://doi.org/10.1097/pec.0000000000003752
+domains:
+- A2_emergency_flow
+- E4_patient_experience
+design: other
+evidence_level: OE4
+setting:
+  country: US
+  income: HIC
+  facility: paediatric_ed
+kpis:
+- name: door_to_provider_median
+  definition: Median door-to-provider time, care initiation vs matched controls
+  effect:
+    value: 42 vs 85
+    unit: minutes
+  evidence:
+    checked_by: ''
+- name: ed_los_median
+  definition: Median ED length of stay for discharged patients, care initiation vs controls
+  effect:
+    value: 133 vs 172
+    unit: minutes
+  evidence:
+    checked_by: ''
+- name: net_promoter_score
+  definition: Net Promoter Score, care initiation vs controls
+  effect:
+    value: 65.0 vs 54.3
+    unit: NPS points
+  evidence:
+    checked_by: ''
+implementation_needs:
+- a front-end space and staffed provider at peak hours
+- arrival and first-provider timestamps
+- a short patient experience survey
+lmic_applicability: partial
+notes: 'Tier C: abstract read via PubMed (PMID 43142666); own words, no quotes; checked_by left empty for a human reviewer. Matched retrospective cohort, 366 vs 585 survey responders (response bias possible); in multivariable analysis care initiation did not itself predict recommending, length of stay did: OE4. For module A2 ED (Jan) and E4 Patient experience (Dec): link wait times to feedback by visit code, never by person. LMIC partial: needs a clinician free at the front.'
+review_by: '2031-12-06'
