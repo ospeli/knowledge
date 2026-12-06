@@ -1,6 +1,6 @@
 id: kc-2026-0188
 version: 1
-status: approved
+status: candidate
 title: Clinic arrival to registration took a median 159 minutes; 42.5% dissatisfied (Nigeria)
 summary: At a Nigerian public teaching hospital's general outpatient clinic, patients took a median 159 minutes from arrival to finishing registration, including 20 minutes at the payment window and 27 at the records window. Over two in five (42.5%) were dissatisfied with the records window time, mainly because of long queues and few staff.
 intervention: None (cross-sectional study)
@@ -47,7 +47,7 @@ implementation_needs:
 - queue length at each window
 - patient feedback question on registration wait
 lmic_applicability: 'yes'
-notes: 'Tier C: abstract read via PubMed (PMID 43094156); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Single-site cross-sectional, no comparison: OE5. Demographic determinants in the abstract are left out as not operational. For A1 outpatients (Dec), E4 (Dec) and X1 walk mode: a ready example of step-by-step registration timing (pay, records) before the patient is seen; the authors suggest other payment methods and electronic records.'
+notes: 'Founder spot-check 5 Dec 2026 (weekly check-in): marked Wrong, no detail given; back to candidate for re-review. Tier C: abstract read via PubMed (PMID 43094156); own words, no quotes; numbers checked by ospeli-review-bot against the PubMed abstract. Single-site cross-sectional, no comparison: OE5. Demographic determinants in the abstract are left out as not operational. For A1 outpatients (Dec), E4 (Dec) and X1 walk mode: a ready example of step-by-step registration timing (pay, records) before the patient is seen; the authors suggest other payment methods and electronic records.'
 review_by: '2031-12-01'
 approval:
   by: ospeli-review-bot
