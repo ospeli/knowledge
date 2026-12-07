@@ -1,0 +1,48 @@
+id: kc-2026-0209
+version: 1
+status: approved
+title: Mobile outbreak lab at a regional hospital gave same-day results (median 6 h)
+summary: During Sudan virus and mpox outbreaks in Uganda, a mobile high-containment lab was set up at a regional referral hospital 240 km from the capital. It was running within four days and gave a median receipt-to-result time of 6 hours, where referral testing risked delays of 24–72 hours or longer.
+intervention: Type IV rapid-response mobile laboratory deployed on site at a regional referral hospital
+comparator: Referral testing at the national laboratory (expected delay, not measured)
+source:
+  doi: 10.21203/rs.3.rs-10500671/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-10500671/v1
+domains:
+- A6_laboratory
+- E1_preparedness
+design: case_study
+evidence_level: OE5
+setting:
+  country: UG
+  income: LIC
+  facility: regional_referral_hospital
+kpis:
+- name: tat_receipt_to_result_median
+  definition: Median time from specimen receipt to result release
+  effect:
+    value: '6'
+    unit: hours
+  evidence:
+    quote: The median sample-receipt-to-result-release TAT was 6 hours (IQR 4–6 h; n = 467).
+- name: deployment_time
+  definition: Days from outbreak declaration to lab operational
+  effect:
+    value: four
+    unit: days (as worded in the source)
+  evidence:
+    quote: The RRML became operational within four days of the outbreak declaration.
+implementation_needs:
+- mobile lab unit and trained team on standby
+- interlaboratory comparison with the national lab
+- biosafety incident log
+lmic_applicability: 'yes'
+notes: 'Preprint; descriptive operational evaluation, single deployment, no measured comparator (the 24–72 h referral delay is the authors'' expectation): OE5. No specimen rejections and 10/10 concordance with the reference lab. For module A5 Diagnostics (Jan) and E1 preparedness (Mar): receipt-to-result timestamps and a surge-lab option. Clinical findings (positivity) not carded.'
+review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers, design, setting and quotes checked against stored abstract; referral-delay wording matched to source.'

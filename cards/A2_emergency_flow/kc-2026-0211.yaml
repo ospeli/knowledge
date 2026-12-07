@@ -1,0 +1,48 @@
+id: kc-2026-0211
+version: 1
+status: approved
+title: Ambulance-to-ED stroke alert app linked to shorter door-to-treatment time
+summary: In a Korean pilot, ambulances using an app that shares patient data with the receiving ED before arrival were compared with standard ambulances. Median onset-to-treatment time was 114 vs 204 minutes, and door-to-treatment time was shorter in a matched analysis.
+intervention: Mobile app for real-time prehospital notification and data sharing from ambulance crew to ED
+comparator: Standard ambulance transport to the same hospitals in the same period
+source:
+  doi: 10.2196/92992
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.2196/92992
+domains:
+- A2_emergency_flow
+- B5_transport
+design: other
+evidence_level: OE4
+setting:
+  country: KR
+  income: HIC
+  facility: ems_and_3_hospital_eds
+kpis:
+- name: onset_to_needle_median
+  definition: Median time from symptom onset to first parenteral treatment, app vs standard
+  effect:
+    value: 114 vs 204
+    unit: minutes
+  evidence:
+    quote: The median onset-to-needle time was shorter in the intervention group than in the comparison group (114 vs 204 minutes; P=.03).
+- name: door_to_needle_ratio
+  definition: Matched GEE ratio of door-to-needle time, app vs standard
+  effect:
+    value: '0.67'
+    unit: ratio (exp beta)
+  evidence:
+    quote: In the matched analytic sample (n=91), the intervention group showed significant reductions in onset-to-needle time (Exp(β)=0.49; P=.009) and door-to-needle time (Exp(β)=0.67; P=.04) compared with the comparison group.
+implementation_needs:
+- shared app or messaging channel between ambulance crews and ED
+- agreed pre-alert fields
+- ED process to act on the alert
+lmic_applicability: partial
+notes: 'Pilot quasi-experiment, 34 vs 129 patients, non-randomised concurrent comparison, exact-matched on age, severity, stroke type and hospital (n=91); no CIs reported: non-randomised concurrent comparison graded OE4 for small numbers. Card is about the handover/pre-alert process timing only, not treatment choice. For module A2 ED (Jan) and B5 transport (Mar): a pre-arrival alert and door-to-first-treatment timestamp. LMIC partial: needs mobile data coverage.'
+review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers, ratios and quotes checked against stored abstract; design set to other (concurrent non-randomised comparison); process timing only.'

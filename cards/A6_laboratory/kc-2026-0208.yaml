@@ -1,0 +1,54 @@
+id: kc-2026-0208
+version: 1
+status: approved
+title: After rule-based autoverification, p90 outpatient lab turnaround fell from 223 to 120 min
+summary: A core chemistry lab added a rule-based autoverification system that releases results passing its rules without manual review. 86% of results passed automatically, and 90% of outpatient results were released within 120 minutes, against 223 before.
+intervention: Rule-based autoverification of chemistry results (CLSI AUTO15 rules), independent of the LIS and middleware
+comparator: Manual result verification before deployment
+source:
+  doi: 10.21203/rs.3.rs-10394609/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-10394609/v1
+domains:
+- A6_laboratory
+design: before_after
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: core_clinical_chemistry_laboratory
+kpis:
+- name: tat_p90_outpatient
+  definition: 90th percentile turnaround time, outpatient chemistry, before vs after
+  effect:
+    value: 223 vs 120
+    unit: minutes
+  evidence:
+    quote: Following deployment, the overall autoverification pass rate was 86.19%, and the 90th percentile TAT was reduced from 223 to 120 min (outpatient), 215 to 168 min (inpatient), and 204 to 124 min (health check).
+- name: tat_p90_inpatient
+  definition: 90th percentile turnaround time, inpatient chemistry, before vs after
+  effect:
+    value: 215 vs 168
+    unit: minutes
+  evidence:
+    quote: Following deployment, the overall autoverification pass rate was 86.19%, and the 90th percentile TAT was reduced from 223 to 120 min (outpatient), 215 to 168 min (inpatient), and 204 to 124 min (health check).
+- name: autoverification_pass_rate
+  definition: Share of results released by autoverification without manual review
+  effect:
+    value: '86.19'
+    unit: percent
+  evidence:
+    quote: Following deployment, the overall autoverification pass rate was 86.19%, and the 90th percentile TAT was reduced from 223 to 120 min (outpatient), 215 to 168 min (inpatient), and 204 to 124 min (health check).
+implementation_needs:
+- written autoverification rules agreed by the lab
+- retrospective validation on past samples before go-live
+- LIS export of results and flags
+lmic_applicability: partial
+notes: 'Preprint (Research Square), single lab, simple before-after on 135,257 samples over 7 months; no control: OE5. Validation sensitivity 100%, specificity 97.28% before go-live. For module A5 Diagnostics (Jan): a p90 turnaround KPI and an "auto-released" share are cheap to show. LMIC partial: needs an LIS feed. Country not stated in the abstract (rules follow the Chinese WS/T 616-2018 standard, so likely China).'
+review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers, design and quote checked against stored abstract; title de-causalised, p90 wording corrected, country set unknown (not stated).'

@@ -1,0 +1,51 @@
+id: kc-2026-0214
+version: 1
+status: approved
+title: Theatre nurses rating the reporting system higher had 2.2x odds of reporting near misses
+summary: In a survey of 2,200 operating room nurses at a Chinese hospital, 70.5% had seen a near miss in the past year but only 30.8% of those reported one. Better perceived reporting-system function was the strongest factor linked to reporting (odds 2.19 times per 1 SD); more barriers were linked to less reporting.
+intervention: 'Exposure: perceived function of the incident reporting system (purpose-built index)'
+comparator: Per 1-SD lower perceived system function
+source:
+  doi: 10.3389/fmed.2026.1997500
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.3389/fmed.2026.1997500
+domains:
+- A4_theatres
+- C2_quality_safety
+design: other
+evidence_level: OE5
+setting:
+  country: CN
+  income: UMIC
+  facility: tertiary_hospital_operating_rooms_two_campuses
+kpis:
+- name: near_miss_reporting_rate
+  definition: Share of nurses who observed a near miss and formally reported one
+  effect:
+    value: '30.8'
+    unit: percent
+  evidence:
+    quote: Of 2,200 OR nurses, 1,551 (70.5%) observed at least one perioperative near-miss during the preceding 12 months, yet only 478 (30.8%) formally reported an event; the remaining 1,073 (69.2%) made no report, a nurse-level rather than event-level measure.
+- name: reporting_system_function_aor
+  definition: Adjusted odds of formal reporting per 1-SD better perceived reporting-system function
+  effect:
+    value: '2.19'
+    unit: aOR
+    ci:
+    - '1.84'
+    - '2.60'
+  evidence:
+    quote: 'In the principal model, perceived reporting-system function was the strongest correlate of formal reporting (aOR: 2.19 per 1-SD increase, 95% CI: 1.84-2.60), whereas greater barrier burden was inversely associated (0.67, 0.57-0.79); speaking-up and safety climate, which overlapped substantially, were not independently associated.'
+implementation_needs:
+- a quick, accessible near-miss report (phone-friendly)
+- feedback to reporters
+- reduce hierarchy barriers
+lmic_applicability: 'yes'
+notes: 'Large single-hospital cross-sectional self-report survey; indices not validated scales; association, not cause: OE4 downgraded to OE5 for high risk of bias. Count discrepancies were the most common near miss (47.3%). For module A4 Theatres (Jan) and C2 Incidents (Feb): supports a three-tap near-miss report with feedback; measure reports per observed events, never per person. LMIC yes: a simpler report and feedback need no extra technology.'
+review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'aOR, CI and counts checked against stored abstract; title corrected to per-1-SD odds; OE4 to OE5 (self-report, unvalidated indices).'

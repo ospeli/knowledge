@@ -1,0 +1,56 @@
+id: kc-2026-0210
+version: 1
+status: approved
+title: After midwife-led obstetric triage, women assessed within 10 minutes rose from 5% to 85%
+summary: Six public referral hospitals in Ghana scaled a midwife-led obstetric triage package with colour-coded wristbands, champions and a learning network. The share of women assessed within 10 minutes of arrival rose from 5% to 85% at 12 months.
+intervention: Obstetric Triage Implementation Package (midwife-led triage, colour-coded wristbands, facility champions, cross-site learning network)
+comparator: Baseline before implementation
+source:
+  doi: 10.1186/s12913-026-16278-0
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1186/s12913-026-16278-0
+domains:
+- A2_emergency_flow
+- C2_quality_safety
+design: before_after
+evidence_level: OE5
+setting:
+  country: GH
+  income: LMIC
+  facility: public_referral_hospitals_maternity
+kpis:
+- name: assessed_within_10min
+  definition: Share of women assessed within 10 minutes of hospital arrival
+  effect:
+    value: 5 vs 85
+    unit: percent
+  evidence:
+    quote: At baseline, 5% of women were assessed within 10 min of arrival; this increased to 85% at 12 months post-implementation.
+- name: triage_adoption
+  definition: Share of women receiving a colour-coded triage wristband
+  effect:
+    value: '96'
+    unit: percent
+  evidence:
+    quote: Adoption was high and sustained, with 96% of women receiving wristbands across sites and timepoints.
+- name: triage_fidelity
+  definition: Share of accurate risk classifications
+  effect:
+    value: '83'
+    unit: percent
+  evidence:
+    quote: Fidelity was maintained, with 83% accurate risk classification.
+implementation_needs:
+- triage area and midwife on each shift
+- colour-coded wristbands and triage record
+- facility champion and leadership support
+- learning network across sites
+lmic_applicability: 'yes'
+notes: 'Hybrid type II pre-post across six hospitals (2019–2022), direct observation and record sampling; no concurrent control and no CI: OE4 downgraded to OE5. For module A7 Maternity and children (Jan) and A2 ED triage: "time from arrival to first assessment" is the core KPI; wristband share and classification accuracy are adoption/fidelity KPIs. Clinical outcomes not carded.'
+review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers and quotes checked against stored abstract; OE4 to OE5 (no control, no CI); title de-causalised.'

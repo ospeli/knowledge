@@ -1,0 +1,49 @@
+id: kc-2026-0219
+version: 1
+status: approved
+title: After a dedicated 24/7 ED MRI, emergency MRI use rose about fivefold without more CT
+summary: A French university hospital installed an MRI scanner inside its emergency department. ED MRI use rose from about 0.4 to about 2 per 100 ED visits, CT and ultrasound use did not rise, and costs roughly broke even only once volume settled.
+intervention: Dedicated 24/7 MRI scanner installed within the emergency department
+comparator: 80 months before deployment; CT and ultrasound as control series
+source:
+  doi: 10.1007/s10140-026-02572-1
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1007/s10140-026-02572-1
+domains:
+- A7_imaging
+- A2_emergency_flow
+- D1_finance_costing
+design: its_uncontrolled
+evidence_level: OE4
+setting:
+  country: FR
+  income: HIC
+  facility: tertiary_hospital_ed
+kpis:
+- name: ed_mri_per_100_visits
+  definition: ED MRI examinations per 100 ED visits, before vs after ramp-up
+  effect:
+    value: 0.41 vs 2.21
+    unit: per 100 ED visits
+  evidence:
+    checked_by: ospeli-review-bot
+- name: annual_operating_cost
+  definition: Annual operating cost of the ED scanner
+  effect:
+    value: '334000'
+    unit: EUR per year
+  evidence:
+    checked_by: ospeli-review-bot
+implementation_needs:
+- space and shielding in or next to the ED
+- 24/7 radiographer and reporting cover
+- referral criteria to limit supply-induced demand
+lmic_applicability: 'no'
+notes: 'Tier C: abstract read via PubMed (PMID 43140006); own words, no quotes; checked_by left empty for a human reviewer. Single-centre ITS with nonequivalent control series and sensitivity analyses: OE3, downgraded to OE4 for single site and because aggregate data cannot tell unmet from induced demand (authors'' own caveat). For module A5 Diagnostics (Jan) and A2 ED: imaging per 100 ED visits is a simple KPI. LMIC no: capital and staffing cost.'
+review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Tier C: numbers checked against PubMed abstract (PMID 43140006); title de-causalised.'
