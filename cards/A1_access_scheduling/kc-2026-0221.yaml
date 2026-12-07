@@ -1,9 +1,9 @@
 id: kc-2026-0221
 version: 1
-status: candidate
-title: Bilingual text reminders plus calls cut clinic no-shows from 11% to 3.6% in 3 months
-summary: A US occupational medicine clinic serving mostly Spanish speakers added automated texts in the patient's language, calls to anyone who did not respond and simple bilingual leaflets. No-shows fell from 11% to 3.6% within three months without extra staff workload.
-intervention: 'Bilingual multimodal reminders: automated texts in preferred language, follow-up calls to non-responders, contact details checked, bilingual leaflets'
+status: approved
+title: After bilingual text reminders plus calls, clinic no-shows fell from 11% to 3.6%
+summary: A US occupational medicine clinic serving mostly Spanish speakers added automated texts in the patient's language, calls to anyone who did not respond and simple bilingual leaflets. No-shows fell from an 11% average to 3.6% within three months, with minimal added staff workload.
+intervention: 'Bilingual multimodal reminders: automated texts in preferred language, follow-up calls to non-responders, bilingual leaflets'
 comparator: Previous 16 months (inconsistent reminders)
 source:
   doi: 10.1891/jdnp-2026-0026
@@ -26,14 +26,14 @@ kpis:
     value: 11 vs 3.6
     unit: percent
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 - name: staff_satisfaction
   definition: Staff satisfied with the new reminder process
   effect:
     value: '87'
     unit: percent
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 implementation_needs:
 - preferred language and verified phone number at booking
 - automated text reminders
@@ -41,3 +41,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Tier C: abstract read via PubMed (PMID 43132496); own words, no quotes; checked_by left empty for a human reviewer. Single-clinic PDSA project, 3-month follow-up, no control: OE5. For module A1 Outpatients (Dec): did-not-attend rate, reminder sent/confirmed status and preferred language on the booking. LMIC yes: SMS and calls are cheap; voice calls suit low literacy.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Tier C: numbers checked against PubMed abstract (PMID 43132496); workload wording and intervention list matched to source.'

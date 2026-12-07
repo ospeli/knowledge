@@ -1,8 +1,8 @@
 id: kc-2026-0208
 version: 1
-status: candidate
-title: Rule-based autoverification cut slowest-10% outpatient lab turnaround from 223 to 120 min
-summary: A Chinese core chemistry lab added an autoverification system that releases normal results without manual review. 86% of results passed automatically, and the slowest 10% of outpatient results came out in 120 instead of 223 minutes.
+status: approved
+title: After rule-based autoverification, p90 outpatient lab turnaround fell from 223 to 120 min
+summary: A core chemistry lab added a rule-based autoverification system that releases results passing its rules without manual review. 86% of results passed automatically, and 90% of outpatient results were released within 120 minutes, against 223 before.
 intervention: Rule-based autoverification of chemistry results (CLSI AUTO15 rules), independent of the LIS and middleware
 comparator: Manual result verification before deployment
 source:
@@ -15,8 +15,8 @@ domains:
 design: before_after
 evidence_level: OE5
 setting:
-  country: CN
-  income: UMIC
+  country: unknown
+  income: unknown
   facility: core_clinical_chemistry_laboratory
 kpis:
 - name: tat_p90_outpatient
@@ -45,5 +45,10 @@ implementation_needs:
 - retrospective validation on past samples before go-live
 - LIS export of results and flags
 lmic_applicability: partial
-notes: 'Preprint (Research Square), single lab, simple before-after on 135,257 samples over 7 months; no control: OE5. Validation sensitivity 100%, specificity 97.28% before go-live. For module A5 Diagnostics (Jan): a p90 turnaround KPI and an "auto-released" share are cheap to show. LMIC partial: needs an LIS feed.'
+notes: 'Preprint (Research Square), single lab, simple before-after on 135,257 samples over 7 months; no control: OE5. Validation sensitivity 100%, specificity 97.28% before go-live. For module A5 Diagnostics (Jan): a p90 turnaround KPI and an "auto-released" share are cheap to show. LMIC partial: needs an LIS feed. Country not stated in the abstract (rules follow the Chinese WS/T 616-2018 standard, so likely China).'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers, design and quote checked against stored abstract; title de-causalised, p90 wording corrected, country set unknown (not stated).'

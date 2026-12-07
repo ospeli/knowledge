@@ -1,6 +1,6 @@
 id: kc-2026-0211
 version: 1
-status: candidate
+status: approved
 title: Ambulance-to-ED stroke alert app linked to shorter door-to-treatment time
 summary: In a Korean pilot, ambulances using an app that shares patient data with the receiving ED before arrival were compared with standard ambulances. Median onset-to-treatment time was 114 vs 204 minutes, and door-to-treatment time was shorter in a matched analysis.
 intervention: Mobile app for real-time prehospital notification and data sharing from ambulance crew to ED
@@ -13,7 +13,7 @@ source:
 domains:
 - A2_emergency_flow
 - B5_transport
-design: controlled_before_after
+design: other
 evidence_level: OE4
 setting:
   country: KR
@@ -39,5 +39,10 @@ implementation_needs:
 - agreed pre-alert fields
 - ED process to act on the alert
 lmic_applicability: partial
-notes: 'Pilot quasi-experiment, 34 vs 129 patients, non-randomised concurrent comparison, matched on severity and hospital: controlled design downgraded one level for small numbers to OE4. Card is about the handover/pre-alert process timing only, not treatment choice. For module A2 ED (Jan) and B5 transport (Mar): a pre-arrival alert and door-to-first-treatment timestamp. LMIC partial: needs mobile data coverage.'
+notes: 'Pilot quasi-experiment, 34 vs 129 patients, non-randomised concurrent comparison, exact-matched on age, severity, stroke type and hospital (n=91); no CIs reported: non-randomised concurrent comparison graded OE4 for small numbers. Card is about the handover/pre-alert process timing only, not treatment choice. For module A2 ED (Jan) and B5 transport (Mar): a pre-arrival alert and door-to-first-treatment timestamp. LMIC partial: needs mobile data coverage.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers, ratios and quotes checked against stored abstract; design set to other (concurrent non-randomised comparison); process timing only.'

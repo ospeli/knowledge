@@ -1,7 +1,7 @@
 id: kc-2026-0210
 version: 1
-status: candidate
-title: Midwife-led obstetric triage raised arrivals assessed within 10 minutes from 5% to 85%
+status: approved
+title: After midwife-led obstetric triage, women assessed within 10 minutes rose from 5% to 85%
 summary: Six public referral hospitals in Ghana scaled a midwife-led obstetric triage package with colour-coded wristbands, champions and a learning network. The share of women assessed within 10 minutes of arrival rose from 5% to 85% at 12 months.
 intervention: Obstetric Triage Implementation Package (midwife-led triage, colour-coded wristbands, facility champions, cross-site learning network)
 comparator: Baseline before implementation
@@ -14,7 +14,7 @@ domains:
 - A2_emergency_flow
 - C2_quality_safety
 design: before_after
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: GH
   income: LMIC
@@ -47,5 +47,10 @@ implementation_needs:
 - facility champion and leadership support
 - learning network across sites
 lmic_applicability: 'yes'
-notes: 'Hybrid type II pre-post across six hospitals (2019–2022), direct observation and record sampling; no concurrent control: OE4. For module A7 Maternity and children (Jan) and A2 ED triage: "time from arrival to first assessment" is the core KPI; wristband share and classification accuracy are adoption/fidelity KPIs. Clinical outcomes not carded.'
+notes: 'Hybrid type II pre-post across six hospitals (2019–2022), direct observation and record sampling; no concurrent control and no CI: OE4 downgraded to OE5. For module A7 Maternity and children (Jan) and A2 ED triage: "time from arrival to first assessment" is the core KPI; wristband share and classification accuracy are adoption/fidelity KPIs. Clinical outcomes not carded.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers and quotes checked against stored abstract; OE4 to OE5 (no control, no CI); title de-causalised.'

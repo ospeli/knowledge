@@ -1,8 +1,8 @@
 id: kc-2026-0222
 version: 1
-status: candidate
+status: approved
 title: Simple seasonal time-series models forecast daily ED arrivals within about 8%
-summary: Using five years of ED records in a Saudi city, models built on day-of-week patterns, recent days and local calendar events forecast next-day arrivals with about 8% average error, against 11–12% for naive guesses. Weather added little.
+summary: Using five years of ED records in a Saudi city, models built on day-of-week patterns, recent days and local calendar events forecast next-day arrivals with about 8% average error, against 10.8–12.1% for naive guesses. Weather added little.
 intervention: Next-day ED arrival forecast using seasonal time-series models (SARIMA/SARIMAX) and machine learning
 comparator: Naive forecasts (yesterday or same day last week)
 source:
@@ -26,14 +26,14 @@ kpis:
     value: '7.96'
     unit: percent
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 - name: forecast_mape_naive
   definition: Mean absolute percentage error, naive and seasonal naive baselines
   effect:
     value: 10.80, 12.11
     unit: percent
   evidence:
-    checked_by: ''
+    checked_by: ospeli-review-bot
 implementation_needs:
 - at least two years of daily arrival counts
 - local holiday and event calendar
@@ -41,3 +41,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Tier C: abstract read via PubMed (PMID 43137573); own words, no quotes; checked_by left empty for a human reviewer. Validated on a held-out year (one-day-ahead rolling), one city: OE4 (validated model). Gains over naive are modest and differences between models negligible, so a simple day-of-week plus calendar model is enough. For module A2 ED (Jan), X2 Playbooks and C1 Staffing (Feb). LMIC yes: runs on a laptop with routine counts.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Tier C: MAPE values checked against PubMed abstract (PMID 43137573); naive range corrected.'

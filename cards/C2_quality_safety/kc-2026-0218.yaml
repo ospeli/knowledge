@@ -1,6 +1,6 @@
 id: kc-2026-0218
 version: 1
-status: candidate
+status: approved
 title: A 40-minute incident-reporting session came with 57% more reports per 1,000 patient-days
 summary: A Saudi specialist hospital ran a short face-to-face training on its incident reporting system. Over the next year reports rose 46.8% and the rate went from 15.90 to 24.99 per 1,000 patient-days, shifting toward lower-risk reports.
 intervention: 40-minute session on the incident reporting system (presentation, case study, system demo video), 430 attendees
@@ -13,7 +13,7 @@ source:
 domains:
 - C2_quality_safety
 design: before_after
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: SA
   income: HIC
@@ -38,5 +38,10 @@ implementation_needs:
 - leadership support
 - feedback to reporters
 lmic_applicability: 'yes'
-notes: 'Single-site pre-post, no control, 4,981 reports; only about 18.7% of staff attended, so other changes may explain part of the rise: OE4. More reports means more visibility, not more harm. For module C2 Incidents (Feb): track reports per 1,000 patient-days and the low-risk share as signs of a reporting culture.'
+notes: 'Single-site pre-post, no control, 4,981 reports; only about 18.7% of staff attended, so other changes may explain part of the rise; classifications not independently verified; no CI: OE4 downgraded to OE5. More reports means more visibility, not more harm. For module C2 Incidents (Feb): track reports per 1,000 patient-days and the low-risk share as signs of a reporting culture. LMIC yes: a short session needs no extra technology.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Rates and percentages checked against stored abstract; OE4 to OE5 (single site, no control, no CI).'

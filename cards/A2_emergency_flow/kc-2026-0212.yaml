@@ -1,8 +1,8 @@
 id: kc-2026-0212
 version: 1
-status: candidate
-title: Discharging simple fractures by protocol without a specialist consult cut ED stay by over half
-summary: At a US trauma centre, patients with clavicle, radial head or proximal humerus fractures that met criteria for non-acute care and went home by protocol, without waiting for an orthopaedic consult, had 55–59% shorter ED stays after imaging.
+status: approved
+title: Fractures discharged by protocol without orthopaedic consult had 55–59% shorter ED stays
+summary: At a Level 1 trauma centre, patients with clavicle, radial head or proximal humerus fractures that met criteria for non-acute care and went home by protocol, without waiting for an orthopaedic consult, had 55–59% shorter ED stays after imaging than eligible patients who got a consult (association, not cause).
 intervention: Protocol-based ED discharge without specialist consultation for fractures meeting agreed non-acute criteria
 comparator: Same eligible patients discharged after an orthopaedic consultation
 source:
@@ -16,7 +16,7 @@ design: other
 evidence_level: OE5
 setting:
   country: unknown
-  income: HIC
+  income: unknown
   facility: level1_trauma_centre_ed
 kpis:
 - name: post_imaging_ed_los_reduction
@@ -30,6 +30,11 @@ implementation_needs:
 - written criteria for discharge without specialist consult
 - follow-up clinic pathway
 - audit of protocol adherence
-lmic_applicability: 'yes'
-notes: 'Single-centre retrospective cohort, 523 patients, regression adjusted for age, sex and year; observational and the consulted group may differ in ways not captured: OE5. Country not stated in the abstract (journal is international). The clinical criteria themselves are not carded; the operational point is that an unnecessary consult wait is a large share of ED stay. For module A2 ED (Jan): measure "waiting for specialist" as a wait reason.'
+lmic_applicability: partial
+notes: 'Single-centre retrospective cohort, 523 patients, regression adjusted for age, sex and year; observational and the consulted group may differ in ways not captured: OE5. Country not stated in the abstract (journal is international). The clinical criteria themselves are not carded; the operational point is that an unnecessary consult wait is a large share of ED stay. For module A2 ED (Jan): measure "waiting for specialist" as a wait reason. LMIC partial: relies on a reliable follow-up clinic pathway.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Numbers and quote checked against stored abstract; title/summary de-causalised; unstated US/HIC removed; LMIC partial with reason.'

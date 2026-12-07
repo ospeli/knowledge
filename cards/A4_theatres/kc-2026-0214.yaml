@@ -1,9 +1,9 @@
 id: kc-2026-0214
 version: 1
-status: candidate
-title: Theatre nurses who rated the reporting system easy to use were twice as likely to report near misses
-summary: In a survey of 2,200 operating room nurses at a Chinese hospital, 70.5% had seen a near miss in the past year but only 30.8% of those reported one. How well the reporting system worked was the strongest factor linked to reporting; barriers lowered it.
-intervention: 'Exposure: perceived function of the incident reporting system (ease, access, feedback)'
+status: approved
+title: Theatre nurses rating the reporting system higher had 2.2x odds of reporting near misses
+summary: In a survey of 2,200 operating room nurses at a Chinese hospital, 70.5% had seen a near miss in the past year but only 30.8% of those reported one. Better perceived reporting-system function was the strongest factor linked to reporting (odds 2.19 times per 1 SD); more barriers were linked to less reporting.
+intervention: 'Exposure: perceived function of the incident reporting system (purpose-built index)'
 comparator: Per 1-SD lower perceived system function
 source:
   doi: 10.3389/fmed.2026.1997500
@@ -14,7 +14,7 @@ domains:
 - A4_theatres
 - C2_quality_safety
 design: other
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: CN
   income: UMIC
@@ -42,5 +42,10 @@ implementation_needs:
 - feedback to reporters
 - reduce hierarchy barriers
 lmic_applicability: 'yes'
-notes: 'Large single-hospital cross-sectional self-report survey; indices not validated scales; association, not cause: OE4. Count discrepancies were the most common near miss (47.3%). For module A4 Theatres (Jan) and C2 Incidents (Feb): supports a three-tap near-miss report with feedback; measure reports per observed events, never per person.'
+notes: 'Large single-hospital cross-sectional self-report survey; indices not validated scales; association, not cause: OE4 downgraded to OE5 for high risk of bias. Count discrepancies were the most common near miss (47.3%). For module A4 Theatres (Jan) and C2 Incidents (Feb): supports a three-tap near-miss report with feedback; measure reports per observed events, never per person. LMIC yes: a simpler report and feedback need no extra technology.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'aOR, CI and counts checked against stored abstract; title corrected to per-1-SD odds; OE4 to OE5 (self-report, unvalidated indices).'

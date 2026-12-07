@@ -1,8 +1,8 @@
 id: kc-2026-0215
 version: 1
-status: candidate
-title: About one in ten ICU referrals were declined for lack of beds in two South African hospitals
-summary: Of 866 ICU referrals at two public hospitals in KwaZulu-Natal, 45.8% were declined. Among declined referrals with a triage score, 23.5% were turned down for bed capacity, not prognosis; these high-acuity capacity-declined patients had 26.0% 30-day mortality.
+status: approved
+title: About 1 in 10 ICU referrals were declined for lack of beds in two South African hospitals
+summary: Of 866 ICU referrals at two public hospitals in KwaZulu-Natal, 45.8% were declined. Among declined referrals with a triage score, 23.5% were turned down for bed capacity, not prognosis; about one in ten of all referrals were appropriate patients turned away for lack of a bed.
 intervention: 'Exposure: ICU referral outcome and reason (admitted, declined for capacity, declined for prognosis)'
 comparator: Admitted ICU referrals
 source:
@@ -40,3 +40,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Descriptive retrospective cohort, 6 months, two hospitals: OE5. Mortality by group is reported but not carded as a KPI (clinical, confounded). Operational point for module A8 Critical care (Jan): log every referral, its outcome and a reason code (capacity vs other), so unmet bed demand is visible. Reason codes are a clinical judgement; Ospeli records them, never suggests them.'
 review_by: '2031-12-06'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-07'
+  notes: 'Counts and percentages checked against stored abstract; mortality removed from summary (clinical, confounded).'
