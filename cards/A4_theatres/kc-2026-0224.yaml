@@ -23,7 +23,7 @@ kpis:
 - name: unused_item_cost_per_case
   definition: Mean cost of items opened but not used per arthroplasty case, using procurement-office prices
   effect:
-    value: 24.8
+    value: '24.80'
     unit: GBP per case
   evidence:
     quote: The total unused waste cost was £7,231.34, with a mean cost of £24.80 per case (sd ±84.0).

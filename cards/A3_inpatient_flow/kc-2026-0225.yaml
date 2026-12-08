@@ -23,7 +23,7 @@ kpis:
 - name: los_trend_after_single_per_diem
   definition: Change in monthly trend of average length of stay after the single per diem payment (ITS beta3)
   effect:
-    value: 2.09
+    value: '2.090'
     unit: ITS slope change (days per month)
   evidence:
     quote: Following the implementation of the single per diem payment policy, significant upward monthly trends were observed in the average length of stay ( β 3 = 2.090, p = 0.050) and total expenditure per case ( β 3 = 0.053, p = 0.002).
