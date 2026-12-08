@@ -1,0 +1,43 @@
+id: kc-2026-0227
+version: 1
+status: candidate
+title: Five-item digital child experience survey validated at two Danish hospitals
+summary: A five-item patient-reported experience measure for children was adapted with children, given an emoji digital format and an explainer video, and tested with 186 children and adolescents at two Danish hospitals. It worked as one scale; staff friendliness scored highest (90% most positive) and explaining scored lowest (63%).
+intervention: Digital five-item paediatric experience measure (MyHospitalVoice) with emojis and an explainer video
+comparator: none
+source:
+  doi: 10.1007/s00431-026-07643-6
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1007/s00431-026-07643-6
+domains:
+- E4_patient_experience
+design: other
+evidence_level: OE4
+setting:
+  country: DK
+  income: HIC
+  facility: paediatric_hospital_services
+  sites: 2
+kpis:
+- name: most_positive_staff_friendliness
+  definition: Share of children choosing the most positive answer on staff friendliness
+  effect:
+    value: 90
+    unit: percent
+  evidence:
+    quote: Staff friendliness (90%) and listening (79%) received the highest ratings, while explaining (63%), ease of asking questions (66%), and being helped when worried or scared (65%) scored lower.
+- name: most_positive_explaining
+  definition: Share of children choosing the most positive answer on staff explaining things
+  effect:
+    value: 63
+    unit: percent
+  evidence:
+    quote: Staff friendliness (90%) and listening (79%) received the highest ratings, while explaining (63%), ease of asking questions (66%), and being helped when worried or scared (65%) scored lower.
+implementation_needs:
+- five questions on a phone or tablet
+- child-friendly answer scale (emojis)
+- results reported by service
+lmic_applicability: partial
+notes: 'Measurement-validation study (Rasch analysis), two sites, no CI on item shares: graded OE4 as a validated tool, not an intervention effect. No differences by age, sex, site or visit type. For E4 patient feedback (Dec): a five-question, emoji-scale child form is a tested pattern for a short phone survey; the low items (explaining, asking questions, help when worried) are where services usually have room to improve. LMIC partial: needs translation and adaptation like the Danish one.'
+review_by: '2031-12-08'

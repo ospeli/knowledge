@@ -1,0 +1,34 @@
+id: kc-2026-0232
+version: 1
+status: candidate
+title: 'Home-based care for older adults in LMICs: mixed evidence on reducing hospital use'
+summary: A scoping review of ten studies from low- and middle-income countries found that some clinical and transitional home-based care models were linked with fewer readmissions, emergency visits or hospital days, while others showed no reduction. The evidence does not show a consistent fall in avoidable admissions.
+intervention: Home-based clinical, transitional, palliative, community or caregiver-focused care for older adults
+comparator: Usual care (varied by study)
+source:
+  doi: 10.1093/heapol/czag131
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1093/heapol/czag131
+domains:
+- E2_primary_community
+- A3_inpatient_flow
+design: systematic_review
+evidence_level: OE3
+setting:
+  country: multiple
+  income: mixed
+  facility: home_and_community_care
+kpis:
+- name: hospital_utilisation
+  definition: Readmissions, emergency department use or hospital days among older adults receiving home-based care (direction only; no pooled estimate)
+  effect:
+    value: mixed
+    unit: direction of association
+  evidence: {}
+implementation_needs:
+- a defined target group and intensity of home care
+- readmission and hospital-day counts linked to the programme
+lmic_applicability: 'yes'
+notes: 'Tier C: abstract read via PubMed (PMID 43143108); no quotes and no numbers, so checked_by is left for the reviewer. Scoping review (JBI, PRISMA-ScR), not a systematic review with pooled effects or risk-of-bias grading, on only ten heterogeneous LMIC studies: OE1 downgraded twice to OE3. Formal cost-effectiveness evidence was limited. For E2 community care (Mar): if a site starts home-based care, measure readmissions and hospital days before and after rather than assume a fall. LMIC yes: LMIC evidence only.'
+review_by: '2031-12-08'

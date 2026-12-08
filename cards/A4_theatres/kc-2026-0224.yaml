@@ -1,0 +1,50 @@
+id: kc-2026-0224
+version: 1
+status: candidate
+title: Opened-but-unused theatre items cost £24.80 per arthroplasty case; 65.8% was prostheses
+summary: Over one month at a UK high-volume joint replacement centre (90 lists, 291 operations), staff logged every item opened but not used. Unused items cost £7,231.34 in total, a mean of £24.80 per case; unused prostheses made up 65.8% of the cost and occurred in 5.2% of cases.
+intervention: Prospective logging of items opened but not used on every arthroplasty list
+comparator: none
+source:
+  doi: 10.1308/rcsann.2026.0114
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1308/rcsann.2026.0114
+domains:
+- A4_theatres
+- B4_supply_chain
+design: other
+evidence_level: OE5
+setting:
+  country: GB
+  income: HIC
+  facility: elective_orthopaedic_centre
+kpis:
+- name: unused_item_cost_per_case
+  definition: Mean cost of items opened but not used per arthroplasty case, using procurement-office prices
+  effect:
+    value: 24.8
+    unit: GBP per case
+  evidence:
+    quote: The total unused waste cost was £7,231.34, with a mean cost of £24.80 per case (sd ±84.0).
+- name: prosthesis_share_of_unused_cost
+  definition: Share of unused-item cost from prosthetic components
+  effect:
+    value: 65.8
+    unit: percent
+  evidence:
+    quote: Unused prostheses accounted for £4,754.50 (65.8%) of total costs, single-use items £1,374 (19.0%) and sterilisation-related costs £1,103.20 (15.3%).
+- name: prosthesis_waste_incidence
+  definition: Prosthesis waste events per arthroplasty procedure
+  effect:
+    value: 5.2
+    unit: percent of procedures
+  evidence:
+    quote: Fifteen prosthesis waste events were recorded during the study period (5.2% incidence).
+implementation_needs:
+- a short opened-not-used log per list
+- item prices from procurement
+- surgeon preference cards that can be reviewed
+lmic_applicability: partial
+notes: 'Single-site, one-month descriptive audit with no comparison and no CI: OE5. The mean per case is skewed (sd ±84.0) by a few prosthesis events. The fixes the authors suggest (standard preference cards, staff education, a confirm-before-opening step) were not tested. The annual figure (about £86,776) is the authors'' projection, not measured. For A4 (Jan) and B4 stock: a one-tap "opened, not used" entry per list gives a cost-of-waste KPI. LMIC partial: the log is simple; costs and implant ranges differ.'
+review_by: '2031-12-08'
