@@ -1,0 +1,46 @@
+id: kc-2026-0234
+version: 1
+status: approved
+title: 'Paraguay public network: discharges per bed rose from 30.6 to 46.6 as beds fell 7.0%'
+summary: In Paraguay's Ministry of Health hospital network, recorded beds fell 7.0% between 2020 and 2025 while discharges rose 41.9%, so discharges per bed rose from 30.6 to 46.6 a year. Occupancy and length of stay were not available.
+intervention: none (descriptive trend)
+comparator: 2020 baseline
+source:
+  doi: 10.21474/jnhm01/192
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21474/jnhm01/192
+domains:
+- A3_inpatient_flow
+- C6_strategy_planning
+design: other
+evidence_level: OE5
+setting:
+  country: PY
+  income: UMIC
+  facility: national_public_hospital_network
+kpis:
+- name: discharges_per_bed
+  definition: Annual discharges per recorded bed, 2020 vs 2025
+  effect:
+    value: 30.6 to 46.6
+    unit: discharges per bed per year
+  evidence:
+    quote: Discharges increased from 203,377 to 288,672 (+41.9%), and discharges per bed from 30.6 to 46.6.
+- name: recorded_beds_change
+  definition: Change in recorded beds, 2025 vs 2020
+  effect:
+    value: -7.0
+    unit: percent
+  evidence:
+    quote: Recorded beds increased from 6,656 in 2020 to 7,573 in 2021 and decreased to 6,192 in 2025 (-7.0% versus 2020).
+implementation_needs:
+- beds and discharges counted on the same definition each year
+lmic_applicability: 'yes'
+notes: 'Descriptive analysis of aggregate administrative counts, no comparison and no CI: OE5. 2025 values are provisional and facility coverage and classification may have changed. Higher discharges per bed may mean shorter stays or higher occupancy; the source cannot tell which. For A3 and D4: discharges per bed is a simple capacity indicator but should be read with occupancy and length of stay. LMIC yes.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: Counts and ratios checked against stored abstract and recomputed (203,377/6,656=30.6; 288,672/6,192=46.6); PY UMIC; OE5 descriptive aggregate counts.

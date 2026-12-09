@@ -1,0 +1,50 @@
+id: kc-2026-0231
+version: 1
+status: approved
+title: 'Hip fracture: each extra week before rehab-ward transfer linked to slower recovery'
+summary: In 854 older hip fracture patients across several centres, the median time from injury to admission to a post-acute rehabilitation ward was 28 days. Each 7 days longer was linked with lower motor gain per rehabilitation day, after adjustment; both the before-surgery and after-surgery parts of the wait counted.
+intervention: Shorter interval from injury to post-acute rehabilitation ward admission (exposure)
+comparator: Longer intervals, per 7 days
+source:
+  doi: 10.31662/jmaj.2026-0342
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.31662/jmaj.2026-0342
+domains:
+- A3_inpatient_flow
+- C2_quality_safety
+design: other
+evidence_level: OE4
+setting:
+  country: unknown
+  income: unknown
+  facility: acute_hospitals_and_rehabilitation_wards
+kpis:
+- name: transition_interval_median
+  definition: Median days from injury to convalescent rehabilitation ward admission
+  effect:
+    value: 28
+    unit: days
+  evidence:
+    quote: The median age was 87 years, and the median transition interval was 28 days.
+- name: motor_efficiency_per_7_days
+  definition: Adjusted change in motor efficiency (FIM motor gain divided by rehabilitation length of stay) per 7-day longer interval
+  effect:
+    value: -0.025
+    unit: FIM points per day, per 7 days
+    ci:
+    - -0.037
+    - -0.014
+  evidence:
+    quote: Each 7-day longer interval was associated with lower motor efficiency after full adjustment (β = −0.025; 95% confidence interval [CI], −0.037 to −0.014).
+implementation_needs:
+- date of injury, surgery, acute discharge and rehabilitation admission
+- referral and transfer steps timed
+lmic_applicability: partial
+notes: 'Multicentre retrospective cohort with CIs and robustness checks; observational, so OE4. The authors say causality cannot be inferred; sicker patients may also wait longer (reviewer note, not from the source). Country is not stated in the abstract (Japanese journal and "convalescent rehabilitation ward" suggest Japan), so left unknown. The outcome is functional; the card covers only the operational lever, the transfer interval. For A3 beds and discharge: track injury-to-rehabilitation transfer days as a pathway KPI, not just time to surgery. LMIC partial: needs a separate rehabilitation service to transfer to.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: n=854, median 28 days and β −0.025 (CI −0.037 to −0.014) checked against stored abstract; domain E2→C2; reviewer note on confounding labelled as such; OE4 observational cohort.

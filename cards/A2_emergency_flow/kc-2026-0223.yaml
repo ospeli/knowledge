@@ -1,0 +1,54 @@
+id: kc-2026-0223
+version: 1
+status: approved
+title: After ED doctor roster moved to three shifts, seen within 5 min rose 72.2% to 80.4%
+summary: A private hospital emergency department changed its general practitioner roster from two shifts to three. Afterwards the share of patients seen by a doctor within 5 minutes rose from 72.2% to 80.4%, most at night, although daily doctor-hours fell. One doctor still covered 95% of shifts and 20% of shifts had more than 15 patients per doctor, so peaks were still poorly covered.
+intervention: ED general practitioner roster changed from two shifts to three shifts
+comparator: Same department before the change (two-shift roster)
+source:
+  tier: A
+  licence: cc-by
+  url: https://openalex.org/W7245369453
+domains:
+- A2_emergency_flow
+- C1_workforce
+design: before_after
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: private_hospital_ed
+kpis:
+- name: seen_by_doctor_within_5_min
+  definition: Share of ED patients seen by a physician within 5 minutes of arrival, before vs after the roster change (May–October 2026, n = 6,887 visits)
+  effect:
+    value: 72.2 to 80.4
+    unit: percent of patients
+  evidence:
+    quote: After the change to three shifts, the share of patients seen by a physician within 5 minutes rose from 72.2% to 80.4% (p < 0.001), with the largest gain at night, even though daily ED physician-hours fell from 30.7 to 25.1.
+- name: ed_physician_hours_per_day
+  definition: Daily ED physician-hours rostered, before vs after the change
+  effect:
+    value: 30.7 to 25.1
+    unit: hours per day
+  evidence:
+    quote: After the change to three shifts, the share of patients seen by a physician within 5 minutes rose from 72.2% to 80.4% (p < 0.001), with the largest gain at night, even though daily ED physician-hours fell from 30.7 to 25.1.
+- name: shifts_over_15_patients_per_doctor
+  definition: Share of shifts with more than 15 patients per physician after the change
+  effect:
+    value: 20
+    unit: percent of shifts
+  evidence:
+    quote: However, 95% of shifts were still covered by one physician, workload ranged from 3 to 26 patients per physician per shift, and 20% of shifts exceeded 15 patients per physician.
+implementation_needs:
+- hourly arrival counts by day and month
+- roster that can change shift boundaries
+- arrival and first-seen times recorded
+lmic_applicability: 'yes'
+notes: 'Single-site before-after with chi-square tests and no CI: OE5. Country is not stated in the abstract (Indonesian-language title and journal), so country and income are unknown. The record has no DOI; the source is the OpenAlex link. The response-time gain came with fewer doctor-hours, which suggests the fit of shifts to demand mattered more than total hours, but the study cannot separate this from seasonal change; performance dropped in the peak month (September, rho = -0.57). For A2 (Jan): show arrivals by hour against doctors on shift, and flag shifts above a set patients-per-doctor level. Measures the flow (time to be seen), not individual doctors. LMIC yes: a roster change needs no technology.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: Quotes verbatim in stored abstract; 72.2→80.4%, 30.7→25.1 h, 20% of shifts checked; country/income unknown correct (not stated); OE5 single-site before-after, no CI; operational roster change.

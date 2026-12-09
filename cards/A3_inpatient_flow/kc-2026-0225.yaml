@@ -1,0 +1,54 @@
+id: kc-2026-0225
+version: 1
+status: approved
+title: After composite per diem payment for mental health stays, cost per case trended down
+summary: In one Chinese city (12,316 mental health inpatients, Dec 2021–Mar 2025), a single per diem payment was followed by rising monthly trends in length of stay and cost per case. A later composite per diem with diagnosis-related groups was followed by a significant downward trend in cost per case; the downward trend in length of stay was not significant.
+intervention: Composite per diem payment combined with diagnosis-related groups (January 2024)
+comparator: Single per diem payment period (from January 2023) and the period before
+source:
+  doi: 10.1002/hpm.70149
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1002/hpm.70149
+domains:
+- A3_inpatient_flow
+- D1_finance_costing
+design: its_uncontrolled
+evidence_level: OE4
+setting:
+  country: CN
+  income: UMIC
+  facility: mental_health_inpatient_services_citywide
+kpis:
+- name: los_trend_after_single_per_diem
+  definition: Change in monthly trend of average length of stay after the single per diem payment (ITS beta3)
+  effect:
+    value: '2.090'
+    unit: ITS slope change (scale not stated in abstract)
+  evidence:
+    quote: Following the implementation of the single per diem payment policy, significant upward monthly trends were observed in the average length of stay ( β 3 = 2.090, p = 0.050) and total expenditure per case ( β 3 = 0.053, p = 0.002).
+- name: los_trend_after_composite
+  definition: Change in monthly trend of average length of stay after the composite reform (ITS beta5); not significant
+  effect:
+    value: -1.015
+    unit: ITS slope change (scale not stated in abstract)
+  evidence:
+    quote: Following the composite reform, a downward trend in length of stay was observed, although it did not reach statistical significance ( β 5 = -1.015, p = 0.162).
+- name: cost_per_case_trend_after_composite
+  definition: Change in monthly trend of total expenditure per case after the composite reform (ITS beta5; scale as modelled by the authors)
+  effect:
+    value: -0.039
+    unit: ITS slope change
+  evidence:
+    quote: Conversely, the total expenditure per case showed a statistically significant downward trend. ( β 5 = -0.039, p = 0.007).
+implementation_needs:
+- monthly length of stay and cost per case from discharge records
+- dates of payment changes
+lmic_applicability: partial
+notes: 'Uncontrolled ITS with two change points, many months, but no CIs reported in the abstract: OE3 downgraded to OE4. The single per diem rise in length of stay is borderline (p = 0.050). The abstract does not state the scale of either beta (days per month was not confirmed), so read them as direction and significance only. This is a payer policy, not a hospital-level lever; it is useful to A9 mental health and long-stay (Jan) as a reason to track length of stay and cost per case monthly and mark payment changes on the chart. LMIC partial: depends on the payment system.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: Betas and p-values checked against stored abstract; units changed to scale not stated (days per month was inferred); OE4 uncontrolled ITS without CI; payer policy, operational LOS/cost KPIs.

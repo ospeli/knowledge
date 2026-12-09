@@ -1,0 +1,55 @@
+id: kc-2026-0230
+version: 1
+status: approved
+title: 'Indian tertiary hospital: 2020–21 outpatients 61.0% below trend, later 9.7% above 2019–20'
+summary: Using 15 years of public annual reports from a large public tertiary hospital in New Delhi, outpatient attendance, admissions and procedures in 2020–21 were 61.0%, 44.5% and 62.1% below their pre-shock trends. By 2024–25 outpatients were 9.7% and admissions 34.7% above 2019–20, but bed occupancy stayed 2.8 points lower.
+intervention: none (service interruption 2020–2021 and recovery)
+comparator: Fitted pre-shock trend and the observed 2019–2020 baseline
+source:
+  doi: 10.21203/rs.3.rs-11663476/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-11663476/v1
+domains:
+- E1_preparedness
+- C6_strategy_planning
+- A5_outpatients
+design: its_uncontrolled
+evidence_level: OE5
+setting:
+  country: IN
+  income: LMIC
+  facility: public_tertiary_hospital
+kpis:
+- name: outpatient_attendance_vs_trend_2020_21
+  definition: Outpatient attendance in 2020–2021 relative to the fitted pre-shock trajectory
+  effect:
+    value: -61.0
+    unit: percent
+  evidence:
+    quote: In 2020–2021, outpatient attendance, admissions, and procedures were estimated to be 61.0%, 44.5%, and 62.1% below their fitted pre-shock trajectories, respectively, while bed occupancy was estimated to be 28.0 percentage points below its fitted trajectory.
+- name: outpatient_attendance_vs_2019_20_by_2024_25
+  definition: Outpatient attendance in 2024–2025 relative to the observed 2019–2020 baseline
+  effect:
+    value: 9.7
+    unit: percent
+  evidence:
+    quote: By 2024–2025, outpatient attendance was 9.7%, admissions 34.7%, procedures 27.6%, and beds 31.0% above the observed 2019–2020 baseline, although occupancy remained 2.8 percentage points lower.
+- name: bed_occupancy_vs_2019_20_by_2024_25
+  definition: Bed occupancy in 2024–2025 relative to 2019–2020
+  effect:
+    value: -2.8
+    unit: percentage points
+  evidence:
+    quote: By 2024–2025, outpatient attendance was 9.7%, admissions 34.7%, procedures 27.6%, and beds 31.0% above the observed 2019–2020 baseline, although occupancy remained 2.8 percentage points lower.
+implementation_needs:
+- annual or monthly activity counts by service
+- beds and occupancy recorded on the same definitions over time
+lmic_applicability: 'yes'
+notes: 'Preprint (Research Square), single institution, segmented trend models with CIs: graded OE5 as a preprint. The authors say the deviations are model estimates, not causal effects, and that recovery does not show backlog resolution or efficiency. The two benchmarks (pre-shock trend vs 2019–20) give different pictures. Beds were 31.0% above 2019–20 by 2024–25, so lower occupancy partly reflects a larger bed base. For E1 preparedness (Mar) and D4 reporting: report recovery against both the last normal year and the pre-shock trend. LMIC yes.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: All percentages checked against stored abstract; OE5 preprint; bed-base expansion (31.0%) added to notes; public annual-report institution data, no personal identifiers.

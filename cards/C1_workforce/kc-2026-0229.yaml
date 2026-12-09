@@ -1,0 +1,48 @@
+id: kc-2026-0229
+version: 1
+status: approved
+title: Nurse-to-patient ratio and overtime predicted missed nursing care in 4 Pakistani hospitals
+summary: A survey of 234 charge nurses in four public hospitals in Multan, Pakistan, found that heavier nurse-to-patient ratios and more weekly overtime were linked with more missed nursing care, together explaining 58.1% of its variation. Emotional exhaustion partly carried the link.
+intervention: Higher patients per nurse and more weekly overtime (exposure, not an intervention)
+comparator: Lower ratios and less overtime across the same sample
+source:
+  doi: 10.67785/pjpp.12.512
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.67785/pjpp.12.512
+domains:
+- C1_workforce
+- C2_quality_safety
+design: other
+evidence_level: OE5
+setting:
+  country: PK
+  income: LMIC
+  facility: public_hospitals
+  sites: 4
+kpis:
+- name: missed_care_vs_nurse_patient_ratio
+  definition: Standardised regression coefficient of nurse-to-patient ratio on MISSCARE missed-care score
+  effect:
+    value: '.52'
+    unit: standardised beta
+  evidence:
+    quote: Multiple regression analysis indicated that nurse-to-patient ratios (β = .52, p < .001) and weekly overtime hours (β = .31, p < .001) significantly predicted missed nursing care, explaining 58.1% of the variance (R² = .581).
+- name: missed_care_vs_overtime
+  definition: Standardised regression coefficient of weekly overtime hours on missed-care score
+  effect:
+    value: '.31'
+    unit: standardised beta
+  evidence:
+    quote: Multiple regression analysis indicated that nurse-to-patient ratios (β = .52, p < .001) and weekly overtime hours (β = .31, p < .001) significantly predicted missed nursing care, explaining 58.1% of the variance (R² = .581).
+implementation_needs:
+- patients per nurse per shift recorded
+- overtime hours from the roster
+lmic_applicability: 'yes'
+notes: 'Cross-sectional, self-reported missed care and burnout, no CI on the main coefficients: OE5. Association, not cause; the four hospitals differ in specialty and case mix. For C1 staffing (Feb): show patients per nurse and overtime per ward per shift as flow measures (never per named nurse). LMIC yes: Pakistani public hospitals.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: β .52/.31 and R² .581 checked against stored abstract; hospitals not named on card; domain A3→C2 (missed care is a quality outcome); OE5 cross-sectional self-report.

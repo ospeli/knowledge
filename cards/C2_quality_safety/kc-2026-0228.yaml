@@ -1,0 +1,55 @@
+id: kc-2026-0228
+version: 1
+status: approved
+title: 'Brazilian network QI programme: adverse-event rates 43.3–75.3% below pre-programme'
+summary: A Brazilian hospital network (four public and private facilities) ran a leader-focused quality-improvement capacity programme from 2016 and trained 60 improvement advisors. By December 2024, median rates of catastrophic, never and serious adverse events were 50.9%, 75.3% and 43.3% lower than in the last pre-programme phases.
+intervention: Structured quality-improvement capacity and capability programme ("dosing" approach aimed at senior leaders) with improvement-advisor training
+comparator: Last pre-programme phases in the same network
+source:
+  doi: 10.1186/s12913-026-16007-7
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1186/s12913-026-16007-7
+domains:
+- C2_quality_safety
+design: case_study
+evidence_level: OE5
+setting:
+  country: BR
+  income: UMIC
+  facility: hospital_network
+  sites: 4
+kpis:
+- name: catastrophic_adverse_event_rate
+  definition: Change in median rate of catastrophic adverse events, final phase vs last pre-programme phase
+  effect:
+    value: -50.9
+    unit: percent
+  evidence:
+    quote: By December 2024, the hospital network had observed lower final-phase median rates than in the last pre-program phases, representing reductions of 50.9%, 75.3%, and 43.3% in the rates of catastrophic, never, and serious adverse events, respectively.
+- name: never_event_rate
+  definition: Change in median rate of never events, final phase vs last pre-programme phase
+  effect:
+    value: -75.3
+    unit: percent
+  evidence:
+    quote: By December 2024, the hospital network had observed lower final-phase median rates than in the last pre-program phases, representing reductions of 50.9%, 75.3%, and 43.3% in the rates of catastrophic, never, and serious adverse events, respectively.
+- name: serious_adverse_event_rate
+  definition: Change in median rate of serious adverse events, final phase vs last pre-programme phase
+  effect:
+    value: -43.3
+    unit: percent
+  evidence:
+    quote: By December 2024, the hospital network had observed lower final-phase median rates than in the last pre-program phases, representing reductions of 50.9%, 75.3%, and 43.3% in the rates of catastrophic, never, and serious adverse events, respectively.
+implementation_needs:
+- senior leader sponsorship
+- trained improvement advisors
+- safety indicators tracked on run charts over years
+lmic_applicability: partial
+notes: 'Descriptive case study with phase medians, no comparison group and no CI: OE5. Changes in reporting over 8 years could also move these rates. The source is a BMC Health Services Research paper (not IHI material, which is tier D); the programme was run with IHI. For X2 playbooks (Jan) and C2 incidents (Feb): supports a playbook of training local improvement leads and tracking safety-event rates as run charts. LMIC partial: public and private hospitals in an upper-middle-income country; the programme needs a well-resourced lead partner.'
+review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: 50.9/75.3/43.3% reductions checked against stored abstract; title no longer implies comparison with other networks; OE5 descriptive case study; source is BMC paper, not IHI material.
