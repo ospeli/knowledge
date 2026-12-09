@@ -1,6 +1,6 @@
 id: kc-2026-0226
 version: 1
-status: candidate
+status: approved
 title: 'Lab incident audit: half of 14 incidents were analytical, led by QC failure and downtime'
 summary: A tertiary hospital biochemistry laboratory in India sorted a year of incident reports (14 incidents) by testing phase and scored them with failure mode and effects analysis. Half were in the analytical phase, mainly quality-control failures and analyser downtime, which had the highest risk scores; reporting and information-system failures that delayed turnaround made up 28.6%.
 intervention: Failure mode and effects analysis of laboratory incident reports with corrective and preventive actions
@@ -48,3 +48,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Single-site descriptive audit of only 14 incidents with no comparison: OE5. The authors'' conclusion that the quality system "significantly contributes" to safety was not tested. Mitigations named in the source: Westgard QC rules, standby analysers and vendor service agreements. For A5 diagnostics (Jan): tag each lab incident by phase and link analyser downtime to B1 equipment faults; a small incident count can still rank risks. LMIC yes: Indian tertiary setting, low-tech method.'
 review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: Phase counts 3/7/4 of 14 checked against stored abstract; institution not named on card; OE5 single-site audit; laboratory operations, not clinical.

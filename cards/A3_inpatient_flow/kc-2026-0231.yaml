@@ -1,6 +1,6 @@
 id: kc-2026-0231
 version: 1
-status: candidate
+status: approved
 title: 'Hip fracture: each extra week before rehab-ward transfer linked to slower recovery'
 summary: In 854 older hip fracture patients across several centres, the median time from injury to admission to a post-acute rehabilitation ward was 28 days. Each 7 days longer was linked with lower motor gain per rehabilitation day, after adjustment; both the before-surgery and after-surgery parts of the wait counted.
 intervention: Shorter interval from injury to post-acute rehabilitation ward admission (exposure)
@@ -12,7 +12,7 @@ source:
   url: https://doi.org/10.31662/jmaj.2026-0342
 domains:
 - A3_inpatient_flow
-- E2_primary_community
+- C2_quality_safety
 design: other
 evidence_level: OE4
 setting:
@@ -41,5 +41,10 @@ implementation_needs:
 - date of injury, surgery, acute discharge and rehabilitation admission
 - referral and transfer steps timed
 lmic_applicability: partial
-notes: 'Multicentre retrospective cohort with CIs and robustness checks; observational, so OE4. The authors say causality cannot be inferred (sicker patients may wait longer). Country is not stated in the abstract (Japanese journal and "convalescent rehabilitation ward" suggest Japan), so left unknown. The outcome is functional; the card covers only the operational lever, the transfer interval. For A3 beds and discharge: track injury-to-rehabilitation transfer days as a pathway KPI, not just time to surgery. LMIC partial: needs a separate rehabilitation service to transfer to.'
+notes: 'Multicentre retrospective cohort with CIs and robustness checks; observational, so OE4. The authors say causality cannot be inferred; sicker patients may also wait longer (reviewer note, not from the source). Country is not stated in the abstract (Japanese journal and "convalescent rehabilitation ward" suggest Japan), so left unknown. The outcome is functional; the card covers only the operational lever, the transfer interval. For A3 beds and discharge: track injury-to-rehabilitation transfer days as a pathway KPI, not just time to surgery. LMIC partial: needs a separate rehabilitation service to transfer to.'
 review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: n=854, median 28 days and β −0.025 (CI −0.037 to −0.014) checked against stored abstract; domain E2→C2; reviewer note on confounding labelled as such; OE4 observational cohort.

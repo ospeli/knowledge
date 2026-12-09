@@ -1,6 +1,6 @@
 id: kc-2026-0229
 version: 1
-status: candidate
+status: approved
 title: Nurse-to-patient ratio and overtime predicted missed nursing care in 4 Pakistani hospitals
 summary: A survey of 234 charge nurses in four public hospitals in Multan, Pakistan, found that heavier nurse-to-patient ratios and more weekly overtime were linked with more missed nursing care, together explaining 58.1% of its variation. Emotional exhaustion partly carried the link.
 intervention: Higher patients per nurse and more weekly overtime (exposure, not an intervention)
@@ -12,7 +12,7 @@ source:
   url: https://doi.org/10.67785/pjpp.12.512
 domains:
 - C1_workforce
-- A3_inpatient_flow
+- C2_quality_safety
 design: other
 evidence_level: OE5
 setting:
@@ -41,3 +41,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Cross-sectional, self-reported missed care and burnout, no CI on the main coefficients: OE5. Association, not cause; the four hospitals differ in specialty and case mix. For C1 staffing (Feb): show patients per nurse and overtime per ward per shift as flow measures (never per named nurse). LMIC yes: Pakistani public hospitals.'
 review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: β .52/.31 and R² .581 checked against stored abstract; hospitals not named on card; domain A3→C2 (missed care is a quality outcome); OE5 cross-sectional self-report.

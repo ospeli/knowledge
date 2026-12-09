@@ -1,6 +1,6 @@
 id: kc-2026-0223
 version: 1
-status: candidate
+status: approved
 title: After ED doctor roster moved to three shifts, seen within 5 min rose 72.2% to 80.4%
 summary: A private hospital emergency department changed its general practitioner roster from two shifts to three. Afterwards the share of patients seen by a doctor within 5 minutes rose from 72.2% to 80.4%, most at night, although daily doctor-hours fell. One doctor still covered 95% of shifts and 20% of shifts had more than 15 patients per doctor, so peaks were still poorly covered.
 intervention: ED general practitioner roster changed from two shifts to three shifts
@@ -47,3 +47,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Single-site before-after with chi-square tests and no CI: OE5. Country is not stated in the abstract (Indonesian-language title and journal), so country and income are unknown. The record has no DOI; the source is the OpenAlex link. The response-time gain came with fewer doctor-hours, which suggests the fit of shifts to demand mattered more than total hours, but the study cannot separate this from seasonal change; performance dropped in the peak month (September, rho = -0.57). For A2 (Jan): show arrivals by hour against doctors on shift, and flag shifts above a set patients-per-doctor level. Measures the flow (time to be seen), not individual doctors. LMIC yes: a roster change needs no technology.'
 review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: Quotes verbatim in stored abstract; 72.2→80.4%, 30.7→25.1 h, 20% of shifts checked; country/income unknown correct (not stated); OE5 single-site before-after, no CI; operational roster change.

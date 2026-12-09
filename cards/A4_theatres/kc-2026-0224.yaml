@@ -1,6 +1,6 @@
 id: kc-2026-0224
 version: 1
-status: candidate
+status: approved
 title: Opened-but-unused theatre items cost £24.80 per arthroplasty case; 65.8% was prostheses
 summary: Over one month at a UK high-volume joint replacement centre (90 lists, 291 operations), staff logged every item opened but not used. Unused items cost £7,231.34 in total, a mean of £24.80 per case; unused prostheses made up 65.8% of the cost and occurred in 5.2% of cases.
 intervention: Prospective logging of items opened but not used on every arthroplasty list
@@ -48,3 +48,8 @@ implementation_needs:
 lmic_applicability: partial
 notes: 'Single-site, one-month descriptive audit with no comparison and no CI: OE5. The mean per case is skewed (sd ±84.0) by a few prosthesis events. The fixes the authors suggest (standard preference cards, staff education, a confirm-before-opening step) were not tested. The annual figure (about £86,776) is the authors'' projection, not measured. For A4 (Jan) and B4 stock: a one-tap "opened, not used" entry per list gives a cost-of-waste KPI. LMIC partial: the log is simple; costs and implant ranges differ.'
 review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: All figures checked against stored abstract (£7,231.34, £24.80, 65.8%, 15 events 5.2%); GB/HIC; OE5 one-month audit; annual projection marked as authors' estimate.

@@ -1,6 +1,6 @@
 id: kc-2026-0234
 version: 1
-status: candidate
+status: approved
 title: 'Paraguay public network: discharges per bed rose from 30.6 to 46.6 as beds fell 7.0%'
 summary: In Paraguay's Ministry of Health hospital network, recorded beds fell 7.0% between 2020 and 2025 while discharges rose 41.9%, so discharges per bed rose from 30.6 to 46.6 a year. Occupancy and length of stay were not available.
 intervention: none (descriptive trend)
@@ -39,3 +39,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Descriptive analysis of aggregate administrative counts, no comparison and no CI: OE5. 2025 values are provisional and facility coverage and classification may have changed. Higher discharges per bed may mean shorter stays or higher occupancy; the source cannot tell which. For A3 and D4: discharges per bed is a simple capacity indicator but should be read with occupancy and length of stay. LMIC yes.'
 review_by: '2031-12-08'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-09'
+  notes: Counts and ratios checked against stored abstract and recomputed (203,377/6,656=30.6; 288,672/6,192=46.6); PY UMIC; OE5 descriptive aggregate counts.
