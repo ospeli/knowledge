@@ -1,0 +1,46 @@
+id: kc-2026-0238
+version: 1
+status: candidate
+title: Structured breathing preparation before abdominal MRI shortened exams, fewer failed
+summary: Before upper-abdominal MRI, patients in one Chinese hospital were coached with a structured breathing-information sheet. Compared with standard instructions, fewer exams failed and the median exam took 46 instead of 50 minutes.
+intervention: Structured pre-MRI breathing coaching using a respiratory information collection and analysis sheet (RICAS)
+comparator: Standard preparation instructions
+source:
+  doi: 10.1186/s12880-026-03118-0
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1186/s12880-026-03118-0
+domains:
+- A7_imaging
+design: rct
+evidence_level: OE3
+setting:
+  country: CN
+  income: UMIC
+  facility: tertiary_hospital_radiology
+  patients: 208
+kpis:
+- name: mri_exam_success_odds_ratio
+  definition: Odds of a completed, successful MRI exam (97.6% vs 90.5%)
+  effect:
+    value: '3.17'
+    unit: odds ratio
+    ci:
+    - '1.02'
+    - '9.86'
+  evidence:
+    quote: 'Compared with the control group, the RICAS-guided study group demonstrated a significantly higher MRI examination success rate (97.6% vs. 90.5%; OR = 3.17, 95% CI: 1.02–9.86; FDR-corrected P = 0.031).'
+- name: mri_total_exam_minutes
+  definition: Median total MRI examination time, coached vs standard
+  effect:
+    value: 46.00 vs 50.00
+    unit: minutes
+  evidence:
+    quote: Median pre-examination training time was shorter in the study group (6.00 [4.00–8.00] min vs. 8.50 [6.00–13.20] min; FDR-corrected P < 0.001), as was median total MRI examination time (46.00 [43.00–49.00] min vs. 50.00 [45.80–55.00] min; FDR-corrected P < 0.001).
+implementation_needs:
+- a printed or on-screen preparation sheet
+- about 6 minutes of staff time per patient before the scan
+- exam start and end times recorded
+lmic_applicability: partial
+notes: 'Single centre; arms unequal (124 vs 84) with unclear randomisation and no trial registration: OE2 downgraded to OE3. Patients had gastric cancer and were mostly older; transfer to other breath-hold abdominal scans is plausible but untested. Image quality also improved. Preparation workflow only, no clinical content. For A5 diagnostics (Jan): failed-exam rate and exam duration are slot-use KPIs; a preparation checklist step before the scan is a candidate playbook.'
+review_by: '2031-12-10'

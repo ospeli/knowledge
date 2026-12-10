@@ -1,0 +1,51 @@
+id: kc-2026-0239
+version: 1
+status: candidate
+title: 'Full paediatric ICU: 43.5% of surgical children needing a bed were refused one'
+summary: Over a year at a South African academic hospital, 43.5% of surgical children who needed intensive or high care were refused a PICU bed because it was full, postponing urgent operations. Meanwhile 120 PICU bed-days went to children who needed only high care, because the high-care unit was not open.
+intervention: none (audit of bed requests against an unopened paediatric high-care unit)
+comparator: none
+source:
+  doi: 10.7196/samj.2026.v116i11.54792
+  tier: B
+  licence: cc-by-nc
+  url: https://doi.org/10.7196/samj.2026.v116i11.54792
+domains:
+- A3_inpatient_flow
+- A4_theatres
+design: other
+evidence_level: OE5
+setting:
+  country: ZA
+  income: UMIC
+  facility: academic_hospital_paediatric_icu
+  patients: 62
+kpis:
+- name: picu_requests_refused_full
+  definition: Share of surgical PICU/high-care requests refused because the unit was full
+  effect:
+    value: 43.5
+    unit: '%'
+  evidence:
+    quote: Twenty-seven patients (43.5%) were denied PICU admission due to full occupancy, leading to widespread postponement of urgent operations.
+- name: picu_bed_days_used_for_high_care_level
+  definition: PICU bed-days used by children who needed only high-care-level beds, over 12 months
+  effect:
+    value: 120
+    unit: bed-days
+  evidence:
+    quote: A total of 120 PICU bed-days were used for patients who required only PHCU-level care, resulting in an avoidable excess cost of ZAR1 348 320 (an average of ZAR38 523 per paediatric surgical PICU-admitted patient).
+- name: picu_admission_delay_hours
+  definition: Median delay for children whose PICU admission was late
+  effect:
+    value: 7
+    unit: hours
+  evidence:
+    quote: Seven patients (20.0%) had delayed admission (median time 7 hours), resulting in rescheduled surgery (57.1%), delayed emergency surgery (28.6%), delayed treatment (14.3%) and one death (1.6%).
+implementation_needs:
+- log of every critical-care bed request with outcome (admitted, delayed, refused) and reason
+- level of care needed recorded at request
+- link to theatre list so postponed cases are visible
+lmic_applicability: 'yes'
+notes: 'Prospective descriptive single-site cohort (62 children), no comparison or CI: OE5. Costs are given in local tariffs and left out. For A8 critical care (Jan) and A4 theatres (Jan): a bed-request log with refusal reasons and "level needed vs level used" shows mismatch and its theatre knock-on; a step-down (high-care) level is the operational lever. No clinical content.'
+review_by: '2031-12-10'

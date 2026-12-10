@@ -1,0 +1,42 @@
+id: kc-2026-0237
+version: 1
+status: candidate
+title: 'Long-stay psychiatric discharge: finding housing took a median 164.5 days'
+summary: In a Japanese forensic psychiatric unit, discharge took a median 96 days after the decision to apply for it, and patients who needed new accommodation waited a median 164.5 days to secure it. Housing and community support were the most common documented reasons for staying.
+intervention: none (milestone tracking of the discharge process)
+comparator: none
+source:
+  doi: 10.1186/s43045-026-00702-6
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1186/s43045-026-00702-6
+domains:
+- A3_inpatient_flow
+design: other
+evidence_level: OE5
+setting:
+  country: JP
+  income: HIC
+  facility: forensic_psychiatric_inpatient_unit
+  patients: 44
+kpis:
+- name: decision_to_discharge_days
+  definition: Median days from the decision to submit the discharge application to discharge
+  effect:
+    value: 96
+    unit: days
+  evidence:
+    quote: The median time from the discharge-application decision to treatment-completion discharge was 96 days.
+- name: time_to_secure_accommodation_days
+  definition: Median days to secure new accommodation, among discharged patients who needed it
+  effect:
+    value: 164.5
+    unit: days
+  evidence:
+    quote: Among 22 discharged patients requiring new accommodation, the median time to secure accommodation was 164.5 days.
+implementation_needs:
+- dated discharge milestones (decision, application, accommodation found, discharge)
+- a coded list of reasons for continued stay (housing, community support, transition trial)
+lmic_applicability: uncertain
+notes: 'Descriptive single-unit cohort (44 patients), no comparison or CI: OE5. Forensic legal steps limit transfer, but the pattern is general: in long-stay mental health care, housing and community support are a large, measurable share of the wait. For A9 mental health and long-stay (Jan): record discharge milestones and reasons for continued stay as non-clinical codes so placement delays are visible. Clinical assessment findings in the paper are left out.'
+review_by: '2031-12-10'
