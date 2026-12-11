@@ -1,6 +1,6 @@
 id: kc-2026-0242
 version: 1
-status: candidate
+status: approved
 title: 'Lab routing simulation: simple predicted-finish rule matched ML on turnaround'
 summary: In a fully synthetic pathology-lab simulation, machine-learning sample routing cut mean turnaround from 49.64 to 37.79 minutes against a priority round-robin rule, but did no better than simply sending each sample to the analyser predicted to finish first (37.39 minutes). Adding live queue data made turnaround predictions much more accurate.
 intervention: Queue-aware sample routing (ML risk-based and predicted-finish rules)
@@ -44,5 +44,10 @@ implementation_needs:
 - sample receipt and result timestamps
 - live count of samples waiting per analyser
 lmic_applicability: uncertain
-notes: 'Entirely synthetic test bed in a little-known journal; no real lab data and no validation: OE5. The authors themselves say it shows no clinical superiority. Useful as a design signal for A5 diagnostics (Jan): show the live queue per analyser and try a simple "earliest finish" rule before any ML, in line with "works with AI off".'
+notes: 'Entirely synthetic test bed in a journal with unclear peer-review standards; no real lab data and no validation: OE5. The authors themselves say it shows no clinical superiority. Useful as a design signal for A5 diagnostics (Jan): show the live queue per analyser and try a simple "earliest finish" rule before any ML, in line with "works with AI off".'
 review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "TAT and MAE figures checked against stored abstract; synthetic-only, OE5 confirmed; journal quality caveat added."

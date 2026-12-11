@@ -1,7 +1,7 @@
 id: kc-2026-0243
 version: 1
-status: candidate
-title: 'Regional simulation: longer opening hours cut treatment capacity overflow'
+status: approved
+title: 'Regional simulation: longer opening hours projected to cut treatment capacity overflow'
 summary: A calibrated simulation of radiotherapy demand to 2050 in one Japanese prefecture found urban centres would overflow. Extending operating hours cut overflow from 6.1% to 2.8% of patients; adding and removing machines cut it further but closing a low-volume rural site pushed more people beyond 60 minutes of travel.
 intervention: Extended operating hours, or adding units in busy centres and closing low-volume sites
 comparator: Unchanged facility allocation
@@ -13,7 +13,7 @@ source:
 domains:
 - C6_strategy_planning
 design: simulation_des
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: JP
   income: HIC
@@ -38,5 +38,10 @@ implementation_needs:
 - capacity per unit and opening hours
 - travel times to each site
 lmic_applicability: uncertain
-notes: 'Model built from public data and recalibrated to facility patient numbers (reproduction error 2.4% to 0.1%): validated simulation, OE4. Projection, not an observed effect. Not tied to a module this month or next; for C6 planning and capital projects (Feb): opening hours are a cheaper capacity lever than new equipment, and closures trade access for efficiency. Ospeli would show this as a scenario, never a decision.'
+notes: 'Model built from public data and recalibrated to facility patient numbers (reproduction error 2.4% to 0.1%): calibrated to past data but not independently validated, no uncertainty ranges: OE5 (reviewer downgrade from OE4, consistent with other simulation cards). Figures are for the highest 2050 demand index (1.38). Projection, not an observed effect. Not tied to a module this month or next; for C6 planning and capital projects (Feb): opening hours are a cheaper capacity lever than new equipment, and closures trade access for efficiency. Ospeli would show this as a scenario, never a decision.'
 review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "Overflow and access percentages checked against stored abstract; OE4 downgraded to OE5 (calibrated, not validated, no uncertainty); demand scenario noted."

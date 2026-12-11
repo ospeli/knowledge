@@ -1,8 +1,8 @@
 id: kc-2026-0239
 version: 1
-status: candidate
+status: approved
 title: 'Full paediatric ICU: 43.5% of surgical children needing a bed were refused one'
-summary: Over a year at a South African academic hospital, 43.5% of surgical children who needed intensive or high care were refused a PICU bed because it was full, postponing urgent operations. Meanwhile 120 PICU bed-days went to children who needed only high care, because the high-care unit was not open.
+summary: Over a year at a South African academic hospital, 43.5% of surgical children who needed intensive or high care were refused a PICU bed because it was full, postponing urgent operations. Meanwhile 120 PICU bed-days went to children who needed only high care, while the equipped high-care unit was not operating.
 intervention: none (audit of bed requests against an unopened paediatric high-care unit)
 comparator: none
 source:
@@ -49,3 +49,8 @@ implementation_needs:
 lmic_applicability: 'yes'
 notes: 'Prospective descriptive single-site cohort (62 children), no comparison or CI: OE5. Costs are given in local tariffs and left out. For A8 critical care (Jan) and A4 theatres (Jan): a bed-request log with refusal reasons and "level needed vs level used" shows mismatch and its theatre knock-on; a step-down (high-care) level is the operational lever. No clinical content.'
 review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "43.5%, 120 bed-days and 7 h checked against stored abstract; ZA UMIC confirmed; 'because' changed to 'while' (association only)."

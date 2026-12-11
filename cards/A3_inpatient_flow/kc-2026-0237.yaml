@@ -1,8 +1,8 @@
 id: kc-2026-0237
 version: 1
-status: candidate
+status: approved
 title: 'Long-stay psychiatric discharge: finding housing took a median 164.5 days'
-summary: In a Japanese forensic psychiatric unit, discharge took a median 96 days after the decision to apply for it, and patients who needed new accommodation waited a median 164.5 days to secure it. Housing and community support were the most common documented reasons for staying.
+summary: In a Japanese forensic psychiatric unit, discharge took a median 96 days after the decision to apply for it, and patients who needed new accommodation waited a median 164.5 days to secure it. The most often documented reasons for not yet reaching the discharge decision included housing, community supports, community transition trials, self-management and offence-focused treatment.
 intervention: none (milestone tracking of the discharge process)
 comparator: none
 source:
@@ -36,7 +36,12 @@ kpis:
     quote: Among 22 discharged patients requiring new accommodation, the median time to secure accommodation was 164.5 days.
 implementation_needs:
 - dated discharge milestones (decision, application, accommodation found, discharge)
-- a coded list of reasons for continued stay (housing, community support, transition trial)
+- a coded list of reasons for continued stay (housing, community support, transition trial, treatment)
 lmic_applicability: uncertain
-notes: 'Descriptive single-unit cohort (44 patients), no comparison or CI: OE5. Forensic legal steps limit transfer, but the pattern is general: in long-stay mental health care, housing and community support are a large, measurable share of the wait. For A9 mental health and long-stay (Jan): record discharge milestones and reasons for continued stay as non-clinical codes so placement delays are visible. Clinical assessment findings in the paper are left out.'
+notes: 'Descriptive single-unit cohort (44 patients), no comparison or CI: OE5. Forensic legal steps limit transfer, and the authors say prospective study is needed to know whether any inpatient days are avoidable; the card shows only that placement steps can be timed. For A9 mental health and long-stay (Jan): record discharge milestones and reasons for continued stay as non-clinical codes so placement delays are visible. Clinical assessment findings in the paper are left out.'
 review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "96 and 164.5 days checked against stored abstract; summary reasons list matched to source (treatment needs included); notes no longer claim housing is a large share of the wait."
