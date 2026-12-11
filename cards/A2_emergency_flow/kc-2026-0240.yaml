@@ -1,0 +1,55 @@
+id: kc-2026-0240
+version: 1
+status: approved
+title: Brazilian emergency society sets crowding and boarding definitions and targets
+summary: The Brazilian emergency medicine association defines crowding as ED occupancy of 1 or more and boarding as the time from the admission decision to the patient leaving the ED. It estimates about 45% of patients in Brazilian EDs are boarding and proposes targets, including boarding under 12 hours, plus hospital-wide fixes.
+intervention: Consensus definitions, minimum metric set with targets, and operational strategies (discharge policy, smoothing elective surgery and discharges, discharge lounges, operational huddles, real-time capacity monitoring, contingency plans)
+comparator: none
+source:
+  doi: 10.54143/lajec.v6i1.451
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.54143/lajec.v6i1.451
+domains:
+- A2_emergency_flow
+- A3_inpatient_flow
+design: guidance
+evidence_level: OE5
+setting:
+  country: BR
+  income: UMIC
+  facility: emergency_departments_national
+kpis:
+- name: ed_crowding_and_boarding_definitions
+  definition: Crowding = occupancy of formal care spaces of 1 or more (improvised spaces not counted); boarding = admission decision to physical exit from the ED
+  effect:
+    value: 1
+    unit: occupancy ratio threshold
+  evidence:
+    quote: O documento padroniza a terminologia, definindo superlotação como taxa de ocupação maior ou igual a 1, calculada sobre os espaços de cuidado formalmente destinados à assistência, sem contabilizar espaços improvisados, e boarding como o intervalo entre a decisão médica de internação e a saída física do paciente do DE.
+- name: share_of_ed_patients_boarding
+  definition: Estimated share of patients present in Brazilian EDs who are boarding
+  effect:
+    value: 45
+    unit: '%'
+  evidence:
+    quote: Discute os determinantes do fenômeno pela Lei de Little e pelo modelo de Asplin, destacando o paradoxo gerencial entre a maior governabilidade do gestor da emergência sobre a Passagem e o predomínio da Saída como mecanismo de superlotação no contexto brasileiro, no qual cerca de 45% dos pacientes presentes nos DE estão em boarding.
+- name: boarding_time_target_hours
+  definition: 'Proposed maximum boarding time (other targets: decision under 6 h; ED stay under 24 h for admitted patients)'
+  effect:
+    value: < 12
+    unit: hours
+  evidence:
+    quote: Propõe um conjunto mínimo de métricas com metas, incluindo tempo de decisão médica menor que 6 horas, tempo de permanência menor que 6,5 horas nos pacientes não internados e menor que 24 horas nos internados, e tempo de boarding menor que 12 horas.
+implementation_needs:
+- timestamps for arrival, admission decision and ED exit
+- count of formal care spaces for the occupancy ratio
+- daily operational huddle with wards
+lmic_applicability: 'yes'
+notes: 'Professional-society consensus statement; the authors say no systematic review was done, and the abstract gives no source for the 45%. Reviewer: graded OE5 (expert consensus), not G, because a specialty society is not an official guidance body and the statements are best-practice consensus. Quotes are in Portuguese as published. For A2 emergency department (Jan): gives ready KPI definitions (occupancy ratio on formal spaces only; boarding from decision to exit) and frames crowding as a hospital exit problem, which fits the A2-A3 link. Targets are examples from one country, not universal standards. Review in 2 years.'
+review_by: '2028-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "Portuguese quotes and thresholds checked against stored abstract; G downgraded to OE5 (society consensus, no systematic review)."

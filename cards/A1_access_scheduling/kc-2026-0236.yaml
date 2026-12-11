@@ -1,0 +1,46 @@
+id: kc-2026-0236
+version: 1
+status: approved
+title: 'No-show review: reminders plus flexible booking look more robust; a fee did not help'
+summary: A review of 14 studies on missed outpatient appointments found reminders are the most studied fix, no single fix works everywhere, and combining reminders with flexible booking appears more robust. A fee of about 34 euros at one Danish clinic did not reduce no-shows.
+intervention: Reminders, financial incentives or penalties, telehealth and predictive overbooking (reviewed)
+comparator: Usual booking practice in each study
+source:
+  doi: 10.1051/shsconf/202624704026
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1051/shsconf/202624704026
+domains:
+- A1_access_scheduling
+- A5_outpatients
+design: other
+evidence_level: OE5
+setting:
+  country: multi
+  income: mixed
+  facility: outpatient_clinics
+kpis:
+- name: no_show_rate_after_fee
+  definition: No-show rate after a missed-appointment fee was introduced (one Danish clinic)
+  effect:
+    direction: no reduction
+  evidence:
+    quote: Financial tools show inconsistent results and may impose a disproportionate burden on low-income patients; in one Danish clinic with a baseline no-show rate of about 5%, a fee of around EUR 34 did not reduce no-shows and was not economically feasible.
+- name: no_show_interventions_overall
+  definition: Which intervention types reduced no-shows across the reviewed studies
+  effect:
+    direction: reminders combined with flexible booking appear more robust; no single fix works everywhere
+  evidence:
+    quote: No single intervention works everywhere; combining reminders with flexible booking appears more robust, while causal design, equity, long-term effects, and privacy remain important limitations.
+implementation_needs:
+- did-not-attend recorded per appointment
+- reminder by SMS or call
+- an easy way to cancel or move a booking
+lmic_applicability: partial
+notes: 'Short conference review of 14 articles; not described as systematic, no pooled numbers: OE5. For A1 (Dec): supports reminders plus easy rebooking as the default no-show playbook, and argues against fees, which may fall hardest on low-income patients. Predictive overbooking is flagged for fairness risk; if Ospeli ever suggests overbooking it should stay a suggestion with an off switch. LMIC partial: SMS reach is good, telehealth less so.'
+review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "Quotes and direction checked against stored abstract; 'most robust' corrected to source wording 'appears more robust'; OE5 fits non-systematic conference review."

@@ -1,0 +1,53 @@
+id: kc-2026-0242
+version: 1
+status: approved
+title: 'Lab routing simulation: simple predicted-finish rule matched ML on turnaround'
+summary: In a fully synthetic pathology-lab simulation, machine-learning sample routing cut mean turnaround from 49.64 to 37.79 minutes against a priority round-robin rule, but did no better than simply sending each sample to the analyser predicted to finish first (37.39 minutes). Adding live queue data made turnaround predictions much more accurate.
+intervention: Queue-aware sample routing (ML risk-based and predicted-finish rules)
+comparator: Priority round-robin routing
+source:
+  doi: 10.64643/ijirt211716
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.64643/ijirt211716
+domains:
+- A6_laboratory
+design: simulation_des
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: synthetic_laboratory_model
+kpis:
+- name: mean_tat_ml_vs_round_robin
+  definition: Mean arrival-to-report time, ML risk routing vs priority round-robin
+  effect:
+    value: 37.79 vs 49.64
+    unit: minutes
+  evidence:
+    quote: In 30 paired nominal replications, PRISM-risk reduced mean TAT versus priority round-robin (37.79 versus 49.64 min), but did not outperform predicted-finish routing (37.39 min).
+- name: mean_tat_ml_vs_predicted_finish
+  definition: Mean arrival-to-report time, ML risk routing vs predicted-finish routing
+  effect:
+    value: 37.79 vs 37.39
+    unit: minutes
+  evidence:
+    quote: In 30 paired nominal replications, PRISM-risk reduced mean TAT versus priority round-robin (37.79 versus 49.64 min), but did not outperform predicted-finish routing (37.39 min).
+- name: tat_prediction_error_with_queue_state
+  definition: Turnaround prediction error (MAE) without vs with live queue-state features
+  effect:
+    value: 24.23 to 6.40
+    unit: minutes
+  evidence:
+    quote: On 3,600 held-out workflow cases, a same-checkpoint ablation found that observed queue-state features reduced post-preanalytical TAT MAE from 24.23 to 6.40 min.
+implementation_needs:
+- sample receipt and result timestamps
+- live count of samples waiting per analyser
+lmic_applicability: uncertain
+notes: 'Entirely synthetic test bed in a journal with unclear peer-review standards; no real lab data and no validation: OE5. The authors themselves say it shows no clinical superiority. Useful as a design signal for A5 diagnostics (Jan): show the live queue per analyser and try a simple "earliest finish" rule before any ML, in line with "works with AI off".'
+review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "TAT and MAE figures checked against stored abstract; synthetic-only, OE5 confirmed; journal quality caveat added."

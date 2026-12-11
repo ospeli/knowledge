@@ -1,0 +1,52 @@
+id: kc-2026-0244
+version: 1
+status: approved
+title: 'Rostering failed on ward inputs, not the solver; 70% of sampled breaches were artefacts'
+summary: A hospital in China tested automatic nurse rostering retrospectively on nine ward files. A solver could meet the rules every week, but real rosters passed the rule check in only 2 of 27 weeks, and on review 21 of 30 sampled flagged breaches (70%) were audit artefacts, not real breaches. Failures came from incomplete ward data, misread shift codes and missing criteria.
+intervention: Automated roster generation (five strategies) and rule audit of observed rosters
+comparator: Observed ward rosters
+source:
+  doi: 10.1186/s12913-026-16342-9
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1186/s12913-026-16342-9
+domains:
+- C1_workforce
+- D3_it_digital
+design: case_study
+evidence_level: OE4
+setting:
+  country: CN
+  income: UMIC
+  facility: tertiary_hospital_wards
+  wards: 9
+kpis:
+- name: observed_rosters_passing_rule_audit
+  definition: Ward-weeks where the observed roster met all five audited rules
+  effect:
+    value: 2 of 27
+    unit: ward-weeks
+  evidence:
+    quote: Observed rosters passed the five-rule audit in 2 of 27 weeks.
+- name: flagged_violations_that_were_artefacts
+  definition: Share of sampled flagged roster violations that were audit artefacts on case review
+  effect:
+    value: 70
+    unit: '%'
+    ci:
+    - 52
+    - 83
+  evidence:
+    quote: Review of 30 sampled observed-roster violations found 21 audit artefacts (70%, Wilson 95% CI 52 to 83%) and 9 true violations.
+implementation_needs:
+- agreed shift codes and their meaning per ward
+- complete ward inputs (requests, leave, skill mix) before generation
+- human review of flagged breaches before acting on them
+lmic_applicability: partial
+notes: 'Single-centre retrospective preliminary validation (SQUIRE 2.0); has a CI on the artefact share but no prospective comparison: OE4. No staff identifiers. Not tied to a module this month or next; for C1 staffing and rosters (Feb): get shift semantics and ward inputs right before any optimiser, and treat automated rule breaches as suggestions for a person to check, which fits "people decide, Ospeli suggests".'
+review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "2 of 27 weeks and 70% (CI 52 to 83%) checked against stored abstract; summary clarified as retrospective and sampled breaches; title shortened."

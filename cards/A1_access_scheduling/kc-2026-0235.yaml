@@ -1,0 +1,49 @@
+id: kc-2026-0235
+version: 1
+status: approved
+title: 'Access redesign: median wait for a first specialist visit fell from 16 to 10 days'
+summary: A neurosurgery department let schedulers book the soonest free slot at the time of the request, added advanced practice provider slots for new patients and flagged anyone waiting 14 days or more. Median lead time fell from 16 to 10 days in the year after, while other surgical departments rose significantly.
+intervention: 'Multicomponent access redesign: extra advanced practice provider new-patient slots, clear assignment criteria so schedulers book the soonest slot on the first call, alerts and schedule changes for lead times of 14 days or more'
+comparator: Same department in the prior 12 months, and other surgical departments over the same period
+source:
+  doi: 10.1007/s10143-026-04622-1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1007/s10143-026-04622-1
+domains:
+- A1_access_scheduling
+- A5_outpatients
+design: controlled_before_after
+evidence_level: OE4
+setting:
+  country: US
+  income: HIC
+  facility: academic_multispecialty_group_outpatients
+kpis:
+- name: new_patient_lead_time_days_1yr
+  definition: Median days from booking a new-patient appointment to the visit, year before vs year after
+  effect:
+    value: 16 to 10
+    unit: days
+  evidence:
+    quote: At one year, it decreased significantly from 16 to 10 days versus the prior 12 months (p = 0.002), whereas other surgical departments showed significant increases over the same period.
+- name: new_patient_lead_time_days_3mo
+  definition: Median lead time three months after the change
+  effect:
+    value: 17 to 10
+    unit: days
+  evidence:
+    quote: Three months post-intervention, median lead time fell from 17 to 10 days.
+implementation_needs:
+- lead time per booking (request date and visit date)
+- booking rules that let reception offer the soonest suitable slot
+- a list of people waiting 14 days or more, reviewed regularly
+- some flexible new-patient capacity
+lmic_applicability: partial
+notes: 'Single department with comparison only against other departments'' trends, no CI: OE3 downgraded to OE4. The share of patients arriving with imaging and records (95% vs 76%) was a surgeon estimate from a survey, so it is left out. For A1 outpatients and clinics (Dec, polyclinic pilot): lead time is a simple KPI from the appointment object, and a "waiting 14+ days" list is an easy guide rule. LMIC partial: depends on having a cadre to take new-patient slots.'
+review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "Lead-time numbers, p-value and comparison with other departments checked against stored abstract; title de-causalised; surgeon-estimate figure correctly excluded."

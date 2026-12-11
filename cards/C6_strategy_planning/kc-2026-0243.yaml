@@ -1,0 +1,47 @@
+id: kc-2026-0243
+version: 1
+status: approved
+title: 'Regional simulation: longer opening hours projected to cut treatment capacity overflow'
+summary: A calibrated simulation of radiotherapy demand to 2050 in one Japanese prefecture found urban centres would overflow. Extending operating hours cut overflow from 6.1% to 2.8% of patients; adding and removing machines cut it further but closing a low-volume rural site pushed more people beyond 60 minutes of travel.
+intervention: Extended operating hours, or adding units in busy centres and closing low-volume sites
+comparator: Unchanged facility allocation
+source:
+  doi: 10.1007/s11604-026-02124-0
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1007/s11604-026-02124-0
+domains:
+- C6_strategy_planning
+design: simulation_des
+evidence_level: OE5
+setting:
+  country: JP
+  income: HIC
+  facility: regional_radiotherapy_network
+kpis:
+- name: capacity_overflow_share_extended_hours
+  definition: Share of patients above 130% of facility capacity in 2050, unchanged vs extended hours
+  effect:
+    value: 6.1 to 2.8
+    unit: '%'
+  evidence:
+    quote: Under the unchanged allocation, capacity overflow and patients with access time > 60 min were 446.8 (6.1%, mainly urban) and 1.6 patients/year (0.02%), respectively. These were 69.8 (1.0%) and 110.5 (1.5%) under the equipment increase/decrease strategy, as one low-volume rural facility met the closure criterion, and 201.1 (2.8%) and 59.6 (0.8%) under the extended operating hours strategy.
+- name: access_over_60min_share_equipment_strategy
+  definition: Share of patients with over 60 minutes access time, unchanged vs equipment increase/decrease
+  effect:
+    value: 0.02 to 1.5
+    unit: '%'
+  evidence:
+    quote: Under the unchanged allocation, capacity overflow and patients with access time > 60 min were 446.8 (6.1%, mainly urban) and 1.6 patients/year (0.02%), respectively. These were 69.8 (1.0%) and 110.5 (1.5%) under the equipment increase/decrease strategy, as one low-volume rural facility met the closure criterion, and 201.1 (2.8%) and 59.6 (0.8%) under the extended operating hours strategy.
+implementation_needs:
+- demand projection by area
+- capacity per unit and opening hours
+- travel times to each site
+lmic_applicability: uncertain
+notes: 'Model built from public data and recalibrated to facility patient numbers (reproduction error 2.4% to 0.1%): calibrated to past data but not independently validated, no uncertainty ranges: OE5 (reviewer downgrade from OE4, consistent with other simulation cards). Figures are for the highest 2050 demand index (1.38). Projection, not an observed effect. Not tied to a module this month or next; for C6 planning and capital projects (Feb): opening hours are a cheaper capacity lever than new equipment, and closures trade access for efficiency. Ospeli would show this as a scenario, never a decision.'
+review_by: '2031-12-10'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-11'
+  notes: "Overflow and access percentages checked against stored abstract; OE4 downgraded to OE5 (calibrated, not validated, no uncertainty); demand scenario noted."
