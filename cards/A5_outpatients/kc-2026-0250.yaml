@@ -1,0 +1,53 @@
+id: kc-2026-0250
+version: 1
+status: candidate
+title: Specialist outpatient waits doubled after COVID; growth sat in the long tail
+summary: In a regional Australian health service, 163,237 specialist outpatient referrals from 2017 to 2023 were analysed. Mean wait to the first in-person appointment rose from 72.9 days to 155.1 days and the 95th percentile from 301 to 789 days, while the median changed less, so the deterioration was concentrated in the longest waits.
+intervention: none (COVID-19 onset as interruption)
+comparator: Pre-COVID trend 2017-2020
+source:
+  doi: 10.21203/rs.3.rs-11450380/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-11450380/v1
+domains:
+- A5_outpatients
+- A1_access_scheduling
+design: its_uncontrolled
+evidence_level: OE5
+setting:
+  country: AU
+  income: HIC
+  facility: regional_health_service_outpatients
+kpis:
+- name: mean_wait_days
+  definition: Mean calendar days from referral to first attended in-person specialist appointment, 2023
+  effect:
+    value: 155.1
+    unit: days (from 72.9 in 2017)
+  evidence:
+    quote: Mean waiting time for in-person consultations increased from 72.9 days in 2017 to 155.1 days in 2023, while the 95th percentile increased from 301 to 789 days.
+- name: p95_wait_days
+  definition: 95th percentile of days from referral to first attended appointment, 2023
+  effect:
+    value: 789
+    unit: days (from 301 in 2017)
+  evidence:
+    quote: Mean waiting time for in-person consultations increased from 72.9 days in 2017 to 155.1 days in 2023, while the 95th percentile increased from 301 to 789 days.
+- name: trend_change_mean_wait
+  definition: Additional monthly increase in mean wait after COVID-19 onset (seasonally adjusted ITS)
+  effect:
+    value: 1.3
+    unit: days per month
+    ci:
+    - 0.8
+    - 1.9
+  evidence:
+    quote: However, the subsequent trend increased by an additional 1.3 days per month (95% CI 0.8 to 1.9; p<0.001).
+implementation_needs:
+- referral date and first attended appointment date per episode
+- reporting of mean
+- median and 95th percentile by specialty
+lmic_applicability: partial
+notes: 'Preprint, uncontrolled ITS (OE3) downgraded to OE5 for preprint status. Measured relationship, not an intervention. The practical lesson: a median-only wait report hides the long tail. For A1 Outpatients and clinics (Dec): show median AND 95th percentile wait by specialty. LMIC partial: needs referral dates recorded.'
+review_by: '2031-12-13'

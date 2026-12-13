@@ -1,0 +1,44 @@
+id: kc-2026-0251
+version: 1
+status: candidate
+title: 'Outpatient exit interviews: 93.9% said care met the service charter; bias likely'
+summary: Exit interviews with 394 outpatients at two public hospitals in Dar es Salaam found 93.9% said their care matched the national Client Service Charter. Clinicians named staff shortages, too little consultation space, little privacy and supply gaps as what stops full delivery, and the authors warn exit interviews overstate satisfaction.
+intervention: none (assessment against a national client service charter)
+comparator: none
+source:
+  doi: 10.1186/s12982-026-03417-5
+  tier: B
+  licence: cc-by-nc-nd
+  url: https://doi.org/10.1186/s12982-026-03417-5
+domains:
+- E4_patient_experience
+- A5_outpatients
+design: mixed_methods
+evidence_level: OE5
+setting:
+  country: TZ
+  income: LMIC
+  facility: public_hospital_outpatients
+  sites: 2
+kpis:
+- name: charter_alignment_reported
+  definition: Share of outpatients at exit reporting care aligned with charter principles
+  effect:
+    value: 93.9
+    unit: percent
+  evidence:
+    quote: Overall, 93.9% of patients reported receiving healthcare services aligned with CSC principles.
+- name: ipc_practice_reported
+  definition: Share of outpatients reporting that clinicians practised infection prevention during their care
+  effect:
+    value: 90.1
+    unit: percent
+  evidence:
+    quote: Adherence to the PCC was reported by 93.2% of patients, while 90.1% reported that clinicians practiced IPC during their care.
+implementation_needs:
+- short exit survey
+- a way to collect it away from the treating staff
+- staff interviews alongside
+lmic_applicability: true
+notes: 'Cross-sectional mixed methods at two sites, no comparison: OE5. Main use is a caution: exit interviews give very high scores (courtesy bias), so a feedback screen should not read 90%+ as "no problem". For E4 Patient experience (Dec clinic pilot): pair survey scores with an operational constraint list (space, privacy, supplies) and consider anonymous phone collection after the visit.'
+review_by: '2031-12-13'

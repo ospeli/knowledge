@@ -1,0 +1,51 @@
+id: kc-2026-0254
+version: 1
+status: candidate
+title: 'Newborn screening blood spots: rejection 3.6% but 0.44-25.2% across districts'
+summary: In East Java, Indonesia, 770,854 newborn dried blood spot screens over 2024-2025 were reviewed. The overall rejection rate stayed about the same (4.07% to 3.61%), but districts ranged from 0.44% to 25.20%, and the main reason shifted from too-small samples to haemolysis.
+intervention: Scale-up of a provincial newborn screening programme with training
+comparator: Previous year (2024)
+source:
+  doi: 10.29333/ejgm/19567
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.29333/ejgm/19567
+domains:
+- A6_laboratory
+- E3_public_health_ops
+design: before_after
+evidence_level: OE5
+setting:
+  country: ID
+  income: UMIC
+  facility: provincial_screening_programme
+  sites: 38
+kpis:
+- name: sample_rejection_rate
+  definition: Share of dried blood spot samples rejected, 2025
+  effect:
+    value: 3.61
+    unit: percent (from 4.07 in 2024, not significant)
+  evidence:
+    quote: Median rejected samples per district decreased significantly from 373.0 to 359.5 (p = 0.004), but rejection rates did not change significantly (4.07% to 3.61%; p = 0.243).
+- name: small_sample_rejections
+  definition: Share of rejected samples rejected for being too small, 2025
+  effect:
+    value: 7.9
+    unit: percent of rejections (from 16.8)
+  evidence:
+    quote: The rejection type of “small sample” decreased from 16.8% to 7.9%, while samples with “hemolysis” increased from 20.0% to 29.2%.
+- name: haemolysis_rejections
+  definition: Share of rejected samples rejected for haemolysis, 2025
+  effect:
+    value: 29.2
+    unit: percent of rejections (from 20.0)
+  evidence:
+    quote: The rejection type of “small sample” decreased from 16.8% to 7.9%, while samples with “hemolysis” increased from 20.0% to 29.2%.
+implementation_needs:
+- rejection reason codes
+- rejection rate by sending site
+- monthly feedback to the worst sites
+lmic_applicability: true
+notes: 'Two-year descriptive comparison, no CI: OE5. The big district spread is the actionable finding: a single overall rate hides where to act. For A5 Diagnostics (Jan): rejection rate by sending site and by reason, so training can be targeted.'
+review_by: '2031-12-13'

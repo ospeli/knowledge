@@ -1,0 +1,49 @@
+id: kc-2026-0249
+version: 1
+status: candidate
+title: Children near clinics with medicine stock-outs had 56% lower odds of right treatment
+summary: Using Ethiopia's 2024/2025 national health survey linked to facility audits, 41.3% of primary facilities had a stock-out of essential children's medicines in the past month. Children served by those facilities had lower odds of being taken for care (aOR 0.58) and of getting the recommended treatment (aOR 0.44).
+intervention: none (exposure is facility stock-out of essential paediatric medicines)
+comparator: Facilities without a stock-out in the preceding month
+source:
+  doi: 10.21203/rs.3.rs-10996829/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-10996829/v1
+domains:
+- B4_supply_chain
+- E2_primary_community
+design: other
+evidence_level: OE5
+setting:
+  country: ET
+  income: LIC
+  facility: primary_health_facilities
+kpis:
+- name: facilities_with_stockout
+  definition: Share of local primary facilities with an essential paediatric medicine stock-out in the preceding month
+  effect:
+    value: 41.3
+    unit: percent
+  evidence:
+    quote: Overall, 41.3% of local primary health facilities experienced essential pediatric medicine stock outs in the preceding month.
+- name: odds_care_seeking
+  definition: Adjusted odds of formal care seeking for children served by facilities with stock-outs
+  effect:
+    value: 0.58
+    unit: adjusted odds ratio
+  evidence:
+    quote: Children served by facilities with stock outs had 42% lower odds of formal care seeking (adjusted odds ratio = 0.58) and 56% lower odds of receiving appropriate clinical treatment (adjusted odds ratio = 0.44).
+- name: odds_appropriate_treatment
+  definition: Adjusted odds of receiving recommended treatment for children served by facilities with stock-outs
+  effect:
+    value: 0.44
+    unit: adjusted odds ratio
+  evidence:
+    quote: Children served by facilities with stock outs had 42% lower odds of formal care seeking (adjusted odds ratio = 0.58) and 56% lower odds of receiving appropriate clinical treatment (adjusted odds ratio = 0.44).
+implementation_needs:
+- a stock-out flag per essential item per month
+- link from stock data to service use
+lmic_applicability: true
+notes: 'Preprint, cross-sectional multilevel analysis, no CIs in the abstract: OE5. Association, not proof that fixing stock-outs raises use. Strong LIC evidence that a stock-out is not just a stores problem: it suppresses demand. For the shared stock object (B4 and A6, Jan) and E2 later: a monthly "stock-out in the last month" count for essential items is a worthwhile headline indicator.'
+review_by: '2031-12-13'

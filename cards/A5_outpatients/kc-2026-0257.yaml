@@ -1,0 +1,43 @@
+id: kc-2026-0257
+version: 1
+status: candidate
+title: Public outpatient visit cost LKR 397 in Sri Lanka; staff 60% of cost
+summary: A step-down costing of the outpatient department at a Sri Lankan tertiary hospital for October 2024 (31,406 visits) gave a provider cost of LKR 396.93 per visit. Salaries were 59.62% of cost, medicines 23.01% and investigations 4.69%.
+intervention: none (step-down unit costing)
+comparator: none
+source:
+  doi: 10.21203/rs.3.rs-10792286/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-10792286/v1
+domains:
+- A5_outpatients
+- D1_finance_costing
+design: case_study
+evidence_level: OE5
+setting:
+  country: LK
+  income: LMIC
+  facility: tertiary_hospital_outpatients
+kpis:
+- name: unit_cost_per_visit
+  definition: Provider-side cost per outpatient visit, October 2024
+  effect:
+    value: 396.93
+    unit: LKR per visit
+  evidence:
+    quote: The total monthly provider cost was LKR 12,466,029.32, producing a unit cost of LKR 396.93 per patient visit.
+- name: salary_share_of_cost
+  definition: Share of outpatient department cost from salaries
+  effect:
+    value: 59.62
+    unit: percent
+  evidence:
+    quote: Salaries represented the largest expenditure category at 59.62% of total cost, followed by drugs at 23.01%, investigations at 4.69%, and other recurrent and capital inputs at 12.68%.
+implementation_needs:
+- monthly visit counts
+- cost centre data
+- floor area and service volume for apportioning overheads
+lmic_applicability: true
+notes: 'Preprint, one hospital, one month, building costs excluded: OE5. The method (step-down costing with visit counts) is what transfers; the figure is local. For A1 Outpatients and clinics (Dec) and D1 later: visits per month from the clinic log are the denominator a cost-per-visit report needs.'
+review_by: '2031-12-13'

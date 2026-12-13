@@ -1,0 +1,43 @@
+id: kc-2026-0252
+version: 1
+status: candidate
+title: NHS physiotherapy clinic in a leisure centre kept 72% attendance in a deprived area
+summary: An NHS musculoskeletal physiotherapy pilot ran in a community leisure centre in a deprived area of England. Of 64 patients, mostly from deprived areas and over half from ethnic minority backgrounds, attendance was 72.2%, satisfaction was high and 17.2% were referred on to community exercise programmes.
+intervention: Outpatient physiotherapy delivered in a community leisure centre
+comparator: none
+source:
+  doi: 10.1002/msc.70272
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1002/msc.70272
+domains:
+- A5_outpatients
+- E4_patient_experience
+design: before_after
+evidence_level: OE5
+setting:
+  country: GB
+  income: HIC
+  facility: community_leisure_centre_clinic
+kpis:
+- name: attendance_rate
+  definition: Share of booked appointments attended, Aug 2025 to Jan 2026
+  effect:
+    value: 72.2
+    unit: percent
+  evidence:
+    quote: Patient satisfaction was high, attendance was 72.2%, and 17.2% of patients were referred to community exercise programmes.
+- name: onward_community_referral
+  definition: Share of patients referred to community exercise programmes
+  effect:
+    value: 17.2
+    unit: percent
+  evidence:
+    quote: Patient satisfaction was high, attendance was 72.2%, and 17.2% of patients were referred to community exercise programmes.
+implementation_needs:
+- a community venue with a private treatment space
+- booking that works across sites
+- attendance recorded per appointment
+lmic_applicability: partial
+notes: 'Single-site service evaluation, 64 patients, no comparison: OE5. Clinical outcome changes are not carded (clinical). Operational point: a clinic moved into a familiar community venue can be run and measured like any other clinic room. LMIC partial: depends on community venues. For A1 Outpatients and clinics (Dec): a "room" can be off-site; attendance by site is the KPI to compare.'
+review_by: '2031-12-13'

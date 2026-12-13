@@ -1,0 +1,43 @@
+id: kc-2026-0255
+version: 1
+status: candidate
+title: Pharmacy-run service started 40 home IV antibiotic courses without admission
+summary: A pharmacy-coordinated outpatient parenteral antibiotic service in the US started 40 courses directly from outpatients, avoiding a hospital admission to start them, in a median of 3 calendar days. Complications (30-day admissions, serious adverse events or line problems) occurred in 24.3%, similar to clinic-based programmes.
+intervention: Pharmacy-coordinated ambulatory starts for outpatient parenteral antibiotic therapy
+comparator: none (compared informally with published clinic-based programmes)
+source:
+  doi: 10.1017/ash.2026.10890
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.1017/ash.2026.10890
+domains:
+- A8_pharmacy
+- A3_inpatient_flow
+design: case_study
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: hospital_pharmacy_opat_service
+kpis:
+- name: days_to_start
+  definition: Median calendar days from referral to first outpatient dose
+  effect:
+    value: 3
+    unit: days (IQR 2-6)
+  evidence:
+    quote: A pharmacy driven outpatient parenteral antibiotic therapy (OPAT) service started forty OPAT courses an outpatient basis in a median of 3 (interquartile range 2–6) calendar days.
+- name: complication_rate
+  definition: Share of courses with a 30-day admission, serious adverse event or line complication
+  effect:
+    value: 24.3
+    unit: percent
+  evidence:
+    quote: OPAT-related complications (30 day admissions, serious adverse events, or peripherally inserted central catheter (PICC) line-related complications) occurred in 24.3% of courses, similar to previous data from ID clinic based OPAT programs.
+implementation_needs:
+- pharmacist coordination role
+- home infusion or day-unit capacity
+- a tracked referral-to-start time
+lmic_applicability: uncertain
+notes: 'Short report, 40 courses, single service, no comparison group: OE5. Operational pattern only (who coordinates and how fast); no prescribing content. LMIC uncertain: depends on home infusion services. For A6 Pharmacy operations (Jan): referral-to-start time is a useful pharmacy service KPI.'
+review_by: '2031-12-13'

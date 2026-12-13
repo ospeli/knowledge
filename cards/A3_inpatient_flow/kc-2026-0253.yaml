@@ -1,0 +1,55 @@
+id: kc-2026-0253
+version: 1
+status: candidate
+title: 'After ICU discharge: 9.4% return in 72h, using 329 ICU bed-hours per 100 exits'
+summary: Using 1,782 ICU discharges for COPD exacerbation in the MIMIC-IV database, 9.37% returned to ICU within 72 hours, but only 5.89% were in ICU at hour 72. Returns used 329.27 ICU bed-hours per 100 discharges, so the authors suggest reporting return rate, current ICU occupancy and bed-hours together.
+intervention: none (measurement framework for early post-ICU flow)
+comparator: none
+source:
+  doi: 10.21203/rs.3.rs-11657742/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-11657742/v1
+domains:
+- A3_inpatient_flow
+- D4_performance
+design: other
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: academic_medical_centre_icu
+kpis:
+- name: icu_return_72h
+  definition: Share of ICU exits with a first ICU return within 72 hours
+  effect:
+    value: 9.37
+    unit: percent
+    ci:
+    - 8.05
+    - 10.71
+  evidence:
+    quote: Results Within 72 hours, 167 of 1,782 index exits had a first ICU return (9.37%; 95% CI 8.05–10.71%), while 30 (1.68%) were followed by death before return and 574 (32.21%) by hospital discharge alive before return.
+- name: in_icu_at_72h
+  definition: Share of ICU exits where the patient is in ICU at hour 72 after a return
+  effect:
+    value: 5.89
+    unit: percent
+  evidence:
+    quote: At hour 72, only 105 exits (5.89%) were associated with a patient currently in ICU after return; among the 167 who had returned, 45 were hospitalized outside ICU, 11 had been discharged alive and six had died.
+- name: icu_bed_hours_after_return
+  definition: Subsequent ICU bed-hours per 100 index ICU exits within 72 hours
+  effect:
+    value: 329.27
+    unit: bed-hours per 100 exits
+    ci:
+    - 275.71
+    - 388.25
+  evidence:
+    quote: These trajectories accumulated 5,867.61 subsequent ICU bed-hours, equivalent to 329.27 hours per 100 index exits (95% CI 275.71–388.25).
+implementation_needs:
+- ICU admit and discharge timestamps
+- linkage of returns to the index stay
+lmic_applicability: partial
+notes: 'Preprint, retrospective analysis of one coded US database, single diagnosis group: OE5. The value is the measurement idea, not the rates. For A8 Critical care (Jan): show 72-hour returns alongside the bed-hours they consume, not the readmission rate alone. LMIC partial: needs timestamps, which a bed board already records.'
+review_by: '2031-12-13'
