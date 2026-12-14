@@ -1,6 +1,6 @@
 id: kc-2026-0256
 version: 1
-status: candidate
+status: approved
 title: Only half of ED patients in a Lebanese hospital were told their expected wait
 summary: In a cross-sectional survey of 288 non-critical emergency patients at a Lebanese hospital, 50.7% said they were told how long they would wait. Those informed reported better views of the wait before adjustment and were much more aware of their right to refuse care over an unacceptable wait.
 intervention: none (exposure is being told the expected waiting time)
@@ -40,6 +40,11 @@ kpis:
 implementation_needs:
 - a way to show or tell each waiting patient an expected wait
 - recorded whether they were told
-lmic_applicability: true
+lmic_applicability: 'yes'
 notes: 'Preprint, single-site cross-sectional survey; the stored abstract is cut off after the main odds ratio: OE5. The favourable-perception finding was unadjusted only. For E4 Patient experience (Dec) and A2 Emergency department (Jan): "were you told how long you would wait?" is a cheap survey item and a waiting-room display is the obvious action.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quotes verbatim (abstract truncated after aOR); 50.7% and aOR 4.804 CI 2.807-8.221 match; unadjusted-only perception finding correctly flagged; LB LMIC (WB 2022); hospital not named.'

@@ -1,6 +1,6 @@
 id: kc-2026-0253
 version: 1
-status: candidate
+status: approved
 title: 'After ICU discharge: 9.4% return in 72h, using 329 ICU bed-hours per 100 exits'
 summary: Using 1,782 ICU discharges for COPD exacerbation in the MIMIC-IV database, 9.37% returned to ICU within 72 hours, but only 5.89% were in ICU at hour 72. Returns used 329.27 ICU bed-hours per 100 discharges, so the authors suggest reporting return rate, current ICU occupancy and bed-hours together.
 intervention: none (measurement framework for early post-ICU flow)
@@ -16,7 +16,7 @@ domains:
 design: other
 evidence_level: OE5
 setting:
-  country: US
+  country: US        # MIMIC-IV is a single Boston centre (dataset documentation); not stated in the abstract
   income: HIC
   facility: academic_medical_centre_icu
 kpis:
@@ -53,3 +53,8 @@ implementation_needs:
 lmic_applicability: partial
 notes: 'Preprint, retrospective analysis of one coded US database, single diagnosis group: OE5. The value is the measurement idea, not the rates. For A8 Critical care (Jan): show 72-hour returns alongside the bed-hours they consume, not the readmission rate alone. LMIC partial: needs timestamps, which a bed board already records.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'All three quotes verbatim in stored abstract; 9.37% CI 8.05-10.71, 5.89%, 329.27/100 exits CI 275.71-388.25 match; preprint OE5; descriptive measurement, not clinical; US from MIMIC-IV provenance.'

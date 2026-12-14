@@ -1,7 +1,7 @@
 id: kc-2026-0248
 version: 1
-status: candidate
-title: Shared web list of near-expiry high-cost medicines avoided €5 million of waste
+status: approved
+title: Shared web list of near-expiry high-cost medicines avoided €5 million spending
 summary: In the Andalusian public health system, hospitals posted high-cost medicines nearing expiry on a shared web tool (Farmastock) so that other hospitals could take them. Over six years 1,462 transfers avoided about €5.06 million of spending; use spread to 27 hospitals and users rated it highly.
 intervention: Inter-hospital web tool listing near-expiry high-cost medicines for transfer
 comparator: none
@@ -14,7 +14,7 @@ domains:
 - A8_pharmacy
 - B4_supply_chain
 design: case_study
-evidence_level: OE4
+evidence_level: OE5
 setting:
   country: ES
   income: HIC
@@ -33,5 +33,10 @@ implementation_needs:
 - agreed transfer and cold-chain rules
 - a pharmacist at each site to accept or offer
 lmic_applicability: partial
-notes: 'Descriptive case study across 27 hospitals over six years with no comparison: OE4. The checker cannot match comma-formatted numbers, so transfers (1,462), cost avoided (€5,055,822.98) and mean value per transfer (€3,458.16) are not KPI rows; the summary rounds cost avoided to about €5.06 million, check against the source. LMIC partial: works where several sites share one owner and transport. For the shared stock object (B4 and A6, Jan) and two-sites-under-one-owner pilots: an "offer near-expiry stock to the other site" action fits directly.'
+notes: 'Descriptive case study across 27 hospitals over six years with no comparison and no CI: OE4 downgraded to OE5. The checker cannot match comma-formatted numbers, so transfers (1,462), cost avoided (€5,055,822.98) and mean value per transfer (€3,458.16) are not KPI rows; the summary rounds €5,055,822.98 to about €5.06 million (reviewer checked). LMIC partial: works where several sites share one owner and transport. For the shared stock object (B4 and A6, Jan) and two-sites-under-one-owner pilots: an "offer near-expiry stock to the other site" action fits directly.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quote verbatim; 27 hospitals matches; €5,055,822.98 ≈ €5.06m and 1,462 transfers checked; waste->spending (source wording); OE4->OE5 (descriptive, no comparison or CI).'

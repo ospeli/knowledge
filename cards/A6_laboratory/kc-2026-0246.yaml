@@ -1,6 +1,6 @@
 id: kc-2026-0246
 version: 1
-status: candidate
+status: approved
 title: 'CSF lab turnaround audit: training sped microbiology but not chemistry results'
 summary: A South African academic laboratory audited intra-laboratory turnaround for cerebrospinal fluid samples (1142 episodes), then educated clinicians and trained support staff to prioritise these samples. At baseline median turnaround was 150 minutes for glucose and few tests met a 2-hour target; submitting one shared tube instead of several slowed results. After the intervention microbiology times improved but chemistry times got worse, and single-tube submissions fell.
 intervention: Clinician education on rapid analysis, support-staff training to prioritise the sample type, re-audit after 3 months
@@ -31,6 +31,11 @@ implementation_needs:
 - a stated target (here 2 hours)
 - a flag for shared or single-tube samples
 - re-audit after any change
-lmic_applicability: true
-notes: 'Single site, before-after, no CI: OE5. The stored abstract is cut off mid-sentence, so only the baseline glucose figure is quoted; the full abstract (read on PubMed) reports that 32% of chemistry and under 15% of microbiology tests met the 2-hour target, that a single shared tube lengthened protein turnaround, and that after the intervention chemistry turnaround rose while microbiology fell. A reviewer should check the post figures against the source before any are added. Useful because it is a mixed result: training alone did not fix every step. For A5 Diagnostics (Jan): turnaround by sample type against a target, plus a "shared tube" reason code.'
+lmic_applicability: 'yes'
+notes: 'Single site, before-after, no CI: OE5. The stored abstract is cut off mid-sentence, so only the baseline glucose figure is quoted; the full abstract (read on PubMed) reports that 32% of chemistry and under 15% of microbiology tests met the 2-hour target, that a single shared tube lengthened protein turnaround, and that after the intervention chemistry turnaround rose while microbiology fell. Reviewer checked the full abstract on PubMed (PMID 43156937): summary statements confirmed (post-intervention glucose 209 and protein 212 min, cell count 233 and Gram stain 252 min; single tubes 5.6% to 3.0%); not carded as KPIs because the stored abstract is truncated. Useful because it is a mixed result: training alone did not fix every step. For A5 Diagnostics (Jan): turnaround by sample type against a target, plus a "shared tube" reason code.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Baseline 150 min quote verbatim; summary claims beyond the truncated stored abstract verified against full abstract on PubMed; operational lab TAT, not clinical; OE5.'

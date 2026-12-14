@@ -1,9 +1,9 @@
 id: kc-2026-0254
 version: 1
-status: candidate
+status: approved
 title: 'Newborn screening blood spots: rejection 3.6% but 0.44-25.2% across districts'
 summary: In East Java, Indonesia, 770,854 newborn dried blood spot screens over 2024-2025 were reviewed. The overall rejection rate stayed about the same (4.07% to 3.61%), but districts ranged from 0.44% to 25.20%, and the main reason shifted from too-small samples to haemolysis.
-intervention: Scale-up of a provincial newborn screening programme with training
+intervention: Second year of a provincial newborn screening programme (7% more screens)
 comparator: Previous year (2024)
 source:
   doi: 10.29333/ejgm/19567
@@ -19,7 +19,7 @@ setting:
   country: ID
   income: UMIC
   facility: provincial_screening_programme
-  sites: 38
+  sites: 38           # districts
 kpis:
 - name: sample_rejection_rate
   definition: Share of dried blood spot samples rejected, 2025
@@ -46,6 +46,11 @@ implementation_needs:
 - rejection reason codes
 - rejection rate by sending site
 - monthly feedback to the worst sites
-lmic_applicability: true
+lmic_applicability: 'yes'
 notes: 'Two-year descriptive comparison, no CI: OE5. The big district spread is the actionable finding: a single overall rate hides where to act. For A5 Diagnostics (Jan): rejection rate by sending site and by reason, so training can be targeted.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quotes verbatim; 4.07->3.61% (n.s.), 16.8->7.9%, 20.0->29.2% match; range 0.44-25.20% matches; intervention wording narrowed to what the abstract states; ID UMIC (current WB); OE5.'

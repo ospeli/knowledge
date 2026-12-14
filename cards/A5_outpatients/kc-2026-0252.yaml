@@ -1,8 +1,8 @@
 id: kc-2026-0252
 version: 1
-status: candidate
-title: NHS physiotherapy clinic in a leisure centre kept 72% attendance in a deprived area
-summary: An NHS musculoskeletal physiotherapy pilot ran in a community leisure centre in a deprived area of England. Of 64 patients, mostly from deprived areas and over half from ethnic minority backgrounds, attendance was 72.2%, satisfaction was high and 17.2% were referred on to community exercise programmes.
+status: approved
+title: NHS physiotherapy clinic in a leisure centre had 72% attendance in a deprived area
+summary: An NHS musculoskeletal physiotherapy pilot ran in a community leisure centre in a socioeconomically deprived area of the UK. Of 64 patients, mostly from deprived areas and over half from ethnic minority backgrounds, attendance was 72.2%, satisfaction was high and 17.2% were referred on to community exercise programmes.
 intervention: Outpatient physiotherapy delivered in a community leisure centre
 comparator: none
 source:
@@ -13,7 +13,7 @@ source:
 domains:
 - A5_outpatients
 - E4_patient_experience
-design: before_after
+design: case_study
 evidence_level: OE5
 setting:
   country: GB
@@ -21,7 +21,7 @@ setting:
   facility: community_leisure_centre_clinic
 kpis:
 - name: attendance_rate
-  definition: Share of booked appointments attended, Aug 2025 to Jan 2026
+  definition: Attendance rate as reported, Aug 2025 to Jan 2026 (denominator not defined in the abstract)
   effect:
     value: 72.2
     unit: percent
@@ -41,3 +41,8 @@ implementation_needs:
 lmic_applicability: partial
 notes: 'Single-site service evaluation, 64 patients, no comparison: OE5. Clinical outcome changes are not carded (clinical). Operational point: a clinic moved into a familiar community venue can be run and measured like any other clinic room. LMIC partial: depends on community venues. For A1 Outpatients and clinics (Dec): a "room" can be off-site; attendance by site is the KPI to compare.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quotes verbatim; 72.2% and 17.2% match; clinical outcomes correctly excluded; design before_after->case_study (descriptive service data); attendance definition no longer assumes a denominator; England->UK (not stated).'

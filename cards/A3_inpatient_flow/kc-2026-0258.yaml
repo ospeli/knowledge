@@ -1,7 +1,7 @@
 id: kc-2026-0258
 version: 1
-status: candidate
-title: 'Delayed-discharge unit: waiting for legal protection added 67 days to stay'
+status: approved
+title: 'Delayed-discharge unit: legal-protection delay linked to 67 more days in hospital'
 summary: A French university hospital opened a 30-bed unit with more social support and less medical presence for patients medically ready to leave but stuck. In its first 151 patients mean stay was 153 days; longer stays were linked to social isolation (+90 days), a change in discharge plan (+77 days) and a delay in obtaining legal protection (+67 days).
 intervention: Dedicated social and medical pathways unit for delayed-discharge patients
 comparator: none (associations within the unit's patients)
@@ -12,14 +12,13 @@ source:
   url: https://doi.org/10.1186/s12913-026-16053-1
 domains:
 - A3_inpatient_flow
-- C5_records_ig
 design: case_study
 evidence_level: OE5
 setting:
   country: FR
   income: HIC
-  facility: university_hospital
-  beds: 30
+  facility: university_hospital_delayed_discharge_unit
+  beds: 30            # beds in the unit, not the hospital
 kpis:
 - name: mean_length_of_stay
   definition: Mean total hospital length of stay, first 151 unit patients (2021-2022)
@@ -43,10 +42,13 @@ kpis:
   evidence:
     quote: In multivariable analysis, longer total hospital LOS was associated with social isolation (adjusted difference 90 days, SE 27), neurological comorbidity (56 days, SE 21), a change in discharge plan (77 days, SE 33), and a delay in obtaining legal protection (67 days, SE 32).
 implementation_needs:
-- delay reason codes for medically ready patients (legal
-- housing
-- placement)
+- delay reason codes for medically ready patients (legal, housing, placement)
 - discharge plan changes logged
 lmic_applicability: partial
-notes: 'Single unit, retrospective, associations only, does not test the unit itself: OE5. Second domain is a stand-in; nearest fit for legal and administrative delays is C5 (records), a reviewer may prefer A3 only. For A9 Mental health and long-stay (Jan): delay reasons such as "awaiting legal protection" and "discharge plan changed" deserve their own codes; also useful to A3. LMIC partial: legal guardianship routes differ.'
+notes: 'Single unit, retrospective, associations only, does not test the unit itself: OE5. Reviewer: C5 domain removed (legal protection is not a records issue); A3 only. Associations are not causal, as the authors state. For A9 Mental health and long-stay (Jan): delay reasons such as "awaiting legal protection" and "discharge plan changed" deserve their own codes; also useful to A3. LMIC partial: legal guardianship routes differ.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quotes verbatim; 153 days, 67 (SE 32) and 77 (SE 33) match; title de-causalised (authors: associations only); C5 domain removed; split implementation item rejoined; beds=unit size noted.'

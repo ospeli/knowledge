@@ -1,7 +1,7 @@
 id: kc-2026-0247
 version: 1
-status: candidate
-title: PDCA cycle in a psychiatric hospital pharmacy cut drug costs and stock-outs
+status: approved
+title: 'PDCA cycle in a psychiatric hospital pharmacy: costs and stock-outs fell'
 summary: A Chinese tertiary psychiatric hospital ran a Plan-Do-Check-Act management cycle for seven centrally procured medicines for a year and compared it with the year before. Stock-out events fell, timely replenishment reached 94.7-99.1%, inventory turned over 10.2-12.3 times a year, costs fell by 23.4-33.7%, and family satisfaction rose from 79.8% to 91.1%.
 intervention: PDCA-based management of centrally procured medicines (monitoring use, supply, replenishment and cost)
 comparator: Baseline year before PDCA (2023)
@@ -53,5 +53,10 @@ implementation_needs:
 - monthly review cycle with named owner
 - cost per item tracked
 lmic_applicability: partial
-notes: 'Single site, one year before and after, no control and no CI on most indicators; national procurement policy changed in the same period: OE5. The indicator set (stock-out events, timely replenishment rate, inventory turnover, cost) is the transferable part. LMIC partial: depends on a central procurement scheme. For A6 Pharmacy operations and the shared stock object (Jan): these four indicators are a ready starter set for the stores screen.'
+notes: 'Single site, one year before and after, no control and no CI on most indicators; the PDCA cycle was implementing the centralised volume-based procurement policy, so effects cannot be separated from it (authors report associations only): OE5. Country CN inferred from yuan costs and the CVBP policy, not stated in the abstract. The indicator set (stock-out events, timely replenishment rate, inventory turnover, cost) is the transferable part. LMIC partial: depends on a central procurement scheme. For A6 Pharmacy operations and the shared stock object (Jan): these four indicators are a ready starter set for the stores screen.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quotes verbatim; 94.7-99.1%, 10.2-12.3/yr, 23.4-33.7%, 79.8->91.1% match; title de-causalised (source: associated); unsupported policy-change note corrected; CN from yuan/CVBP.'

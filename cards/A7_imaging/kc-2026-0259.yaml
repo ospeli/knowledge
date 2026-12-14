@@ -1,7 +1,7 @@
 id: kc-2026-0259
 version: 1
-status: candidate
-title: Clinical reports from research swallow scans cut a clinic waitlist from 6 to 4 months
+status: approved
+title: Clinic waitlist fell from 6 to 4 months as research swallow scans added clinical reports
 summary: A Toronto research study offered people with Parkinson disease a full clinical swallowing assessment alongside the research X-ray study, with the report shared with their care team. 94% opted in, research enrolment rose by 24%, and the local outpatient swallowing clinic waitlist fell from 6 months to 4 months during the project.
 intervention: Offering a full clinical report from research imaging and sharing it with the clinical team
 comparator: Waitlist and enrolment before the pilot
@@ -41,3 +41,8 @@ implementation_needs:
 lmic_applicability: uncertain
 notes: 'Conference poster, single site, no control; waitlist fall may have other causes: OE5. Pattern: spare capacity in a research or teaching programme can serve the clinical waitlist. LMIC uncertain: depends on such programmes. For A5 Diagnostics (Jan) and A1 (Dec): track waitlist length per service so a change like this can be seen.'
 review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quote verbatim; 6->4 months and +24% enrolment match; title de-causalised (source: reduced over the course of the project); poster, single site, OE5; access/operational, not clinical.'
