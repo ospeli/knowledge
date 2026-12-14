@@ -1,0 +1,48 @@
+id: kc-2026-0259
+version: 1
+status: approved
+title: Clinic waitlist fell from 6 to 4 months as research swallow scans added clinical reports
+summary: A Toronto research study offered people with Parkinson disease a full clinical swallowing assessment alongside the research X-ray study, with the report shared with their care team. 94% opted in, research enrolment rose by 24%, and the local outpatient swallowing clinic waitlist fell from 6 months to 4 months during the project.
+intervention: Offering a full clinical report from research imaging and sharing it with the clinical team
+comparator: Waitlist and enrolment before the pilot
+source:
+  doi: 10.6084/m9.figshare.35258677
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.6084/m9.figshare.35258677
+domains:
+- A7_imaging
+- A5_outpatients
+design: before_after
+evidence_level: OE5
+setting:
+  country: CA
+  income: HIC
+  facility: academic_hospital_outpatient_clinic
+kpis:
+- name: clinic_waitlist_months
+  definition: Waiting time on the outpatient swallowing clinic list
+  effect:
+    value: 4
+    unit: months (from 6)
+  evidence:
+    quote: The TWH Outpatient Swallowing Clinic waiting list reduced from 6 months to 4 months over the course of the project, and enrolment in the research study increased by 24% as compared to pre-project rates.
+- name: research_enrolment_change
+  definition: Change in monthly research enrolment versus pre-project rates
+  effect:
+    value: 24
+    unit: percent increase
+  evidence:
+    quote: The TWH Outpatient Swallowing Clinic waiting list reduced from 6 months to 4 months over the course of the project, and enrolment in the research study increased by 24% as compared to pre-project rates.
+implementation_needs:
+- existing research or teaching imaging capacity
+- a clinical report format
+- agreement with the clinic on sharing results
+lmic_applicability: uncertain
+notes: 'Conference poster, single site, no control; waitlist fall may have other causes: OE5. Pattern: spare capacity in a research or teaching programme can serve the clinical waitlist. LMIC uncertain: depends on such programmes. For A5 Diagnostics (Jan) and A1 (Dec): track waitlist length per service so a change like this can be seen.'
+review_by: '2031-12-13'
+approval:
+  by: ospeli-review-bot
+  kind: ai
+  date: '2026-12-14'
+  notes: 'Quote verbatim; 6->4 months and +24% enrolment match; title de-causalised (source: reduced over the course of the project); poster, single site, OE5; access/operational, not clinical.'
