@@ -1,0 +1,45 @@
+id: kc-2026-0266
+version: 1
+status: candidate
+title: Clinic visits were about 31 minutes shorter for users of a pre-visit platform (Taiwan)
+summary: A urology clinic in Taiwan let new patients give information before the visit, with tests authorised in advance by a doctor. Platform users had shorter first visits, from check-in to final orders, than patients seen before the platform. Users chose to use it, so other differences may explain part of the gap.
+intervention: AI-assisted pre-visit information collection with physician-authorised tests
+comparator: Randomly sampled new patients from the three months before
+source:
+  doi: 10.3390/healthcare14234200
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.3390/healthcare14234200
+domains:
+- A5_outpatients
+- D3_it_digital
+design: other
+evidence_level: OE5
+setting:
+  country: TW
+  income: HIC
+  facility: hospital_outpatient_clinic
+kpis:
+- name: initial_visit_duration_difference
+  definition: Unadjusted difference in mean time from registration or check-in to final physician orders, users vs historical controls
+  effect:
+    value: -31.09
+    unit: minutes
+    ci:
+    - -38.87
+    - -23.31
+- name: initial_visit_duration_adjusted_ratio
+  definition: Adjusted ratio of mean initial-visit duration, users vs historical controls
+  effect:
+    value: 0.745
+    unit: ratio
+    ci:
+    - 0.69
+    - 0.805
+implementation_needs:
+- pre-visit form on a phone
+- physician sign-off for any test
+- check-in and completion times
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43173735), not stored in the inbox. Single site, voluntary users vs historical controls: downgraded to OE5 for selection and period bias. Authors state this does not show an AI-specific effect or lower total clinician workload. A plain pre-visit form was not tested separately. Country from author affiliations. LMIC partial: needs patient phones and connectivity. For A1 Outpatients (Dec). Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

@@ -1,0 +1,38 @@
+id: kc-2026-0265
+version: 1
+status: candidate
+title: 'Safety-net endoscopy unit: 59% of booked colonoscopies were not completed (US)'
+summary: At a large US county hospital, 59% of colonoscopy appointments booked in 2023 were not completed. About a quarter of completed visits used the hospital-paid ride home, but groups with more missed visits were not more likely to use it.
+intervention: Hospital-sponsored transport home after the procedure
+comparator: Completed visits without hospital transport, and non-completed visits
+source:
+  doi: 10.1007/s10552-026-02300-7
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1007/s10552-026-02300-7
+domains:
+- A1_access_scheduling
+- B5_transport
+design: other
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: county_safety_net_hospital
+kpis:
+- name: appointments_not_completed
+  definition: Share of scheduled colonoscopy appointments in 2023 that were not completed
+  effect:
+    value: 59.2
+    unit: percent
+- name: completed_visits_using_hospital_transport
+  definition: Share of completed colonoscopy encounters that used hospital-contracted transport
+  effect:
+    value: 24.0
+    unit: percent
+implementation_needs:
+- booking status recorded for every appointment
+- transport need asked at booking
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43153039), not stored in the inbox. Single site, descriptive shares without CIs: OE5. The study does not test whether transport reduces non-completion. "Not completed" is not split into cancelled and did-not-attend in the abstract. LMIC partial: transport barriers are common, funding differs. For A1 Outpatients (Dec): keep non-completion reasons separate and ask about transport when booking. Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

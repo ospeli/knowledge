@@ -1,0 +1,39 @@
+id: kc-2026-0268
+version: 1
+status: candidate
+title: 'Standard work in stroke early discharge: delayed discharges went from 32% to 0% (Ireland)'
+summary: A Dublin hospital team used Lean methods on its early supported discharge service for stroke. They agreed shared referral criteria for team meetings and wrote a guide to common discharge barriers. Inappropriate referrals and delayed discharges, both common before, were reported as zero afterwards.
+intervention: Lean review, standard work for team meetings with shared referral criteria, and a guide to discharge barriers
+comparator: January to September 2024, before the change
+source:
+  doi: 10.1007/s11845-026-04736-x
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1007/s11845-026-04736-x
+domains:
+- A3_inpatient_flow
+- E2_primary_community
+design: before_after
+evidence_level: OE5
+setting:
+  country: IE
+  income: HIC
+  facility: teaching_hospital
+kpis:
+- name: delayed_discharges_pct
+  definition: Share of patients in the early supported discharge service with a delayed discharge, before vs after
+  effect:
+    value: 32 to 0
+    unit: percent
+- name: inappropriate_referrals_pct
+  definition: Share of referrals to the service judged inappropriate, before vs after
+  effect:
+    value: 26 to 0
+    unit: percent
+implementation_needs:
+- written referral criteria agreed across disciplines
+- regular team meeting with standard work
+- a simple count of delays
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43137895), not stored in the inbox. Single site, no control, no CI, patient numbers not in the abstract: OE5. A fall to exactly zero, judged by the team that made the change, should be read with caution. The referral tool itself is a professional decision aid and is not reproduced. LMIC partial: needs a home rehabilitation service. For A9 long-stay and X2 Playbooks (Jan). Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

@@ -1,0 +1,51 @@
+id: kc-2026-0275
+version: 1
+status: candidate
+title: After caesarean, 8.5% of women stayed over 96 hours and used 26.4% of bed-days (Uganda)
+summary: At a national referral hospital in Uganda, a small group of women with long stays after caesarean used about a quarter of the bed-days. Nearly all discharges happened between 1 pm and 5 pm, so counting stay in hours or in days gave different answers.
+intervention: None (measurement of length of stay and how its definition changes the result)
+comparator: Different cut-offs for a long stay
+source:
+  doi: 10.21203/rs.3.rs-11595822/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-11595822/v1
+domains:
+- A3_inpatient_flow
+design: other
+evidence_level: OE5
+setting:
+  country: UG
+  income: LIC
+  facility: national_referral_hospital
+kpis:
+- name: long_stay_share
+  definition: Share of women staying more than 96 hours from delivery to discharge
+  effect:
+    value: 8.5
+    unit: percent
+    ci:
+    - 6.2
+    - 11.6
+  evidence:
+    quote: Thirty-six women stayed longer than 96 hours (8.5%; 95% CI 6.2–11.6%).
+- name: long_stay_bed_day_share
+  definition: Share of all postoperative bed-days used by women with a stay over 96 hours
+  effect:
+    value: 26.4
+    unit: percent
+  evidence:
+    quote: The 8.5% of women with prolonged stay accounted for 26.4% of all postoperative bed-days.
+- name: discharges_13_to_17
+  definition: Share of discharges between 13:00 and 16:59
+  effect:
+    value: 91.3
+    unit: percent
+  evidence:
+    quote: Because 91.3% of discharges took place between 13:00 and 16:59, a postoperative-day definition gave a lower prevalence of 5.7% (3.8–8.3%); one-third of women classified as prolonged by the 96-hour rule left on the routine fourth-day discharge round.
+implementation_needs:
+- delivery and discharge times recorded
+- one written definition of a long stay
+lmic_applicability: 'yes'
+notes: 'Preprint, one hospital, 423 women, descriptive: OE5. Every long stay had a recorded clinical event, so these are not avoidable delays; the card makes no claim about when anyone should go home. LMIC yes: set in a low-income country. For A7 Maternity and children (Jan): state the length-of-stay definition on screen and show discharge hour.'
+review_by: '2031-12-15'

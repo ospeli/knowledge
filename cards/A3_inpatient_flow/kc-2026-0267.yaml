@@ -1,0 +1,37 @@
+id: kc-2026-0267
+version: 1
+status: candidate
+title: 'Children''s hospitals: occupancy rose 3 points at the start of the 2022 winter surge (US)'
+summary: Nine US children's hospitals tracked weekly occupancy, emergency visits, boarding and patients leaving without being seen. When the 2022 respiratory surge began, occupancy rose by 3 percentage points, and the share leaving without being seen peaked at every hospital, although patient numbers were not higher than past peaks everywhere.
+intervention: None (observed winter respiratory surge)
+comparator: Earlier weeks and prior peaks, 2019 to 2021
+source:
+  doi: 10.1542/hpeds.2026-009598
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1542/hpeds.2026-009598
+domains:
+- A3_inpatient_flow
+- A2_emergency_flow
+- E1_preparedness
+design: other
+evidence_level: OE4
+setting:
+  country: US
+  income: HIC
+  facility: childrens_hospitals
+kpis:
+- name: inpatient_occupancy_change
+  definition: Change in inpatient occupancy associated with the onset of the 2022 respiratory surge
+  effect:
+    value: 3.0
+    unit: percentage points
+    ci:
+    - 0.8
+    - 5.2
+implementation_needs:
+- weekly occupancy, boarding and left-without-being-seen counts
+- a surge plan covering staffing as well as beds
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43160326), not stored in the inbox. Repeated cross-sectional study, nine hospitals, mixed-effects model with CI: OE4. Boarding rise is described without a number in the abstract. The staffing explanation is the authors'' inference. LMIC partial: the weekly measures transfer, occupancy patterns may not. For A7 Maternity and children and A2 (Jan), E1 (Mar). Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

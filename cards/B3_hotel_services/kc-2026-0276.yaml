@@ -1,0 +1,42 @@
+id: kc-2026-0276
+version: 1
+status: candidate
+title: 'Four Accra hospitals: 64% rated handwashing ability poor; soap often missing (Ghana)'
+summary: Patients and caregivers at four hospitals in Accra were asked about toilets and handwashing. Only about a third rated toilets as clean, and 64% said their ability to wash hands was poor. Staff described regular cleaning schedules but severe shortages of cleaning materials.
+intervention: None (survey of sanitation and handwashing facilities)
+comparator: None
+source:
+  doi: 10.64898/2026.12.10.26370197
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.64898/2026.12.10.26370197
+domains:
+- B3_hotel_services
+- E4_patient_experience
+design: mixed_methods
+evidence_level: OE5
+setting:
+  country: GH
+  income: LMIC
+  facility: hospitals_primary_to_tertiary
+kpis:
+- name: handwashing_ability_rated_poor
+  definition: Share of surveyed patients and caregivers rating their handwashing ability as poor
+  effect:
+    value: 64.0
+    unit: percent
+  evidence:
+    quote: Water (55.9%), soap (41.2%), and tissue (41.5%) were not reliably available, and 64.0% rated their handwashing ability as poor.
+- name: toilet_cleanliness_rated_good
+  definition: Share of surveyed patients and caregivers rating toilet cleanliness as good
+  effect:
+    value: 35.1
+    unit: percent
+  evidence:
+    quote: Most users (70.7%) found toilets easy to locate, but cleanliness ratings were split almost evenly between good (35.1%), fair (33.4%), and poor (31.5%).
+implementation_needs:
+- a supplies check on each cleaning round
+- an easy way for patients to report a problem
+lmic_applicability: 'yes'
+notes: 'Preprint, descriptive, no CIs: OE5. 311 users; only 13 staff, chosen by convenience. The abstract is unclear on whether the water, soap and tissue figures (55.9%, 41.2%, 41.5%) are shares available or unavailable, so they are not used as KPIs. LMIC yes: set in Ghana. For B3 Cleaning and portering (Jan) and E4 (Dec): a completed cleaning schedule does not show that soap is there.'
+review_by: '2031-12-15'

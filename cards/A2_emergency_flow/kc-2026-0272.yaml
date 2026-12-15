@@ -1,0 +1,41 @@
+id: kc-2026-0272
+version: 1
+status: candidate
+title: 'Crowded ED waiting room: only 1.2 full sets of vital signs per patient over a 283-min wait'
+summary: In a crowded emergency department, patients in the waiting room were meant to have vital signs checked every hour. Matched patients under usual care had only 1.2 full sets recorded over an average wait of 283 minutes. A small group wearing a chest sensor had near-continuous recording.
+intervention: Wearable biosensor placed at triage to record vital signs automatically
+comparator: Propensity-matched patients with manual hourly checks under hospital policy
+source:
+  doi: 10.5811/westjem.64734
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.5811/westjem.64734
+domains:
+- A2_emergency_flow
+design: other
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: emergency_department
+kpis:
+- name: manual_vital_sign_sets_per_wait
+  definition: Complete vital sign sets recorded per patient during the average waiting period, usual care
+  effect:
+    value: 1.2
+    unit: sets per patient
+  evidence:
+    quote: The matched cohort had only 1.2 complete sets of vital signs recorded per patient during their average waiting period of 283 minutes (P < .001), and none met the policy-required benchmark of one complete set per hour.
+- name: monitored_minutes_with_complete_set
+  definition: Share of monitored minutes with a complete set of vital signs, biosensor group
+  effect:
+    value: 67.6
+    unit: percent
+  evidence:
+    quote: Of the total monitored minutes, 67.6% contained a complete set of vital signs.
+implementation_needs:
+- time of each waiting-room check recorded
+- a list of checks that are due
+lmic_applicability: partial
+notes: 'Feasibility study: 80 patients over five days, 68 compared with 269 matched controls, no CIs: OE5. No outcome benefit was shown. This card covers whether a planned check happens on time, not what the readings mean. Country not stated in the abstract. LMIC partial: the due-check list transfers; sensors may not. For A2 Emergency department (Jan).'
+review_by: '2031-12-15'

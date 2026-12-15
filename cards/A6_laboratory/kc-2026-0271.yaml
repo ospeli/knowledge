@@ -1,0 +1,34 @@
+id: kc-2026-0271
+version: 1
+status: candidate
+title: 'Review: centralising hospital labs shortened turnaround for some tests in 8 of 10 studies'
+summary: A review of 27 studies looked at moving hospital testing into a central laboratory. Eight of ten evaluations found faster results for at least some tests. One found longer transport times and more late urgent samples, so a fast route for urgent tests still matters.
+intervention: Centralised or consolidated laboratory testing
+comparator: Before centralisation, or satellite and point-of-care testing
+source:
+  doi: 10.5281/zenodo.25121919
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.5281/zenodo.25121919
+domains:
+- A6_laboratory
+design: systematic_review
+evidence_level: OE5
+setting:
+  country: international
+  income: mixed
+  facility: hospital_laboratories
+kpis:
+- name: turnaround_time_reduction_range
+  definition: Range of turnaround time reductions in centralisation evaluations reporting shorter times for at least some tests
+  effect:
+    value: 11 to 51
+    unit: percent reduction
+  evidence:
+    quote: 'Eight of ten centralization evaluations reported shorter TAT for at least some tests, with reductions of about 11% to 51% (Saudi tertiary hospital: 32% overall).'
+implementation_needs:
+- transport times measured separately
+- a protected route for urgent samples
+lmic_applicability: partial
+notes: 'Unreviewed repository deposit; one reviewer, data taken from abstracts only, low certainty, no meta-analysis: downgraded from OE1 to OE5. 22 of 27 studies are outside the Gulf region the review focuses on. LMIC partial: depends on reliable sample transport. For A5 Diagnostics (Jan): show transport time apart from analysis time, and urgent samples apart from routine.'
+review_by: '2031-12-15'

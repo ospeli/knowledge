@@ -1,0 +1,43 @@
+id: kc-2026-0264
+version: 1
+status: candidate
+title: 'Dedicated urology clinic: 24% needed more follow-up vs 63% in routine clinics (UK)'
+summary: A UK hospital compared a dedicated clinic, which did the usual tests at the first visit, with its routine urology clinics. Fewer patients from the dedicated clinic needed another follow-up visit or more investigations.
+intervention: Dedicated clinic with structured assessment and relevant tests at the first visit
+comparator: Routine general urology clinics at the same hospital
+source:
+  doi: 10.7759/cureus.119930
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.7759/cureus.119930
+domains:
+- A5_outpatients
+design: other
+evidence_level: OE5
+setting:
+  country: GB
+  income: HIC
+  facility: acute_hospital_outpatient_clinic
+kpis:
+- name: additional_follow_up_rate_ratio
+  definition: Risk ratio for needing additional outpatient follow-up, dedicated vs routine clinic
+  effect:
+    value: 0.39
+    unit: risk ratio
+    ci:
+    - 0.24
+    - 0.62
+- name: further_investigation_rate_ratio
+  definition: Risk ratio for needing further investigation after the first visit, dedicated vs routine clinic
+  effect:
+    value: 0.49
+    unit: risk ratio
+    ci:
+    - 0.31
+    - 0.79
+implementation_needs:
+- tests and room booked together with the first visit
+- referral sorting before booking
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43061519), not stored in the inbox. Concurrent non-randomised comparison at one site (62 vs 78 patients), unadjusted: downgraded to OE5. Clinics may have seen different patients. Procedure listing and medication outcomes left out as clinical. Discharge at first visit did not differ significantly. LMIC partial: depends on having the tests on site. For A1 Outpatients (Dec): visits per completed pathway is the KPI. Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'
