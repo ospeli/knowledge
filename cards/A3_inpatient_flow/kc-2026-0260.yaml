@@ -1,0 +1,45 @@
+id: kc-2026-0260
+version: 1
+status: candidate
+title: Daily escalation of discharge barriers was followed by shorter observation stays (US)
+summary: A US academic health system gave teams a daily route to escalate whatever was holding up observation patients, such as a pending scan or therapy visit. Length of stay dropped by about 7 hours when the pathway began, and MRI results came back sooner. Staff also reported more daily administrative work.
+intervention: Daily multidisciplinary escalation pathway for barriers to care progression
+comparator: Twelve months before the pathway (interrupted time series)
+source:
+  doi: 10.1097/jmq.0000000000000369
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1097/jmq.0000000000000369
+domains:
+- A3_inpatient_flow
+- A7_imaging
+design: its_uncontrolled
+evidence_level: OE3
+setting:
+  country: US
+  income: HIC
+  facility: academic_hospital
+kpis:
+- name: observation_los_level_change
+  definition: Immediate change in length of stay for observation patients when the pathway started
+  effect:
+    value: -6.83
+    unit: hours
+    ci:
+    - -11.64
+    - -2.01
+- name: mri_order_to_result_level_change
+  definition: Immediate change in time from MRI order to result availability
+  effect:
+    value: -10.21
+    unit: hours
+    ci:
+    - -16.27
+    - -4.15
+implementation_needs:
+- a daily list of patients with a named barrier
+- someone with authority to clear each barrier
+- order and result timestamps
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43167055), not stored in the inbox. Uncontrolled ITS with CIs: OE3. Limited to observation patients with echocardiography, MRI or physical therapy orders; only six months after the start. Survey showed no change in perceived organisational support. Country from author affiliations. LMIC partial: the huddle needs no technology, but order timestamps may be missing. For X2 Playbooks, A3 and A5 Diagnostics (Jan). Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

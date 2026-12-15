@@ -1,0 +1,32 @@
+id: kc-2026-0263
+version: 1
+status: candidate
+title: 'Newborn screening samples: about 90% in transit under 2 days after a workflow fix (US)'
+summary: A US academic hospital mapped the path of newborn screening samples from the nursery to the laboratory, then closed the drying rack in the nursery and changed how samples were handled. Afterwards around 90% of samples had a transit time under two days.
+intervention: Workflow mapping and failure mode analysis, then closing the nursery drying rack and changing nursery and laboratory workflows
+comparator: Before the project (baseline figure not given in the abstract)
+source:
+  doi: 10.1093/jalm/jfag168
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1093/jalm/jfag168
+domains:
+- A6_laboratory
+design: before_after
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: academic_hospital
+kpis:
+- name: samples_in_transit_under_2_days
+  definition: Share of newborn screening samples with a transit time under 2 days after the change (approximate in source)
+  effect:
+    value: 90
+    unit: percent (approximate)
+implementation_needs:
+- collection and receipt times for each sample
+- nursery and laboratory working on one map
+lmic_applicability: 'yes'
+notes: 'Abstract read on the PubMed record (PMID 43023258), not stored in the inbox. Single site, no baseline in the abstract, no CI: OE5. The size of the improvement cannot be stated. Country from author affiliations. LMIC yes: the change removed a holding step and needed no equipment. For A5 Diagnostics and A7 Maternity (Jan), and X1: a sample waiting on a rack is a typical hidden wait that a walk would show. Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

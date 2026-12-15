@@ -1,0 +1,38 @@
+id: kc-2026-0262
+version: 1
+status: candidate
+title: Half of ED patients with a positive scan waited 30+ minutes for a surgical consult order
+summary: A US emergency department measured the gap between a completed scan confirming appendicitis and the order for a surgical consultation. The median gap was about 31 minutes, and in 51% of cases it was longer than 30 minutes. The gap was longer after CT than after ultrasound.
+intervention: None (measurement of an imaging-to-consultation handoff)
+comparator: CT compared with ultrasound
+source:
+  doi: 10.2196/91385
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.2196/91385
+domains:
+- A2_emergency_flow
+- A7_imaging
+design: other
+evidence_level: OE5
+setting:
+  country: US
+  income: HIC
+  facility: academic_hospital_ed
+kpis:
+- name: imaging_to_consult_order_median
+  definition: Median time from imaging completion to surgical consultation order, radiology-positive encounters
+  effect:
+    value: 30.8
+    unit: minutes
+- name: imaging_to_consult_over_30_min
+  definition: Share of radiology-positive encounters with more than 30 minutes from imaging completion to consultation order
+  effect:
+    value: 51.1
+    unit: percent
+implementation_needs:
+- imaging completion time
+- consultation order time
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43038547), not stored in the inbox. Single-site retrospective, medians without CIs: OE5. Clock starts at imaging completion, not at the report, so reading time is included. Only encounters within a -60 to +360 minute window counted (n = 524). Handoff timing only; nothing here guides who needs surgery. Country from author affiliations. LMIC partial: two timestamps are enough to copy the measure. For A2 and A5 Diagnostics (Jan). Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

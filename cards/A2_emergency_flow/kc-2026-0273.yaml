@@ -1,0 +1,46 @@
+id: kc-2026-0273
+version: 1
+status: candidate
+title: 'Nurse-triaged virtual emergency visits: median wait 26 minutes, 57% of eligible completed'
+summary: A health system let phone-advice nurses offer selected low-acuity callers a video visit with the emergency team on weekday afternoons. Over 17 months, 57% of eligible patients completed a visit. The median wait was about 26 minutes and the visit itself about 10 minutes.
+intervention: Nurse-triaged virtual emergency visits for low-acuity callers
+comparator: None (older and younger adults compared)
+source:
+  doi: 10.5811/westjem.62264
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.5811/westjem.62264
+domains:
+- A2_emergency_flow
+- A1_access_scheduling
+design: other
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: health_system_virtual_ed
+kpis:
+- name: virtual_visit_wait_median
+  definition: Median wait time for a completed virtual emergency visit
+  effect:
+    value: 25.9
+    unit: minutes
+    ci:
+    - 24.1
+    - 27.7
+  evidence:
+    quote: Median wait time was 25.9 minutes (95% CI, 24.1-27.7); visit duration was 10.5 minutes (95% CI, 10.2-10.7).
+- name: virtual_visit_completion
+  definition: Share of eligible patients who completed a virtual visit
+  effect:
+    value: 57.4
+    unit: percent
+  evidence:
+    quote: Of 5,848 patients eligible for virtual ED calls, 4,862 (83%) accepted telemedicine invitations, and 3,360 (57.4%) completed a visit (median age 62, (interquartile range [IQR], 48.9-70.8)).
+implementation_needs:
+- phone-advice nurses with agreed criteria
+- scheduled emergency clinician cover
+- video or phone link
+lmic_applicability: partial
+notes: 'Retrospective, one health system, no comparison with in-person care: OE5. 571 completed visits were excluded for missing data. The study did not check whether patients later went to an emergency department, so avoided visits cannot be claimed. Country not stated in the abstract. LMIC partial: needs phone advice cover and connectivity. For A2 Emergency department (Jan).'
+review_by: '2031-12-15'

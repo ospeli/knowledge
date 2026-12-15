@@ -1,0 +1,42 @@
+id: kc-2026-0274
+version: 1
+status: candidate
+title: 'Simulated 400-bed hospital: halving discharge delays worked like adding about 16 beds'
+summary: A computer model of a made-up 400-bed hospital, set up from published English figures, tested ways to cut long waits for a bed. Halving delays after patients were ready to leave helped about as much as 5% more beds. Moving discharges earlier in the day, without shorter stays, made no meaningful difference.
+intervention: Simulated halving of post-acute discharge delays
+comparator: Calibrated baseline model at 92.7% occupancy
+source:
+  doi: 10.9734/ajrimps/2026/v15i4450
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.9734/ajrimps/2026/v15i4450
+domains:
+- A3_inpatient_flow
+- C6_strategy_planning
+design: simulation_des
+evidence_level: OE5
+setting:
+  country: GB
+  income: HIC
+  facility: simulated_acute_hospital
+kpis:
+- name: long_bed_wait_change
+  definition: Simulated change in the share of emergency admissions with long waits for a bed
+  effect:
+    value: -21.5
+    unit: percentage points
+  evidence:
+    quote: Halving post-acute discharge delays reduced long waits by 21.5 percentage points, equivalent to about 16 additional medical beds, and its effect was similar to that of a 5% increase in beds.
+- name: occupancy_threshold_by_size
+  definition: Simulated occupancy at which 5% of admissions waited more than 4 hours, 200 beds vs 800 beds
+  effect:
+    value: 85.2 to 91.2
+    unit: percent occupancy
+  evidence:
+    quote: The occupancy at which 5% of admissions waited more than 4 hours rose with hospital size, from 85.2% with 200 beds to 91.2% with 800.
+implementation_needs:
+- ready-to-leave time recorded separately from leaving time
+- own bed numbers and demand for any local model
+lmic_applicability: partial
+notes: 'Model on synthetic data, calibrated but not validated against a real hospital; it overstates 12-hour waits (17.8% vs 9.4% published): OE5. Authors call the results indicative, not forecasts. LMIC partial: the pattern is general, the figures are English. For X2 Playbooks and A9 long-stay (Jan), and A3: one occupancy target does not suit every hospital size.'
+review_by: '2031-12-15'

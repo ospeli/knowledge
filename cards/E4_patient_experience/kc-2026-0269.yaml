@@ -1,0 +1,38 @@
+id: kc-2026-0269
+version: 1
+status: candidate
+title: Longer waits went with lower outpatient satisfaction in Ethiopian public hospitals
+summary: A survey of 411 outpatients at public hospitals in West Shewa, Ethiopia, gave a mean satisfaction score of 2.58 out of 5. Longer waiting time and higher patient load went with lower satisfaction.
+intervention: None (measured relationship between waiting time and satisfaction)
+comparator: Patients with shorter waits and lower patient load
+source:
+  doi: 10.1371/journal.pone.0362882
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1371/journal.pone.0362882
+domains:
+- E4_patient_experience
+- A5_outpatients
+design: other
+evidence_level: OE5
+setting:
+  country: ET
+  income: LIC
+  facility: public_hospital_outpatient_departments
+kpis:
+- name: mean_satisfaction_score
+  definition: Mean composite score over 61 items on a 1 to 5 scale
+  effect:
+    value: 2.58
+    unit: score out of 5
+- name: waiting_time_satisfaction_coefficient
+  definition: Regression coefficient of waiting time on the satisfaction score (waiting-time unit not stated in the abstract)
+  effect:
+    value: -0.113
+    unit: score points
+implementation_needs:
+- waiting time recorded at each visit
+- a short satisfaction form
+lmic_applicability: 'yes'
+notes: 'Abstract read on the PubMed record (PMID 43153436), not stored in the inbox. Cross-sectional, no CIs in the abstract (p = 0.003 for waiting time): OE5. Association only. The authors call the level "moderate" although 2.58 is below the scale midpoint. Income group follows earlier Ethiopia cards; please confirm. LMIC yes: set in a low-income country. For E4 Patient experience and A1 Outpatients (Dec): show waits next to feedback. Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

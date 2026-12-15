@@ -1,0 +1,39 @@
+id: kc-2026-0261
+version: 1
+status: candidate
+title: 'A CT scanner moved into the ED: 82% more scans, no overall drop in order-to-scan time'
+summary: A German university hospital moved from a general CT scanner outside the emergency department to one inside it, used only for emergency patients. Scan numbers rose by about 82% over the next four years, mostly for less urgent requests, while the overall wait from order to scan did not change significantly.
+intervention: CT scanner placed in, and dedicated to, the emergency department
+comparator: Previous 48 months with a general CT scanner outside the department
+source:
+  doi: 10.1186/s12873-026-01871-7
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.1186/s12873-026-01871-7
+domains:
+- A7_imaging
+- A2_emergency_flow
+design: before_after
+evidence_level: OE5
+setting:
+  country: DE
+  income: HIC
+  facility: academic_tertiary_hospital_ed
+kpis:
+- name: ed_ct_examinations_change
+  definition: Change in total ED CT examinations, 48 months after vs 48 months before
+  effect:
+    value: 81.9
+    unit: percent increase
+- name: subacute_ct_examinations_change
+  definition: Change in ED CT examinations for subacute request reasons
+  effect:
+    value: 137.1
+    unit: percent increase
+implementation_needs:
+- order and scan timestamps
+- request reason recorded on each order
+- a plan for extra demand
+lmic_applicability: partial
+notes: 'Abstract read on the PubMed record (PMID 43120284), not stored in the inbox. Single-site before-after, no CIs: OE5. The after period (Nov 2019 to Nov 2023) covers COVID-19, which may explain part of the change. Exploratory subgroup gains (suspected stroke, daytime subacute scans) are left out of the summary. Scan appropriateness was not assessed. LMIC partial: the demand lesson transfers, the second scanner may not. For A5 Diagnostics and A2 (Jan): track volume by urgency next to turnaround. Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

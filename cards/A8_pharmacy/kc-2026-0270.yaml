@@ -1,0 +1,42 @@
+id: kc-2026-0270
+version: 1
+status: candidate
+title: 'Medicine stock-outs at one hospital: 33.0% in early 2021, 3.8% by September 2023'
+summary: A tertiary healthcare facility tracked its monthly medicine stock-out rate against a 5% target. The rate was about a third in 2021 and 2022 and fell to 3.8% by September 2023. Stock-outs of critical medicines also fell but stayed above their 3% target, and that trend was not statistically clear.
+intervention: None evaluated (trend monitoring against benchmarks, plus a staff survey)
+comparator: February 2021 and the 5% facility benchmark
+source:
+  doi: 10.3390/healthcare14244317
+  tier: C
+  licence: publisher
+  url: https://doi.org/10.3390/healthcare14244317
+domains:
+- A8_pharmacy
+- B4_supply_chain
+design: mixed_methods
+evidence_level: OE5
+setting:
+  country: unknown
+  income: unknown
+  facility: tertiary_healthcare_facility
+kpis:
+- name: overall_stock_out_trend
+  definition: Monthly change in the overall medicine stock-out rate, January 2021 to September 2023
+  effect:
+    value: -0.956
+    unit: percentage points per month
+    ci:
+    - -1.871
+    - -0.041
+- name: overall_stock_out_rate
+  definition: Overall medicine stock-out rate, February 2021 vs September 2023
+  effect:
+    value: 33.0 to 3.8
+    unit: percent
+implementation_needs:
+- a monthly stock-out count
+- a separate list and target for critical medicines
+- a stated benchmark
+lmic_applicability: partial
+notes: 'Abstract read on the University of Strathclyde repository page (strathprints.strath.ac.uk/98076) through a page-reading tool, not word for word; please check every number at the DOI. Single site, no intervention tested: OE5. The abstract does not say what caused the fall. Country not stated in what was read. LMIC partial: monthly counts and a critical list are cheap to copy. For the shared stock object, B4 and A6 Pharmacy (Dec to Jan). Tier C: no quotes; the numbers need a reviewer to read the source and fill checked_by.'
+review_by: '2031-12-15'

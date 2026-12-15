@@ -1,0 +1,42 @@
+id: kc-2026-0278
+version: 1
+status: candidate
+title: 'Nigerian ICU: theatre sent 39.6% of admissions and 91.4% stayed seven days or less'
+summary: A five-year review of 654 intensive care admissions at a Nigerian teaching hospital showed where patients came from and how long they stayed. The operating theatre was the largest source, followed by maternity, and most stays were a week or less.
+intervention: None (review of admission source and length of stay)
+comparator: None
+source:
+  doi: 10.25259/ajghi_5_2026
+  tier: B
+  licence: cc-by-nc-sa
+  url: https://doi.org/10.25259/ajghi_5_2026
+domains:
+- A3_inpatient_flow
+- A4_theatres
+design: other
+evidence_level: OE5
+setting:
+  country: NG
+  income: LMIC
+  facility: teaching_hospital_icu
+kpis:
+- name: icu_admissions_from_theatre
+  definition: Share of ICU admissions that came from the operating theatre
+  effect:
+    value: 39.6
+    unit: percent
+  evidence:
+    quote: Most admissions originated from the theatre (39.6%) and maternity complex (19.0%).
+- name: icu_stays_seven_days_or_less
+  definition: Share of ICU patients who stayed seven days or less
+  effect:
+    value: 91.4
+    unit: percent
+  evidence:
+    quote: Most patients (91.4%) stayed seven days or less.
+implementation_needs:
+- admission source recorded for each ICU stay
+- theatre list shared with the ICU
+lmic_applicability: 'yes'
+notes: 'Single site, descriptive, no CIs: OE5. Stay length includes patients who died, so a short stay is not a sign of good flow; outcome figures are clinical and left out of the summary. LMIC yes: set in Nigeria. For A8 Critical care and A4 Theatres (Jan): planned theatre work is a visible part of ICU bed demand.'
+review_by: '2031-12-15'

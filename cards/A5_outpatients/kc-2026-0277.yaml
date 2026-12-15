@@ -1,0 +1,40 @@
+id: kc-2026-0277
+version: 1
+status: candidate
+title: 'Value stream map of an Indonesian clinic: waiting for the doctor was the biggest delay'
+summary: A hospital in Indonesia observed 30 patients in its internal medicine clinic over five days and mapped each step. Waiting to see the doctor was the main waste, averaging about 51 minutes, and only about 11% of the visit added value. The shorter visit times in the paper are a projected design, not a measured result.
+intervention: Value stream mapping of an outpatient clinic visit
+comparator: None measured (the improved state is a proposal)
+source:
+  doi: 10.32672/jse.v12i1.2244
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.32672/jse.v12i1.2244
+domains:
+- A5_outpatients
+- A1_access_scheduling
+design: case_study
+evidence_level: OE5
+setting:
+  country: ID
+  income: UMIC
+  facility: general_hospital_outpatient_clinic
+kpis:
+- name: wait_for_doctor_mean
+  definition: Mean wait to be seen by the doctor, observed (figure is in the quote, in Indonesian decimal format)
+  effect:
+    unit: minutes
+  evidence:
+    quote: Hasil penelitian menunjukkan bahwa pemborosan paling dominan adalah waiting, khususnya pada proses menunggu pemeriksaan dokter dengan rata-rata 51,43 menit.
+- name: process_cycle_efficiency_observed
+  definition: Observed share of total visit time that adds value (first figure in the quote; the second is projected)
+  effect:
+    unit: percent
+  evidence:
+    quote: Nilai PCE pada kondisi awal sebesar 11,32% dan meningkat menjadi 24,53% setelah usulan perbaikan.
+implementation_needs:
+- one person to walk with patients and time each step
+- a simple map with waits marked
+lmic_applicability: 'yes'
+notes: 'One clinic, 30 patients, baseline only: OE5. Source is in Indonesian; summary translated. Effect values are left empty because the source writes decimals with commas, which the checker cannot match: 51.43 minutes and 11.32% in the quotes. The projected lead-time cut (98.61 to 45.13 minutes) was not measured, so it is not a KPI. LMIC yes: needs only observation. For X1 Process mapping and A1 Outpatients (Dec): the same method as walk mode.'
+review_by: '2031-12-15'

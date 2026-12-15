@@ -1,0 +1,35 @@
+id: kc-2026-0279
+version: 1
+status: candidate
+title: 'Xinjiang 2024: 88% bed occupancy in hospitals vs 56% in primary care institutions (China)'
+summary: Across twelve types of health institution in Xinjiang, hospitals filled about 88% of their beds and primary care institutions about 56%. Community health centres were lowest while their outpatient work grew, so the authors advise against one occupancy target for all.
+intervention: None (comparison of bed occupancy by type of institution)
+comparator: Hospitals compared with primary care institutions
+source:
+  doi: 10.21203/rs.3.rs-11611689/v1
+  tier: A
+  licence: cc-by
+  url: https://doi.org/10.21203/rs.3.rs-11611689/v1
+domains:
+- A3_inpatient_flow
+- E2_primary_community
+design: other
+evidence_level: OE5
+setting:
+  country: CN
+  income: UMIC
+  facility: hospitals_and_primary_care_institutions
+kpis:
+- name: bed_occupancy_gap
+  definition: Gap in bed occupancy between hospitals and primary care institutions, 2024
+  effect:
+    value: 32.7
+    unit: percentage points
+  evidence:
+    quote: Hospitals achieved 88.36% bed occupancy against 55.65% in primary care institutions, a gap of 32.70 percentage points and a ratio of 1.59.
+implementation_needs:
+- bed-days counted the same way at every site
+- targets set by type of site
+lmic_applicability: partial
+notes: 'Preprint, yearbook data for one region, no CIs: OE5. Cross-sectional, so causes are not shown; nurse staffing is only a candidate explanation. LMIC partial: upper-middle-income system with inpatient beds in primary care. For A9 long-stay (Jan) and D4 reporting (Feb): compare occupancy only between similar sites.'
+review_by: '2031-12-15'
